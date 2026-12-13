@@ -1,0 +1,440 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>AMD International Direct Destinations</name>
+    <description>Origin AMD + 20 direct international destinations.</description>
+    <Style id="originStyle">
+      <IconStyle>
+        <scale>1.35</scale>
+        <Icon><href>https://maps.google.com/mapfiles/kml/paddle/ylw-stars.png</href></Icon>
+      </IconStyle>
+    </Style>
+    <Style id="intlStyle">
+      <IconStyle>
+        <scale>1.1</scale>
+        <Icon><href>https://maps.google.com/mapfiles/kml/paddle/red-circle.png</href></Icon>
+      </IconStyle>
+    </Style>
+    <Style id="intlSeasonalStyle">
+      <IconStyle>
+        <scale>1.0</scale>
+        <Icon><href>https://maps.google.com/mapfiles/kml/paddle/orange-circle.png</href></Icon>
+      </IconStyle>
+    </Style>
+    <Style id="domStyle">
+      <IconStyle>
+        <scale>1.0</scale>
+        <Icon><href>https://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href></Icon>
+      </IconStyle>
+    </Style>
+    <Style id="domSeasonalStyle">
+      <IconStyle>
+        <scale>0.95</scale>
+        <Icon><href>https://maps.google.com/mapfiles/kml/paddle/purple-circle.png</href></Icon>
+      </IconStyle>
+    </Style>
+    <Style id="intlArcStyle">
+      <LineStyle>
+        <color>b33543ea</color>
+        <width>2.2</width>
+      </LineStyle>
+    </Style>
+    <Style id="domArcStyle">
+      <LineStyle>
+        <color>99e8731a</color>
+        <width>1.8</width>
+      </LineStyle>
+    </Style>
+    <Folder>
+      <name>International Destinations</name>
+      <Placemark>
+        <name>Ahmedabad (AMD) — Origin Hub</name>
+        <description><![CDATA[<b>Sardar Vallabhbhai Patel International Airport (AMD)</b><br/>Hub Origin — Ahmedabad, India<br/>Direct Destinations: 56 (20 International, 36 Domestic)]]></description>
+        <styleUrl>#originStyle</styleUrl>
+        <Point>
+          <coordinates>72.6347,23.0772,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Dubai (DXB)</name>
+        <description><![CDATA[<b>Dubai International Airport (DXB)</b><br/>Location: Dubai, United Arab Emirates (Middle East)<br/>Flight Time: ~3h 05m non-stop<br/>Distance from AMD: 1,767 km (1,098 mi)<br/>Schedule: Year-round Scheduled<br/>Airlines: Emirates, flydubai, IndiGo, SpiceJet<br/><a href="https://www.google.com/travel/flights?q=Flights%20from%20AMD%20to%20DXB%20nonstop">Search Direct Flights on Google Flights</a>]]></description>
+        <styleUrl>#intlStyle</styleUrl>
+        <ExtendedData>
+          <Data name="IATA"><value>DXB</value></Data>
+          <Data name="Airport"><value>Dubai International Airport</value></Data>
+          <Data name="Country"><value>United Arab Emirates</value></Data>
+          <Data name="Region"><value>Middle East</value></Data>
+          <Data name="Type"><value>International</value></Data>
+          <Data name="Schedule"><value>Year-round Scheduled</value></Data>
+          <Data name="Flight Time"><value>3h 05m</value></Data>
+          <Data name="Distance (km)"><value>1767</value></Data>
+          <Data name="Airlines"><value>Emirates, flydubai, IndiGo, SpiceJet</value></Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>55.3657,25.2532,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Abu Dhabi (AUH)</name>
+        <description><![CDATA[<b>Zayed International Airport (AUH)</b><br/>Location: Abu Dhabi, United Arab Emirates (Middle East)<br/>Flight Time: ~3h 15m non-stop<br/>Distance from AMD: 1,835 km (1,140 mi)<br/>Schedule: Year-round Scheduled<br/>Airlines: Etihad Airways, IndiGo, Air Arabia Abu Dhabi<br/><a href="https://www.google.com/travel/flights?q=Flights%20from%20AMD%20to%20AUH%20nonstop">Search Direct Flights on Google Flights</a>]]></description>
+        <styleUrl>#intlStyle</styleUrl>
+        <ExtendedData>
+          <Data name="IATA"><value>AUH</value></Data>
+          <Data name="Airport"><value>Zayed International Airport</value></Data>
+          <Data name="Country"><value>United Arab Emirates</value></Data>
+          <Data name="Region"><value>Middle East</value></Data>
+          <Data name="Type"><value>International</value></Data>
+          <Data name="Schedule"><value>Year-round Scheduled</value></Data>
+          <Data name="Flight Time"><value>3h 15m</value></Data>
+          <Data name="Distance (km)"><value>1835</value></Data>
+          <Data name="Airlines"><value>Etihad Airways, IndiGo, Air Arabia Abu Dhabi</value></Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>54.6511,24.433,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Sharjah (SHJ)</name>
+        <description><![CDATA[<b>Sharjah International Airport (SHJ)</b><br/>Location: Sharjah, United Arab Emirates (Middle East)<br/>Flight Time: ~3h 05m non-stop<br/>Distance from AMD: 1,753 km (1,089 mi)<br/>Schedule: Year-round Scheduled<br/>Airlines: Air Arabia<br/><a href="https://www.google.com/travel/flights?q=Flights%20from%20AMD%20to%20SHJ%20nonstop">Search Direct Flights on Google Flights</a>]]></description>
+        <styleUrl>#intlStyle</styleUrl>
+        <ExtendedData>
+          <Data name="IATA"><value>SHJ</value></Data>
+          <Data name="Airport"><value>Sharjah International Airport</value></Data>
+          <Data name="Country"><value>United Arab Emirates</value></Data>
+          <Data name="Region"><value>Middle East</value></Data>
+          <Data name="Type"><value>International</value></Data>
+          <Data name="Schedule"><value>Year-round Scheduled</value></Data>
+          <Data name="Flight Time"><value>3h 05m</value></Data>
+          <Data name="Distance (km)"><value>1753</value></Data>
+          <Data name="Airlines"><value>Air Arabia</value></Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>55.5172,25.3286,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Doha (DOH)</name>
+        <description><![CDATA[<b>Hamad International Airport (DOH)</b><br/>Location: Doha, Qatar (Middle East)<br/>Flight Time: ~3h 40m non-stop<br/>Distance from AMD: 2,145 km (1,333 mi)<br/>Schedule: Year-round Scheduled<br/>Airlines: Qatar Airways<br/><a href="https://www.google.com/travel/flights?q=Flights%20from%20AMD%20to%20DOH%20nonstop">Search Direct Flights on Google Flights</a>]]></description>
+        <styleUrl>#intlStyle</styleUrl>
+        <ExtendedData>
+          <Data name="IATA"><value>DOH</value></Data>
+          <Data name="Airport"><value>Hamad International Airport</value></Data>
+          <Data name="Country"><value>Qatar</value></Data>
+          <Data name="Region"><value>Middle East</value></Data>
+          <Data name="Type"><value>International</value></Data>
+          <Data name="Schedule"><value>Year-round Scheduled</value></Data>
+          <Data name="Flight Time"><value>3h 40m</value></Data>
+          <Data name="Distance (km)"><value>2145</value></Data>
+          <Data name="Airlines"><value>Qatar Airways</value></Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>51.6081,25.2731,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Kuwait City (KWI)</name>
+        <description><![CDATA[<b>Kuwait International Airport (KWI)</b><br/>Location: Kuwait City, Kuwait (Middle East)<br/>Flight Time: ~4h 15m non-stop<br/>Distance from AMD: 2,550 km (1,584 mi)<br/>Schedule: Year-round Scheduled<br/>Airlines: Kuwait Airways, Jazeera Airways, IndiGo<br/><a href="https://www.google.com/travel/flights?q=Flights%20from%20AMD%20to%20KWI%20nonstop">Search Direct Flights on Google Flights</a>]]></description>
+        <styleUrl>#intlStyle</styleUrl>
+        <ExtendedData>
+          <Data name="IATA"><value>KWI</value></Data>
+          <Data name="Airport"><value>Kuwait International Airport</value></Data>
+          <Data name="Country"><value>Kuwait</value></Data>
+          <Data name="Region"><value>Middle East</value></Data>
+          <Data name="Type"><value>International</value></Data>
+          <Data name="Schedule"><value>Year-round Scheduled</value></Data>
+          <Data name="Flight Time"><value>4h 15m</value></Data>
+          <Data name="Distance (km)"><value>2550</value></Data>
+          <Data name="Airlines"><value>Kuwait Airways, Jazeera Airways, IndiGo</value></Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>47.9689,29.2266,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Muscat (MCT)</name>
+        <description><![CDATA[<b>Muscat International Airport (MCT)</b><br/>Location: Muscat, Oman (Middle East)<br/>Flight Time: ~2h 40m non-stop<br/>Distance from AMD: 1,466 km (911 mi)<br/>Schedule: Year-round Scheduled<br/>Airlines: Oman Air, IndiGo<br/><a href="https://www.google.com/travel/flights?q=Flights%20from%20AMD%20to%20MCT%20nonstop">Search Direct Flights on Google Flights</a>]]></description>
+        <styleUrl>#intlStyle</styleUrl>
+        <ExtendedData>
+          <Data name="IATA"><value>MCT</value></Data>
+          <Data name="Airport"><value>Muscat International Airport</value></Data>
+          <Data name="Country"><value>Oman</value></Data>
+          <Data name="Region"><value>Middle East</value></Data>
+          <Data name="Type"><value>International</value></Data>
+          <Data name="Schedule"><value>Year-round Scheduled</value></Data>
+          <Data name="Flight Time"><value>2h 40m</value></Data>
+          <Data name="Distance (km)"><value>1466</value></Data>
+          <Data name="Airlines"><value>Oman Air, IndiGo</value></Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>58.2844,23.5933,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Bahrain (BAH)</name>
+        <description><![CDATA[<b>Bahrain International Airport (BAH)</b><br/>Location: Bahrain, Bahrain (Middle East)<br/>Flight Time: ~3h 55m non-stop<br/>Distance from AMD: 2,248 km (1,397 mi)<br/>Schedule: Year-round Scheduled<br/>Airlines: Gulf Air<br/><a href="https://www.google.com/travel/flights?q=Flights%20from%20AMD%20to%20BAH%20nonstop">Search Direct Flights on Google Flights</a>]]></description>
+        <styleUrl>#intlStyle</styleUrl>
+        <ExtendedData>
+          <Data name="IATA"><value>BAH</value></Data>
+          <Data name="Airport"><value>Bahrain International Airport</value></Data>
+          <Data name="Country"><value>Bahrain</value></Data>
+          <Data name="Region"><value>Middle East</value></Data>
+          <Data name="Type"><value>International</value></Data>
+          <Data name="Schedule"><value>Year-round Scheduled</value></Data>
+          <Data name="Flight Time"><value>3h 55m</value></Data>
+          <Data name="Distance (km)"><value>2248</value></Data>
+          <Data name="Airlines"><value>Gulf Air</value></Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>50.6336,26.2708,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Jeddah (JED)</name>
+        <description><![CDATA[<b>King Abdulaziz International Airport (JED)</b><br/>Location: Jeddah, Saudi Arabia (Middle East)<br/>Flight Time: ~5h 15m non-stop<br/>Distance from AMD: 3,438 km (2,136 mi)<br/>Schedule: Year-round Scheduled<br/>Airlines: Saudia, Akasa Air, IndiGo<br/><a href="https://www.google.com/travel/flights?q=Flights%20from%20AMD%20to%20JED%20nonstop">Search Direct Flights on Google Flights</a>]]></description>
+        <styleUrl>#intlStyle</styleUrl>
+        <ExtendedData>
+          <Data name="IATA"><value>JED</value></Data>
+          <Data name="Airport"><value>King Abdulaziz International Airport</value></Data>
+          <Data name="Country"><value>Saudi Arabia</value></Data>
+          <Data name="Region"><value>Middle East</value></Data>
+          <Data name="Type"><value>International</value></Data>
+          <Data name="Schedule"><value>Year-round Scheduled</value></Data>
+          <Data name="Flight Time"><value>5h 15m</value></Data>
+          <Data name="Distance (km)"><value>3438</value></Data>
+          <Data name="Airlines"><value>Saudia, Akasa Air, IndiGo</value></Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>39.1565,21.6796,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Madinah (MED)</name>
+        <description><![CDATA[<b>Prince Mohammad bin Abdulaziz International Airport (MED)</b><br/>Location: Madinah, Saudi Arabia (Middle East)<br/>Flight Time: ~5h 10m non-stop<br/>Distance from AMD: 3,346 km (2,079 mi)<br/>Schedule: Seasonal / Periodic<br/>Airlines: Saudia<br/><a href="https://www.google.com/travel/flights?q=Flights%20from%20AMD%20to%20MED%20nonstop">Search Direct Flights on Google Flights</a>]]></description>
+        <styleUrl>#intlSeasonalStyle</styleUrl>
+        <ExtendedData>
+          <Data name="IATA"><value>MED</value></Data>
+          <Data name="Airport"><value>Prince Mohammad bin Abdulaziz International Airport</value></Data>
+          <Data name="Country"><value>Saudi Arabia</value></Data>
+          <Data name="Region"><value>Middle East</value></Data>
+          <Data name="Type"><value>International</value></Data>
+          <Data name="Schedule"><value>Seasonal / Periodic</value></Data>
+          <Data name="Flight Time"><value>5h 10m</value></Data>
+          <Data name="Distance (km)"><value>3346</value></Data>
+          <Data name="Airlines"><value>Saudia</value></Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>39.7051,24.5534,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Najaf (NJF)</name>
+        <description><![CDATA[<b>Al Najaf International Airport (NJF)</b><br/>Location: Najaf, Iraq (Middle East)<br/>Flight Time: ~4h 40m non-stop<br/>Distance from AMD: 2,944 km (1,829 mi)<br/>Schedule: Seasonal / Periodic<br/>Airlines: Iraqi Airways<br/><a href="https://www.google.com/travel/flights?q=Flights%20from%20AMD%20to%20NJF%20nonstop">Search Direct Flights on Google Flights</a>]]></description>
+        <styleUrl>#intlSeasonalStyle</styleUrl>
+        <ExtendedData>
+          <Data name="IATA"><value>NJF</value></Data>
+          <Data name="Airport"><value>Al Najaf International Airport</value></Data>
+          <Data name="Country"><value>Iraq</value></Data>
+          <Data name="Region"><value>Middle East</value></Data>
+          <Data name="Type"><value>International</value></Data>
+          <Data name="Schedule"><value>Seasonal / Periodic</value></Data>
+          <Data name="Flight Time"><value>4h 40m</value></Data>
+          <Data name="Distance (km)"><value>2944</value></Data>
+          <Data name="Airlines"><value>Iraqi Airways</value></Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>44.4043,31.9897,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Colombo (CMB)</name>
+        <description><![CDATA[<b>Bandaranaike International Airport (CMB)</b><br/>Location: Colombo, Sri Lanka (South Asia)<br/>Flight Time: ~3h 05m non-stop<br/>Distance from AMD: 1,930 km (1,199 mi)<br/>Schedule: Year-round Scheduled<br/>Airlines: SriLankan Airlines, FitsAir<br/><a href="https://www.google.com/travel/flights?q=Flights%20from%20AMD%20to%20CMB%20nonstop">Search Direct Flights on Google Flights</a>]]></description>
+        <styleUrl>#intlStyle</styleUrl>
+        <ExtendedData>
+          <Data name="IATA"><value>CMB</value></Data>
+          <Data name="Airport"><value>Bandaranaike International Airport</value></Data>
+          <Data name="Country"><value>Sri Lanka</value></Data>
+          <Data name="Region"><value>South Asia</value></Data>
+          <Data name="Type"><value>International</value></Data>
+          <Data name="Schedule"><value>Year-round Scheduled</value></Data>
+          <Data name="Flight Time"><value>3h 05m</value></Data>
+          <Data name="Distance (km)"><value>1930</value></Data>
+          <Data name="Airlines"><value>SriLankan Airlines, FitsAir</value></Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>79.8841,7.1808,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Singapore (SIN)</name>
+        <description><![CDATA[<b>Singapore Changi Airport (SIN)</b><br/>Location: Singapore, Singapore (Southeast Asia)<br/>Flight Time: ~5h 40m non-stop<br/>Distance from AMD: 4,155 km (2,582 mi)<br/>Schedule: Year-round Scheduled<br/>Airlines: Singapore Airlines, IndiGo<br/><a href="https://www.google.com/travel/flights?q=Flights%20from%20AMD%20to%20SIN%20nonstop">Search Direct Flights on Google Flights</a>]]></description>
+        <styleUrl>#intlStyle</styleUrl>
+        <ExtendedData>
+          <Data name="IATA"><value>SIN</value></Data>
+          <Data name="Airport"><value>Singapore Changi Airport</value></Data>
+          <Data name="Country"><value>Singapore</value></Data>
+          <Data name="Region"><value>Southeast Asia</value></Data>
+          <Data name="Type"><value>International</value></Data>
+          <Data name="Schedule"><value>Year-round Scheduled</value></Data>
+          <Data name="Flight Time"><value>5h 40m</value></Data>
+          <Data name="Distance (km)"><value>4155</value></Data>
+          <Data name="Airlines"><value>Singapore Airlines, IndiGo</value></Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>103.9915,1.3644,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Kuala Lumpur (KUL)</name>
+        <description><![CDATA[<b>Kuala Lumpur International Airport (KUL)</b><br/>Location: Kuala Lumpur, Malaysia (Southeast Asia)<br/>Flight Time: ~5h 25m non-stop<br/>Distance from AMD: 3,861 km (2,399 mi)<br/>Schedule: Year-round Scheduled<br/>Airlines: Malaysia Airlines, AirAsia, Batik Air Malaysia<br/><a href="https://www.google.com/travel/flights?q=Flights%20from%20AMD%20to%20KUL%20nonstop">Search Direct Flights on Google Flights</a>]]></description>
+        <styleUrl>#intlStyle</styleUrl>
+        <ExtendedData>
+          <Data name="IATA"><value>KUL</value></Data>
+          <Data name="Airport"><value>Kuala Lumpur International Airport</value></Data>
+          <Data name="Country"><value>Malaysia</value></Data>
+          <Data name="Region"><value>Southeast Asia</value></Data>
+          <Data name="Type"><value>International</value></Data>
+          <Data name="Schedule"><value>Year-round Scheduled</value></Data>
+          <Data name="Flight Time"><value>5h 25m</value></Data>
+          <Data name="Distance (km)"><value>3861</value></Data>
+          <Data name="Airlines"><value>Malaysia Airlines, AirAsia, Batik Air Malaysia</value></Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>101.7099,2.7456,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Bangkok (Suvarnabhumi) (BKK)</name>
+        <description><![CDATA[<b>Suvarnabhumi Airport (BKK)</b><br/>Location: Bangkok (Suvarnabhumi), Thailand (Southeast Asia)<br/>Flight Time: ~4h 30m non-stop<br/>Distance from AMD: 3,138 km (1,950 mi)<br/>Schedule: Year-round Scheduled<br/>Airlines: Thai Airways<br/><a href="https://www.google.com/travel/flights?q=Flights%20from%20AMD%20to%20BKK%20nonstop">Search Direct Flights on Google Flights</a>]]></description>
+        <styleUrl>#intlStyle</styleUrl>
+        <ExtendedData>
+          <Data name="IATA"><value>BKK</value></Data>
+          <Data name="Airport"><value>Suvarnabhumi Airport</value></Data>
+          <Data name="Country"><value>Thailand</value></Data>
+          <Data name="Region"><value>Southeast Asia</value></Data>
+          <Data name="Type"><value>International</value></Data>
+          <Data name="Schedule"><value>Year-round Scheduled</value></Data>
+          <Data name="Flight Time"><value>4h 30m</value></Data>
+          <Data name="Distance (km)"><value>3138</value></Data>
+          <Data name="Airlines"><value>Thai Airways</value></Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>100.7501,13.69,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Bangkok (Don Mueang) (DMK)</name>
+        <description><![CDATA[<b>Don Mueang International Airport (DMK)</b><br/>Location: Bangkok (Don Mueang), Thailand (Southeast Asia)<br/>Flight Time: ~4h 25m non-stop<br/>Distance from AMD: 3,114 km (1,935 mi)<br/>Schedule: Year-round Scheduled<br/>Airlines: Thai AirAsia, Thai Lion Air<br/><a href="https://www.google.com/travel/flights?q=Flights%20from%20AMD%20to%20DMK%20nonstop">Search Direct Flights on Google Flights</a>]]></description>
+        <styleUrl>#intlStyle</styleUrl>
+        <ExtendedData>
+          <Data name="IATA"><value>DMK</value></Data>
+          <Data name="Airport"><value>Don Mueang International Airport</value></Data>
+          <Data name="Country"><value>Thailand</value></Data>
+          <Data name="Region"><value>Southeast Asia</value></Data>
+          <Data name="Type"><value>International</value></Data>
+          <Data name="Schedule"><value>Year-round Scheduled</value></Data>
+          <Data name="Flight Time"><value>4h 25m</value></Data>
+          <Data name="Distance (km)"><value>3114</value></Data>
+          <Data name="Airlines"><value>Thai AirAsia, Thai Lion Air</value></Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>100.6067,13.9126,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Ho Chi Minh City (SGN)</name>
+        <description><![CDATA[<b>Tan Son Nhat International Airport (SGN)</b><br/>Location: Ho Chi Minh City, Vietnam (Southeast Asia)<br/>Flight Time: ~5h 20m non-stop<br/>Distance from AMD: 3,854 km (2,395 mi)<br/>Schedule: Year-round Scheduled<br/>Airlines: VietJet Air<br/><a href="https://www.google.com/travel/flights?q=Flights%20from%20AMD%20to%20SGN%20nonstop">Search Direct Flights on Google Flights</a>]]></description>
+        <styleUrl>#intlStyle</styleUrl>
+        <ExtendedData>
+          <Data name="IATA"><value>SGN</value></Data>
+          <Data name="Airport"><value>Tan Son Nhat International Airport</value></Data>
+          <Data name="Country"><value>Vietnam</value></Data>
+          <Data name="Region"><value>Southeast Asia</value></Data>
+          <Data name="Type"><value>International</value></Data>
+          <Data name="Schedule"><value>Year-round Scheduled</value></Data>
+          <Data name="Flight Time"><value>5h 20m</value></Data>
+          <Data name="Distance (km)"><value>3854</value></Data>
+          <Data name="Airlines"><value>VietJet Air</value></Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>106.6519,10.8188,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Hanoi (HAN)</name>
+        <description><![CDATA[<b>Noi Bai International Airport (HAN)</b><br/>Location: Hanoi, Vietnam (Southeast Asia)<br/>Flight Time: ~4h 50m non-stop<br/>Distance from AMD: 3,415 km (2,122 mi)<br/>Schedule: Year-round Scheduled<br/>Airlines: VietJet Air<br/><a href="https://www.google.com/travel/flights?q=Flights%20from%20AMD%20to%20HAN%20nonstop">Search Direct Flights on Google Flights</a>]]></description>
+        <styleUrl>#intlStyle</styleUrl>
+        <ExtendedData>
+          <Data name="IATA"><value>HAN</value></Data>
+          <Data name="Airport"><value>Noi Bai International Airport</value></Data>
+          <Data name="Country"><value>Vietnam</value></Data>
+          <Data name="Region"><value>Southeast Asia</value></Data>
+          <Data name="Type"><value>International</value></Data>
+          <Data name="Schedule"><value>Year-round Scheduled</value></Data>
+          <Data name="Flight Time"><value>4h 50m</value></Data>
+          <Data name="Distance (km)"><value>3415</value></Data>
+          <Data name="Airlines"><value>VietJet Air</value></Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>105.8072,21.2212,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Da Nang (DAD)</name>
+        <description><![CDATA[<b>Da Nang International Airport (DAD)</b><br/>Location: Da Nang, Vietnam (Southeast Asia)<br/>Flight Time: ~5h 15m non-stop<br/>Distance from AMD: 3,798 km (2,360 mi)<br/>Schedule: Seasonal / Periodic<br/>Airlines: VietJet Air<br/><a href="https://www.google.com/travel/flights?q=Flights%20from%20AMD%20to%20DAD%20nonstop">Search Direct Flights on Google Flights</a>]]></description>
+        <styleUrl>#intlSeasonalStyle</styleUrl>
+        <ExtendedData>
+          <Data name="IATA"><value>DAD</value></Data>
+          <Data name="Airport"><value>Da Nang International Airport</value></Data>
+          <Data name="Country"><value>Vietnam</value></Data>
+          <Data name="Region"><value>Southeast Asia</value></Data>
+          <Data name="Type"><value>International</value></Data>
+          <Data name="Schedule"><value>Seasonal / Periodic</value></Data>
+          <Data name="Flight Time"><value>5h 15m</value></Data>
+          <Data name="Distance (km)"><value>3798</value></Data>
+          <Data name="Airlines"><value>VietJet Air</value></Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>108.1994,16.0439,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Phu Quoc (PQC)</name>
+        <description><![CDATA[<b>Phu Quoc International Airport (PQC)</b><br/>Location: Phu Quoc, Vietnam (Southeast Asia)<br/>Flight Time: ~5h 05m non-stop<br/>Distance from AMD: 3,625 km (2,252 mi)<br/>Schedule: Seasonal / Periodic<br/>Airlines: Sun PhuQuoc Airways, VietJet Air<br/><a href="https://www.google.com/travel/flights?q=Flights%20from%20AMD%20to%20PQC%20nonstop">Search Direct Flights on Google Flights</a>]]></description>
+        <styleUrl>#intlSeasonalStyle</styleUrl>
+        <ExtendedData>
+          <Data name="IATA"><value>PQC</value></Data>
+          <Data name="Airport"><value>Phu Quoc International Airport</value></Data>
+          <Data name="Country"><value>Vietnam</value></Data>
+          <Data name="Region"><value>Southeast Asia</value></Data>
+          <Data name="Type"><value>International</value></Data>
+          <Data name="Schedule"><value>Seasonal / Periodic</value></Data>
+          <Data name="Flight Time"><value>5h 05m</value></Data>
+          <Data name="Distance (km)"><value>3625</value></Data>
+          <Data name="Airlines"><value>Sun PhuQuoc Airways, VietJet Air</value></Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>103.9931,10.1698,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>London (Gatwick) (LGW)</name>
+        <description><![CDATA[<b>London Gatwick Airport (LGW)</b><br/>Location: London (Gatwick), United Kingdom (Europe)<br/>Flight Time: ~10h 15m non-stop<br/>Distance from AMD: 6,849 km (4,256 mi)<br/>Schedule: Year-round Scheduled<br/>Airlines: Air India<br/><a href="https://www.google.com/travel/flights?q=Flights%20from%20AMD%20to%20LGW%20nonstop">Search Direct Flights on Google Flights</a>]]></description>
+        <styleUrl>#intlStyle</styleUrl>
+        <ExtendedData>
+          <Data name="IATA"><value>LGW</value></Data>
+          <Data name="Airport"><value>London Gatwick Airport</value></Data>
+          <Data name="Country"><value>United Kingdom</value></Data>
+          <Data name="Region"><value>Europe</value></Data>
+          <Data name="Type"><value>International</value></Data>
+          <Data name="Schedule"><value>Year-round Scheduled</value></Data>
+          <Data name="Flight Time"><value>10h 15m</value></Data>
+          <Data name="Distance (km)"><value>6849</value></Data>
+          <Data name="Airlines"><value>Air India</value></Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>-0.1821,51.1537,0</coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+  </Document>
+</kml>

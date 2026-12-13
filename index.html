@@ -1,0 +1,2212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Direct Flights from Ahmedabad (AMD) — Interactive Google Map Overlay</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+    crossorigin=""
+  />
+  <style>
+    :root {
+      --bg-surface: #ffffff;
+      --bg-subtle: #f8fafc;
+      --bg-hover: #f1f5f9;
+      --text-primary: #1f2937;
+      --text-secondary: #4b5563;
+      --text-muted: #6b7280;
+      --border: #e5e7eb;
+      --google-blue: #1a73e8;
+      --google-blue-dark: #1557b0;
+      --google-red: #ea4335;
+      --google-amber: #f59e0b;
+      --google-green: #188038;
+      --seasonal-intl: #f97316;
+      --seasonal-dom: #9333ea;
+      --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.14), 0 1px 2px rgba(0, 0, 0, 0.08);
+      --shadow-md: 0 4px 14px rgba(0, 0, 0, 0.14), 0 1px 4px rgba(0, 0, 0, 0.08);
+      --shadow-lg: 0 12px 32px rgba(0, 0, 0, 0.22);
+      --sidebar-width: 370px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html, body {
+      height: 100%;
+      width: 100%;
+      overflow: hidden;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      color: var(--text-primary);
+      background: #e5e7eb;
+    }
+
+    /* Map containers */
+    #map-wrapper {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+    }
+
+    #leaflet-map, #google-map {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+    }
+
+    #google-map {
+      display: none;
+    }
+
+    /* Hide default leaflet zoom to place our own cleanly */
+    .leaflet-top.leaflet-left {
+      display: none;
+    }
+
+    /* Top floating bar (Google Maps style) */
+    .top-overlay {
+      position: fixed;
+      top: 14px;
+      left: 14px;
+      right: 14px;
+      z-index: 1000;
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      pointer-events: none;
+    }
+
+    .top-overlay > * {
+      pointer-events: auto;
+    }
+
+    .search-column {
+      width: var(--sidebar-width);
+      max-width: calc(100vw - 28px);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+
+    .search-box {
+      display: flex;
+      align-items: center;
+      background: var(--bg-surface);
+      border-radius: 28px;
+      height: 48px;
+      padding: 0 8px 0 12px;
+      box-shadow: var(--shadow-md);
+      border: 1px solid rgba(0, 0, 0, 0.06);
+      gap: 8px;
+    }
+
+    .icon-btn {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      border: none;
+      background: transparent;
+      color: var(--text-secondary);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: background 0.15s, color 0.15s;
+      flex-shrink: 0;
+    }
+
+    .icon-btn:hover {
+      background: var(--bg-hover);
+      color: var(--text-primary);
+    }
+
+    .search-input {
+      flex: 1;
+      border: none;
+      outline: none;
+      font-size: 14px;
+      font-family: inherit;
+      color: var(--text-primary);
+      background: transparent;
+      min-width: 0;
+    }
+
+    .search-input::placeholder {
+      color: var(--text-muted);
+    }
+
+    .hub-badge {
+      background: #fef3c7;
+      color: #92400e;
+      font-weight: 700;
+      font-size: 11px;
+      padding: 4px 8px;
+      border-radius: 12px;
+      letter-spacing: 0.04em;
+      flex-shrink: 0;
+    }
+
+    /* Filter chips strip (to the right of search box, like Google Maps) */
+    .chips-strip {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex: 1;
+      min-width: 0;
+      overflow-x: auto;
+      padding: 4px 2px;
+      scrollbar-width: none;
+    }
+    .chips-strip::-webkit-scrollbar {
+      display: none;
+    }
+
+    .chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      height: 36px;
+      padding: 0 14px;
+      border-radius: 20px;
+      border: 1px solid rgba(0, 0, 0, 0.06);
+      background: var(--bg-surface);
+      color: var(--text-primary);
+      font-size: 13px;
+      font-weight: 500;
+      font-family: inherit;
+      cursor: pointer;
+      box-shadow: var(--shadow-sm);
+      white-space: nowrap;
+      transition: background 0.15s, color 0.15s, transform 0.1s;
+    }
+
+    .chip:hover {
+      background: var(--bg-hover);
+    }
+
+    .chip.active {
+      background: #e8f0fe;
+      color: var(--google-blue);
+      border-color: rgba(26, 115, 232, 0.25);
+      font-weight: 600;
+    }
+
+    .chip .dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      flex-shrink: 0;
+    }
+
+    .airline-select {
+      height: 36px;
+      padding: 0 28px 0 12px;
+      border-radius: 20px;
+      border: 1px solid rgba(0, 0, 0, 0.06);
+      background: var(--bg-surface) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%234b5563' stroke-width='2.5'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E") no-repeat right 10px center;
+      appearance: none;
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--text-primary);
+      cursor: pointer;
+      box-shadow: var(--shadow-sm);
+      outline: none;
+      max-width: 190px;
+    }
+
+    .airline-select.active {
+      background-color: #e8f0fe;
+      color: var(--google-blue);
+      font-weight: 600;
+    }
+
+    /* Top-right action buttons */
+    .top-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+      padding-top: 4px;
+    }
+
+    .action-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      height: 36px;
+      padding: 0 13px;
+      border-radius: 20px;
+      border: 1px solid rgba(0, 0, 0, 0.08);
+      background: var(--bg-surface);
+      color: var(--text-primary);
+      font-size: 12.5px;
+      font-weight: 600;
+      font-family: inherit;
+      cursor: pointer;
+      box-shadow: var(--shadow-sm);
+      white-space: nowrap;
+      transition: background 0.15s, box-shadow 0.15s;
+    }
+
+    .action-pill:hover {
+      background: var(--bg-hover);
+      box-shadow: var(--shadow-md);
+    }
+
+    .action-pill.primary {
+      background: var(--google-blue);
+      color: #ffffff;
+      border-color: transparent;
+    }
+
+    .action-pill.primary:hover {
+      background: var(--google-blue-dark);
+    }
+
+    .status-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: #10b981;
+    }
+
+    /* Collapsible Left Side Panel */
+    .sidebar {
+      position: fixed;
+      top: 72px;
+      left: 14px;
+      bottom: 84px;
+      width: var(--sidebar-width);
+      max-width: calc(100vw - 28px);
+      background: var(--bg-surface);
+      border-radius: 16px;
+      box-shadow: var(--shadow-md);
+      z-index: 950;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      transition: transform 0.25s cubic-bezier(0.2, 0.8, 0.2, 1), opacity 0.2s;
+      border: 1px solid rgba(0, 0, 0, 0.06);
+    }
+
+    .sidebar.collapsed {
+      transform: translateX(calc(-100% - 24px));
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    .sidebar-header {
+      padding: 14px 16px 12px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      background: var(--bg-subtle);
+    }
+
+    .sidebar-title {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--text-primary);
+    }
+
+    .sidebar-subtitle {
+      font-size: 12px;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+
+    .sort-select {
+      font-size: 12px;
+      font-family: inherit;
+      padding: 5px 8px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: #fff;
+      color: var(--text-secondary);
+      cursor: pointer;
+    }
+
+    .dest-list {
+      flex: 1;
+      overflow-y: auto;
+      padding: 6px;
+    }
+
+    .dest-item {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      padding: 10px 10px;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: background 0.12s;
+      border: 1px solid transparent;
+    }
+
+    .dest-item:hover {
+      background: var(--bg-hover);
+    }
+
+    .dest-item.selected {
+      background: #eff6ff;
+      border-color: rgba(26, 115, 232, 0.28);
+    }
+
+    .iata-badge {
+      width: 44px;
+      height: 36px;
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 12.5px;
+      letter-spacing: 0.04em;
+      flex-shrink: 0;
+      color: #fff;
+    }
+
+    .iata-badge.intl { background: var(--google-red); }
+    .iata-badge.intl-seasonal { background: var(--seasonal-intl); }
+    .iata-badge.dom { background: var(--google-blue); }
+    .iata-badge.dom-seasonal { background: var(--seasonal-dom); }
+
+    .dest-main {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .dest-city {
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--text-primary);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .seasonal-tag {
+      font-size: 10px;
+      font-weight: 600;
+      padding: 1px 6px;
+      border-radius: 999px;
+      background: #ffedd5;
+      color: #c2410c;
+    }
+
+    .dest-meta {
+      font-size: 12px;
+      color: var(--text-muted);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      margin-top: 2px;
+    }
+
+    .dest-right {
+      text-align: right;
+      flex-shrink: 0;
+    }
+
+    .dest-duration {
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--text-primary);
+    }
+
+    .dest-dist {
+      font-size: 11px;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+
+    /* Selected destination detail panel inside sidebar */
+    .detail-pane {
+      display: none;
+      flex-direction: column;
+      height: 100%;
+      overflow-y: auto;
+    }
+
+    .detail-pane.visible {
+      display: flex;
+    }
+
+    .detail-hero {
+      padding: 16px;
+      background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+      color: #fff;
+      position: relative;
+    }
+
+    .detail-back {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      background: rgba(255, 255, 255, 0.14);
+      border: none;
+      color: #fff;
+      padding: 5px 10px;
+      border-radius: 16px;
+      font-size: 12px;
+      font-weight: 500;
+      cursor: pointer;
+      margin-bottom: 12px;
+    }
+
+    .detail-back:hover {
+      background: rgba(255, 255, 255, 0.24);
+    }
+
+    .detail-route-line {
+      font-size: 12px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #93c5fd;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+
+    .detail-city-title {
+      font-size: 22px;
+      font-weight: 700;
+      line-height: 1.2;
+    }
+
+    .detail-airport-name {
+      font-size: 12.5px;
+      color: #cbd5e1;
+      margin-top: 4px;
+    }
+
+    .detail-body {
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .metrics-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+    }
+
+    .metric-card {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 10px 12px;
+    }
+
+    .metric-label {
+      font-size: 11px;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      font-weight: 600;
+    }
+
+    .metric-value {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-top: 3px;
+    }
+
+    .section-heading {
+      font-size: 11.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--text-muted);
+      margin-bottom: 8px;
+    }
+
+    .airline-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .airline-chip {
+      font-size: 12px;
+      font-weight: 500;
+      padding: 5px 10px;
+      border-radius: 14px;
+      background: #f1f5f9;
+      color: var(--text-primary);
+      border: 1px solid var(--border);
+      cursor: pointer;
+      transition: background 0.15s, border-color 0.15s;
+    }
+
+    .airline-chip:hover {
+      background: #e8f0fe;
+      color: var(--google-blue);
+      border-color: rgba(26, 115, 232, 0.3);
+    }
+
+    .detail-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .ext-link-btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      text-decoration: none;
+      padding: 10px 14px;
+      border-radius: 10px;
+      font-size: 13px;
+      font-weight: 600;
+      transition: background 0.15s, transform 0.1s;
+    }
+
+    .ext-link-btn.gmaps {
+      background: var(--google-blue);
+      color: #fff;
+    }
+    .ext-link-btn.gmaps:hover {
+      background: var(--google-blue-dark);
+    }
+
+    .ext-link-btn.gflights {
+      background: #ecfdf5;
+      color: #065f46;
+      border: 1px solid #a7f3d0;
+    }
+    .ext-link-btn.gflights:hover {
+      background: #d1fae5;
+    }
+
+    /* Bottom-left Map Type Switcher (Google Maps thumbnail style) */
+    .layers-bar {
+      position: fixed;
+      bottom: 18px;
+      left: 14px;
+      z-index: 950;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--bg-surface);
+      padding: 5px;
+      border-radius: 12px;
+      box-shadow: var(--shadow-md);
+      border: 1px solid rgba(0, 0, 0, 0.08);
+    }
+
+    .layer-btn {
+      padding: 7px 12px;
+      border-radius: 8px;
+      border: none;
+      background: transparent;
+      color: var(--text-secondary);
+      font-size: 12px;
+      font-weight: 600;
+      font-family: inherit;
+      cursor: pointer;
+      transition: background 0.15s, color 0.15s;
+    }
+
+    .layer-btn:hover {
+      background: var(--bg-hover);
+      color: var(--text-primary);
+    }
+
+    .layer-btn.active {
+      background: #e8f0fe;
+      color: var(--google-blue);
+    }
+
+    /* Bottom-right Map Controls & Legend */
+    .right-controls {
+      position: fixed;
+      bottom: 24px;
+      right: 14px;
+      z-index: 950;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 10px;
+    }
+
+    body.gmaps-active .right-controls {
+      bottom: 205px;
+    }
+
+    .toggle-group {
+      background: var(--bg-surface);
+      border-radius: 12px;
+      box-shadow: var(--shadow-md);
+      border: 1px solid rgba(0, 0, 0, 0.08);
+      padding: 6px;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .toggle-btn {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      padding: 6px 10px;
+      border: none;
+      border-radius: 8px;
+      background: transparent;
+      color: var(--text-secondary);
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      white-space: nowrap;
+      text-align: left;
+    }
+
+    .toggle-btn:hover {
+      background: var(--bg-hover);
+    }
+
+    .toggle-btn.active {
+      background: #e8f0fe;
+      color: var(--google-blue);
+    }
+
+    .zoom-stack {
+      background: var(--bg-surface);
+      border-radius: 12px;
+      box-shadow: var(--shadow-md);
+      border: 1px solid rgba(0, 0, 0, 0.08);
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+
+    .zoom-btn {
+      width: 38px;
+      height: 36px;
+      border: none;
+      background: transparent;
+      color: var(--text-primary);
+      font-size: 18px;
+      font-weight: 600;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .zoom-btn:hover {
+      background: var(--bg-hover);
+    }
+
+    .zoom-btn + .zoom-btn {
+      border-top: 1px solid var(--border);
+    }
+
+    /* Legend bar (bottom center) */
+    .legend-pill {
+      position: fixed;
+      bottom: 18px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 940;
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(8px);
+      border: 1px solid rgba(0, 0, 0, 0.08);
+      box-shadow: var(--shadow-sm);
+      border-radius: 20px;
+      padding: 7px 14px;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      font-size: 11.5px;
+      font-weight: 500;
+      color: var(--text-secondary);
+      white-space: nowrap;
+    }
+
+    .legend-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .legend-dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      display: inline-block;
+    }
+
+    /* Custom Leaflet Markers */
+    .amd-hub-marker {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background: #f59e0b;
+      border: 3px solid #fff;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.35), 0 0 0 4px rgba(245, 158, 11, 0.32);
+      color: #fff;
+      font-size: 13px;
+      font-weight: 800;
+    }
+
+    .airport-pin {
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      border: 2.5px solid #ffffff;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.32);
+      transition: transform 0.15s ease;
+    }
+
+    .airport-pin:hover,
+    .airport-pin.active {
+      transform: scale(1.45);
+      box-shadow: 0 3px 10px rgba(0, 0, 0, 0.45);
+    }
+
+    .airport-pin.intl { background: var(--google-red); }
+    .airport-pin.intl-seasonal { background: var(--seasonal-intl); }
+    .airport-pin.dom { background: var(--google-blue); }
+    .airport-pin.dom-seasonal { background: var(--seasonal-dom); }
+
+    .iata-tooltip {
+      background: rgba(15, 23, 42, 0.88) !important;
+      color: #fff !important;
+      border: none !important;
+      border-radius: 5px !important;
+      padding: 2px 5px !important;
+      font-family: 'Inter', sans-serif !important;
+      font-size: 10.5px !important;
+      font-weight: 700 !important;
+      letter-spacing: 0.03em !important;
+      box-shadow: 0 1px 4px rgba(0,0,0,0.3) !important;
+    }
+    .iata-tooltip::before {
+      display: none !important;
+    }
+
+    /* Leaflet popup polish */
+    .leaflet-popup-content-wrapper {
+      border-radius: 14px !important;
+      box-shadow: var(--shadow-lg) !important;
+      padding: 0 !important;
+      overflow: hidden;
+    }
+    .leaflet-popup-content {
+      margin: 0 !important;
+      width: 270px !important;
+      font-family: 'Inter', sans-serif !important;
+    }
+
+    .popup-card {
+      padding: 14px;
+    }
+    .popup-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 6px;
+    }
+    .popup-title {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--text-primary);
+    }
+    .popup-code {
+      font-size: 11px;
+      font-weight: 700;
+      color: #fff;
+      padding: 2px 7px;
+      border-radius: 6px;
+    }
+    .popup-sub {
+      font-size: 12px;
+      color: var(--text-muted);
+      margin-bottom: 10px;
+    }
+    .popup-stats {
+      display: flex;
+      gap: 10px;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--text-primary);
+      background: var(--bg-subtle);
+      padding: 7px 9px;
+      border-radius: 8px;
+      margin-bottom: 9px;
+    }
+    .popup-airlines {
+      font-size: 11.5px;
+      color: var(--text-secondary);
+      margin-bottom: 11px;
+      line-height: 1.4;
+    }
+    .popup-links {
+      display: flex;
+      gap: 6px;
+    }
+    .popup-link {
+      flex: 1;
+      text-align: center;
+      text-decoration: none;
+      font-size: 11.5px;
+      font-weight: 600;
+      padding: 7px 8px;
+      border-radius: 8px;
+    }
+    .popup-link.maps {
+      background: var(--google-blue);
+      color: #fff !important;
+    }
+    .popup-link.flights {
+      background: #f1f5f9;
+      color: var(--text-primary) !important;
+    }
+
+    /* Modals */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.52);
+      backdrop-filter: blur(3px);
+      z-index: 2000;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal-card {
+      background: var(--bg-surface);
+      border-radius: 18px;
+      width: 100%;
+      max-width: 500px;
+      box-shadow: var(--shadow-lg);
+      overflow: hidden;
+    }
+
+    .modal-header {
+      padding: 18px 20px 14px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .modal-title {
+      font-size: 16px;
+      font-weight: 700;
+    }
+
+    .modal-body {
+      padding: 18px 20px 20px;
+      font-size: 13.5px;
+      line-height: 1.55;
+      color: var(--text-secondary);
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .step-list {
+      padding-left: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .step-list a {
+      color: var(--google-blue);
+      font-weight: 600;
+    }
+
+    .text-input {
+      width: 100%;
+      padding: 10px 12px;
+      border-radius: 10px;
+      border: 1px solid #d1d5db;
+      font-family: inherit;
+      font-size: 13.5px;
+      outline: none;
+    }
+
+    .text-input:focus {
+      border-color: var(--google-blue);
+      box-shadow: 0 0 0 3px rgba(26, 115, 232, 0.15);
+    }
+
+    .modal-footer {
+      display: flex;
+      justify-content: flex-end;
+      gap: 8px;
+      margin-top: 4px;
+    }
+
+    .btn {
+      padding: 9px 15px;
+      border-radius: 10px;
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      border: 1px solid var(--border);
+      background: #fff;
+      color: var(--text-primary);
+    }
+
+    .btn:hover {
+      background: var(--bg-hover);
+    }
+
+    .btn.primary {
+      background: var(--google-blue);
+      color: #fff;
+      border-color: transparent;
+    }
+
+    .btn.primary:hover {
+      background: var(--google-blue-dark);
+    }
+
+    .btn.danger {
+      color: #b91c1c;
+      border-color: #fecaca;
+      background: #fef2f2;
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      top: 76px;
+      left: 50%;
+      transform: translateX(-50%) translateY(-10px);
+      background: #111827;
+      color: #fff;
+      padding: 10px 16px;
+      border-radius: 24px;
+      font-size: 13px;
+      font-weight: 500;
+      box-shadow: var(--shadow-lg);
+      z-index: 3000;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s, transform 0.2s;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    @media (max-width: 900px) {
+      .legend-pill {
+        display: none;
+      }
+      .top-overlay {
+        flex-wrap: wrap;
+      }
+      .top-actions {
+        margin-left: auto;
+      }
+      .sidebar {
+        top: 122px;
+        bottom: 72px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div id="map-wrapper">
+    <div id="leaflet-map"></div>
+    <div id="google-map"></div>
+  </div>
+
+  <!-- Top Floating Google Maps Style Bar -->
+  <div class="top-overlay">
+    <div class="search-column">
+      <div class="search-box">
+        <button class="icon-btn" id="toggle-sidebar-btn" title="Toggle destinations list" aria-label="Toggle destinations list">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="18" x2="21" y2="18" />
+          </svg>
+        </button>
+        <input
+          type="text"
+          id="search-input"
+          class="search-input"
+          placeholder="Search city, IATA, country, airline… (/)"
+          autocomplete="off"
+        />
+        <button class="icon-btn" id="clear-search-btn" title="Clear search" style="display: none;">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+            <line x1="18" y1="6" x2="6" y2="18" />
+            <line x1="6" y1="6" x2="18" y2="18" />
+          </svg>
+        </button>
+        <span class="hub-badge" title="Sardar Vallabhbhai Patel International Airport">AMD</span>
+      </div>
+    </div>
+
+    <div class="chips-strip" id="filter-chips">
+      <button class="chip active" data-filter="all">All <span id="count-all"></span></button>
+      <button class="chip" data-filter="international"><span class="dot" style="background: var(--google-red);"></span>International <span id="count-intl"></span></button>
+      <button class="chip" data-filter="domestic"><span class="dot" style="background: var(--google-blue);"></span>Domestic <span id="count-dom"></span></button>
+      <button class="chip" data-filter="Middle East">Middle East</button>
+      <button class="chip" data-filter="Southeast Asia">Southeast Asia</button>
+      <button class="chip" data-filter="Europe">Europe</button>
+      <button class="chip" data-filter="year-round">Year-round</button>
+      <button class="chip" data-filter="seasonal">Seasonal</button>
+      <select id="airline-filter" class="airline-select" title="Filter by airline">
+        <option value="all">All Airlines</option>
+      </select>
+    </div>
+
+    <div class="top-actions">
+      <button class="action-pill" id="open-kml-modal-btn" title="Export or import overlay into Google My Maps">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+          <polyline points="7 10 12 15 17 10" />
+          <line x1="12" y1="15" x2="12" y2="3" />
+        </svg>
+        Google My Maps (.KML)
+      </button>
+      <button class="action-pill primary" id="open-api-modal-btn" title="Connect a Google Maps JavaScript API key for Street View & native clickable POIs">
+        <span class="status-dot" id="engine-dot"></span>
+        <span id="engine-label">Google Maps API</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Left Collapsible Sidebar -->
+  <aside class="sidebar" id="sidebar">
+    <!-- List view -->
+    <div id="list-view" style="display: flex; flex-direction: column; height: 100%;">
+      <div class="sidebar-header">
+        <div>
+          <div class="sidebar-title" id="sidebar-title">56 Direct Destinations from AMD</div>
+          <div class="sidebar-subtitle" id="sidebar-subtitle">Ahmedabad • Non-stop flights</div>
+        </div>
+        <select id="sort-select" class="sort-select" aria-label="Sort destinations">
+          <option value="type">Intl first</option>
+          <option value="distance-asc">Nearest</option>
+          <option value="distance-desc">Farthest</option>
+          <option value="city">A–Z</option>
+        </select>
+      </div>
+      <div class="dest-list" id="dest-list"></div>
+    </div>
+
+    <!-- Detail view -->
+    <div class="detail-pane" id="detail-pane">
+      <div class="detail-hero">
+        <button class="detail-back" id="detail-back-btn">
+          ← All destinations
+        </button>
+        <div class="detail-route-line" id="detail-route-line">AMD → DXB • INTERNATIONAL</div>
+        <div class="detail-city-title" id="detail-city-title">Dubai</div>
+        <div class="detail-airport-name" id="detail-airport-name">Dubai International Airport</div>
+      </div>
+      <div class="detail-body">
+        <div class="metrics-grid">
+          <div class="metric-card">
+            <div class="metric-label">Non-stop Flight</div>
+            <div class="metric-value" id="detail-duration">~3h 05m</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-label">Great-Circle Dist</div>
+            <div class="metric-value" id="detail-distance">1,768 km</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-label">Region</div>
+            <div class="metric-value" id="detail-region">Middle East</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-label">Schedule</div>
+            <div class="metric-value" id="detail-schedule">Year-round</div>
+          </div>
+        </div>
+
+        <div>
+          <div class="section-heading">Operating Airlines (click to filter)</div>
+          <div class="airline-chips" id="detail-airlines"></div>
+        </div>
+
+        <div class="detail-actions">
+          <a class="ext-link-btn gmaps" id="detail-gmaps-link" target="_blank" rel="noopener">
+            Open in Full Google Maps ↗
+          </a>
+          <a class="ext-link-btn gflights" id="detail-gflights-link" target="_blank" rel="noopener">
+            Check Non-Stop Flights on Google Flights ↗
+          </a>
+        </div>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Bottom-left Map Layers Bar -->
+  <div class="layers-bar" id="layers-bar">
+    <button class="layer-btn active" data-layer="m">Map</button>
+    <button class="layer-btn" data-layer="y">Hybrid</button>
+    <button class="layer-btn" data-layer="s">Satellite</button>
+    <button class="layer-btn" data-layer="p">Terrain</button>
+    <button class="layer-btn" data-layer="osm" id="osm-layer-btn">OSM</button>
+  </div>
+
+  <!-- Bottom-center Legend -->
+  <div class="legend-pill">
+    <span class="legend-item"><span class="legend-dot" style="background: #f59e0b;"></span>AMD Hub</span>
+    <span class="legend-item"><span class="legend-dot" style="background: var(--google-red);"></span>International</span>
+    <span class="legend-item"><span class="legend-dot" style="background: var(--seasonal-intl);"></span>Intl (Seasonal)</span>
+    <span class="legend-item"><span class="legend-dot" style="background: var(--google-blue);"></span>Domestic</span>
+    <span class="legend-item"><span class="legend-dot" style="background: var(--seasonal-dom);"></span>Dom (Seasonal)</span>
+  </div>
+
+  <!-- Bottom-right Controls -->
+  <div class="right-controls">
+    <div class="toggle-group">
+      <button class="toggle-btn active" id="toggle-arcs-btn">✦ Flight Arcs</button>
+      <button class="toggle-btn" id="toggle-labels-btn">🏷 IATA Codes</button>
+      <button class="toggle-btn" id="toggle-rings-btn">◎ Distance Rings</button>
+      <button class="toggle-btn" id="fit-all-btn">⤢ Fit Routes</button>
+      <button class="toggle-btn" id="center-amd-btn">★ Center AMD</button>
+    </div>
+    <div class="zoom-stack" id="custom-zoom-stack">
+      <button class="zoom-btn" id="zoom-in-btn" title="Zoom in">+</button>
+      <button class="zoom-btn" id="zoom-out-btn" title="Zoom out">−</button>
+    </div>
+  </div>
+
+  <!-- Google My Maps KML Modal -->
+  <div class="modal-backdrop" id="kml-modal">
+    <div class="modal-card">
+      <div class="modal-header">
+        <div class="modal-title">Import into Official Google My Maps</div>
+        <button class="icon-btn" data-close-modal="kml-modal">✕</button>
+      </div>
+      <div class="modal-body">
+        <p>
+          Want this overlay directly inside Google's native Maps interface (with Google search, directions, clickable businesses/hotels/reviews, and sync to your Google Maps phone app) with <strong>no API key</strong>?
+        </p>
+        <ol class="step-list">
+          <li>Download the KML file below (or use <code>amd-direct-flights.kml</code> in your workspace folder).</li>
+          <li>Open <a href="https://www.google.com/maps/d/" target="_blank" rel="noopener">Google My Maps (google.com/maps/d) ↗</a> and click <strong>Create a new map</strong>.</li>
+          <li>Click <strong>Import</strong> in the left layer panel and drop the <code>.kml</code> file in.</li>
+        </ol>
+        <p style="font-size: 12px; color: var(--text-muted);">
+          Tip: Your workspace also includes 3 separate KML files in <code>kml/</code> if you want independent toggle checkboxes for International, Domestic, and Flight Routes in Google My Maps.
+        </p>
+        <div class="modal-footer">
+          <button class="btn" id="download-filtered-kml-btn">Download Filtered KML</button>
+          <button class="btn primary" id="download-all-kml-btn">Download Full KML (All 56)</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Google Maps JS API Key Modal -->
+  <div class="modal-backdrop" id="api-modal">
+    <div class="modal-card">
+      <div class="modal-header">
+        <div class="modal-title">Connect Official Google Maps JavaScript API</div>
+        <button class="icon-btn" data-close-modal="api-modal">✕</button>
+      </div>
+      <div class="modal-body">
+        <p>
+          Right now, the map runs in <strong>Instant Google Tiles Mode</strong> (zero setup, Google road/satellite/hybrid/terrain imagery).
+        </p>
+        <p>
+          If you have a Google Maps JavaScript API key, paste it below to switch live to the <strong>official Google Maps JS API</strong> with Street View Pegman, clickable native Google POIs (restaurants, hotels, reviews), and full Google Maps controls. Your key stays strictly in your browser's <code>localStorage</code>.
+        </p>
+        <div>
+          <label for="gmaps-key-input" style="display:block; font-size:12px; font-weight:600; margin-bottom:6px;">Google Maps API Key</label>
+          <input type="text" id="gmaps-key-input" class="text-input" placeholder="AIzaSy..." autocomplete="off" />
+        </div>
+        <div class="modal-footer">
+          <button class="btn danger" id="clear-api-key-btn" style="display:none; margin-right:auto;">Disconnect Key</button>
+          <button class="btn" data-close-modal="api-modal">Cancel</button>
+          <button class="btn primary" id="save-api-key-btn">Activate Google Maps API</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script
+    src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+    integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+    crossorigin=""
+  ></script>
+  <script src="./data/destinations.js"></script>
+  <script>
+    (function () {
+      const DATA = window.AMD_FLIGHTS_DATA;
+      if (!DATA) {
+        alert("Failed to load data/destinations.js");
+        return;
+      }
+
+      const ORIGIN = DATA.origin;
+      const ALL_DESTS = DATA.destinations;
+
+      // App state
+      const state = {
+        engine: "leaflet", // "leaflet" | "google"
+        filter: "all",
+        airline: "all",
+        search: "",
+        sort: "type",
+        selectedIata: null,
+        showArcs: true,
+        showLabels: false,
+        showRings: false,
+        layer: "m", // m, y, s, p, osm
+        sidebarOpen: true,
+      };
+
+      // DOM refs
+      const els = {
+        sidebar: document.getElementById("sidebar"),
+        listView: document.getElementById("list-view"),
+        detailPane: document.getElementById("detail-pane"),
+        destList: document.getElementById("dest-list"),
+        sidebarTitle: document.getElementById("sidebar-title"),
+        sidebarSubtitle: document.getElementById("sidebar-subtitle"),
+        searchInput: document.getElementById("search-input"),
+        clearSearchBtn: document.getElementById("clear-search-btn"),
+        airlineFilter: document.getElementById("airline-filter"),
+        sortSelect: document.getElementById("sort-select"),
+        filterChips: document.getElementById("filter-chips"),
+        layersBar: document.getElementById("layers-bar"),
+        osmLayerBtn: document.getElementById("osm-layer-btn"),
+        customZoomStack: document.getElementById("custom-zoom-stack"),
+        toggleArcsBtn: document.getElementById("toggle-arcs-btn"),
+        toggleLabelsBtn: document.getElementById("toggle-labels-btn"),
+        toggleRingsBtn: document.getElementById("toggle-rings-btn"),
+        engineDot: document.getElementById("engine-dot"),
+        engineLabel: document.getElementById("engine-label"),
+        gmapsKeyInput: document.getElementById("gmaps-key-input"),
+        clearApiKeyBtn: document.getElementById("clear-api-key-btn"),
+        toast: document.getElementById("toast"),
+        leafletDiv: document.getElementById("leaflet-map"),
+        googleDiv: document.getElementById("google-map"),
+      };
+
+      // Utility: toast
+      let toastTimer = null;
+      function showToast(msg) {
+        els.toast.textContent = msg;
+        els.toast.classList.add("show");
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => els.toast.classList.remove("show"), 3200);
+      }
+
+      // Utility: great-circle interpolation
+      function greatCirclePoints(lat1, lng1, lat2, lng2, steps = 40) {
+        const toRad = (d) => (d * Math.PI) / 180;
+        const toDeg = (r) => (r * 180) / Math.PI;
+        const p1 = toRad(lat1), l1 = toRad(lng1);
+        const p2 = toRad(lat2), l2 = toRad(lng2);
+
+        const x1 = Math.cos(p1) * Math.cos(l1), y1 = Math.cos(p1) * Math.sin(l1), z1 = Math.sin(p1);
+        const x2 = Math.cos(p2) * Math.cos(l2), y2 = Math.cos(p2) * Math.sin(l2), z2 = Math.sin(p2);
+
+        const dot = Math.max(-1, Math.min(1, x1 * x2 + y1 * y2 + z1 * z2));
+        const omega = Math.acos(dot);
+        if (omega < 1e-6) return [[lat1, lng1], [lat2, lng2]];
+
+        const sinO = Math.sin(omega);
+        const pts = [];
+        for (let i = 0; i <= steps; i++) {
+          const t = i / steps;
+          const a = Math.sin((1 - t) * omega) / sinO;
+          const b = Math.sin(t * omega) / sinO;
+          const x = a * x1 + b * x2;
+          const y = a * y1 + b * y2;
+          const z = a * z1 + b * z2;
+          pts.push([toDeg(Math.atan2(z, Math.hypot(x, y))), toDeg(Math.atan2(y, x))]);
+        }
+        return pts;
+      }
+
+      function pinClass(d) {
+        if (d.type === "international") return d.seasonal ? "intl-seasonal" : "intl";
+        return d.seasonal ? "dom-seasonal" : "dom";
+      }
+
+      function pinColor(d) {
+        if (d.type === "international") return d.seasonal ? "#f97316" : "#ea4335";
+        return d.seasonal ? "#9333ea" : "#1a73e8";
+      }
+
+      function googleMapsUrl(d) {
+        const q = encodeURIComponent(`${d.airport}, ${d.city}, ${d.country}`);
+        return `https://www.google.com/maps/search/?api=1&query=${q}`;
+      }
+
+      function googleFlightsUrl(d) {
+        return `https://www.google.com/travel/flights?q=Flights%20from%20AMD%20to%20${d.iata}%20nonstop`;
+      }
+
+      function popupHtml(d) {
+        const color = pinColor(d);
+        const sched = d.seasonal ? "Seasonal / Periodic" : "Year-round";
+        return `
+          <div class="popup-card">
+            <div class="popup-header">
+              <div class="popup-title">${d.city}</div>
+              <span class="popup-code" style="background:${color}">${d.iata}</span>
+            </div>
+            <div class="popup-sub">${d.airport} • ${d.country}</div>
+            <div class="popup-stats">
+              <span>✈ ~${d.duration}</span>
+              <span>•</span>
+              <span>${d.distanceKm.toLocaleString()} km</span>
+              <span>•</span>
+              <span>${sched}</span>
+            </div>
+            <div class="popup-airlines"><strong>Airlines:</strong> ${d.airlines.join(", ")}</div>
+            <div class="popup-links">
+              <a class="popup-link maps" href="${googleMapsUrl(d)}" target="_blank" rel="noopener">Google Maps ↗</a>
+              <a class="popup-link flights" href="${googleFlightsUrl(d)}" target="_blank" rel="noopener">Flights ↗</a>
+            </div>
+          </div>
+        `;
+      }
+
+      // Filtering & sorting
+      function getFilteredDests() {
+        const q = state.search.trim().toLowerCase();
+        let list = ALL_DESTS.filter((d) => {
+          if (state.filter === "international" && d.type !== "international") return false;
+          if (state.filter === "domestic" && d.type !== "domestic") return false;
+          if (state.filter === "year-round" && d.seasonal) return false;
+          if (state.filter === "seasonal" && !d.seasonal) return false;
+          if (["Middle East", "Southeast Asia", "Europe"].includes(state.filter) && d.region !== state.filter) return false;
+          if (state.airline !== "all" && !d.airlines.includes(state.airline)) return false;
+
+          if (q) {
+            const hay = `${d.city} ${d.iata} ${d.country} ${d.region} ${d.airport} ${d.airlines.join(" ")}`.toLowerCase();
+            if (!hay.includes(q)) return false;
+          }
+          return true;
+        });
+
+        list = [...list];
+        if (state.sort === "distance-asc") {
+          list.sort((a, b) => a.distanceKm - b.distanceKm);
+        } else if (state.sort === "distance-desc") {
+          list.sort((a, b) => b.distanceKm - a.distanceKm);
+        } else if (state.sort === "city") {
+          list.sort((a, b) => a.city.localeCompare(b.city));
+        } else {
+          list.sort((a, b) => {
+            if (a.type !== b.type) return a.type === "international" ? -1 : 1;
+            return a.city.localeCompare(b.city);
+          });
+        }
+        return list;
+      }
+
+      // Populate counts & airline dropdown
+      document.getElementById("count-all").textContent = `(${DATA.stats.total})`;
+      document.getElementById("count-intl").textContent = `(${DATA.stats.international})`;
+      document.getElementById("count-dom").textContent = `(${DATA.stats.domestic})`;
+
+      const airlineCounts = new Map();
+      ALL_DESTS.forEach((d) => d.airlines.forEach((a) => airlineCounts.set(a, (airlineCounts.get(a) || 0) + 1)));
+      [...airlineCounts.entries()]
+        .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))
+        .forEach(([airline, count]) => {
+          const opt = document.createElement("option");
+          opt.value = airline;
+          opt.textContent = `${airline} (${count})`;
+          els.airlineFilter.appendChild(opt);
+        });
+
+      // ============================================================
+      // ENGINE 1: LEAFLET WITH GOOGLE MAPS TILES
+      // ============================================================
+      const tileConfigs = {
+        m: { url: "https://mt{s}.google.com/vt/lyrs=m&x={x}&y={y}&z={z}", subdomains: ["0", "1", "2", "3"], attribution: "Map data © Google" },
+        y: { url: "https://mt{s}.google.com/vt/lyrs=y&x={x}&y={y}&z={z}", subdomains: ["0", "1", "2", "3"], attribution: "Imagery & Labels © Google" },
+        s: { url: "https://mt{s}.google.com/vt/lyrs=s&x={x}&y={y}&z={z}", subdomains: ["0", "1", "2", "3"], attribution: "Imagery © Google" },
+        p: { url: "https://mt{s}.google.com/vt/lyrs=p&x={x}&y={y}&z={z}", subdomains: ["0", "1", "2", "3"], attribution: "Terrain © Google" },
+        osm: { url: "https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", subdomains: ["a", "b", "c"], attribution: "© OpenStreetMap contributors" },
+      };
+
+      const leafletMap = L.map("leaflet-map", {
+        center: [23.5, 68.5],
+        zoom: 4,
+        minZoom: 2,
+        maxZoom: 19,
+        zoomControl: false,
+        worldCopyJump: true,
+      });
+
+      let currentTileLayer = null;
+      function setLeafletLayer(key) {
+        if (currentTileLayer) leafletMap.removeLayer(currentTileLayer);
+        const cfg = tileConfigs[key] || tileConfigs.m;
+        currentTileLayer = L.tileLayer(cfg.url, {
+          subdomains: cfg.subdomains,
+          maxZoom: 20,
+          attribution: cfg.attribution,
+        }).addTo(leafletMap);
+      }
+      setLeafletLayer("m");
+
+      const lfRingsGroup = L.layerGroup().addTo(leafletMap);
+      const lfArcsGroup = L.layerGroup().addTo(leafletMap);
+      const lfMarkersGroup = L.layerGroup().addTo(leafletMap);
+      const lfMarkerByIata = new Map();
+      const lfArcByIata = new Map();
+
+      function renderLeafletOverlays(dests) {
+        lfRingsGroup.clearLayers();
+        lfArcsGroup.clearLayers();
+        lfMarkersGroup.clearLayers();
+        lfMarkerByIata.clear();
+        lfArcByIata.clear();
+
+        // Distance rings
+        if (state.showRings) {
+          [1000, 2500, 5000, 7500].forEach((km) => {
+            L.circle([ORIGIN.lat, ORIGIN.lng], {
+              radius: km * 1000,
+              color: "#64748b",
+              weight: 1,
+              dashArray: "5 6",
+              fill: false,
+              opacity: 0.55,
+              interactive: false,
+            }).addTo(lfRingsGroup);
+
+            // Ring label north of AMD
+            const latOffset = km / 111.32;
+            L.marker([ORIGIN.lat + latOffset, ORIGIN.lng], {
+              interactive: false,
+              icon: L.divIcon({
+                className: "",
+                html: `<div style="background:rgba(255,255,255,0.86);color:#334155;font-size:10px;font-weight:700;padding:1px 6px;border-radius:10px;border:1px solid #cbd5e1;white-space:nowrap;transform:translate(-50%,-50%);">${km.toLocaleString()} km</div>`,
+              }),
+            }).addTo(lfRingsGroup);
+          });
+        }
+
+        // Arcs
+        if (state.showArcs) {
+          dests.forEach((d) => {
+            const isSel = state.selectedIata === d.iata;
+            const pts = greatCirclePoints(ORIGIN.lat, ORIGIN.lng, d.lat, d.lng, 40);
+            const arc = L.polyline(pts, {
+              color: pinColor(d),
+              weight: isSel ? 3.5 : d.type === "international" ? 1.8 : 1.4,
+              opacity: state.selectedIata ? (isSel ? 0.95 : 0.16) : d.type === "international" ? 0.58 : 0.42,
+              dashArray: d.seasonal ? "5 5" : null,
+            }).addTo(lfArcsGroup);
+
+            arc.on("click", () => selectDestination(d.iata, false));
+            arc.on("mouseover", () => {
+              if (!state.selectedIata) arc.setStyle({ weight: 3.2, opacity: 0.9 });
+            });
+            arc.on("mouseout", () => {
+              if (!state.selectedIata) {
+                arc.setStyle({
+                  weight: d.type === "international" ? 1.8 : 1.4,
+                  opacity: d.type === "international" ? 0.58 : 0.42,
+                });
+              }
+            });
+            lfArcByIata.set(d.iata, arc);
+          });
+        }
+
+        // Origin AMD marker
+        const originMarker = L.marker([ORIGIN.lat, ORIGIN.lng], {
+          zIndexOffset: 1000,
+          icon: L.divIcon({
+            className: "",
+            iconSize: [28, 28],
+            iconAnchor: [14, 14],
+            html: `<div class="amd-hub-marker" title="Ahmedabad (AMD)">★</div>`,
+          }),
+        }).addTo(lfMarkersGroup);
+        originMarker.bindPopup(`
+          <div class="popup-card">
+            <div class="popup-header">
+              <div class="popup-title">Ahmedabad (Origin Hub)</div>
+              <span class="popup-code" style="background:#f59e0b">AMD</span>
+            </div>
+            <div class="popup-sub">${ORIGIN.airport}</div>
+            <div class="popup-stats">
+              <span>${DATA.stats.total} Direct Destinations</span>
+              <span>•</span>
+              <span>${DATA.stats.countries} Countries</span>
+            </div>
+          </div>
+        `);
+
+        // Destination markers
+        dests.forEach((d) => {
+          const isSel = state.selectedIata === d.iata;
+          const marker = L.marker([d.lat, d.lng], {
+            zIndexOffset: isSel ? 900 : d.type === "international" ? 500 : 300,
+            icon: L.divIcon({
+              className: "",
+              iconSize: [14, 14],
+              iconAnchor: [7, 7],
+              html: `<div class="airport-pin ${pinClass(d)} ${isSel ? "active" : ""}"></div>`,
+            }),
+          }).addTo(lfMarkersGroup);
+
+          marker.bindPopup(popupHtml(d), { offset: [0, -6] });
+
+          if (state.showLabels || isSel) {
+            marker.bindTooltip(d.iata, {
+              permanent: true,
+              direction: "right",
+              offset: [8, 0],
+              className: "iata-tooltip",
+            });
+          } else {
+            marker.bindTooltip(`${d.city} (${d.iata}) — ~${d.duration}`, {
+              direction: "top",
+              offset: [0, -8],
+              className: "iata-tooltip",
+            });
+          }
+
+          marker.on("click", () => selectDestination(d.iata, false));
+          lfMarkerByIata.set(d.iata, marker);
+        });
+      }
+
+      // ============================================================
+      // ENGINE 2: OFFICIAL GOOGLE MAPS JAVASCRIPT API
+      // ============================================================
+      let gMap = null;
+      let gInfoWindow = null;
+      let gOverlays = [];
+      let gMarkerByIata = new Map();
+      let googleApiLoaded = false;
+
+      function clearGoogleOverlays() {
+        gOverlays.forEach((o) => o.setMap(null));
+        gOverlays = [];
+        gMarkerByIata.clear();
+      }
+
+      function renderGoogleOverlays(dests) {
+        if (!gMap) return;
+        clearGoogleOverlays();
+
+        // Rings
+        if (state.showRings) {
+          [1000, 2500, 5000, 7500].forEach((km) => {
+            const c = new google.maps.Circle({
+              map: gMap,
+              center: { lat: ORIGIN.lat, lng: ORIGIN.lng },
+              radius: km * 1000,
+              strokeColor: "#64748b",
+              strokeOpacity: 0.55,
+              strokeWeight: 1,
+              fillOpacity: 0,
+              clickable: false,
+            });
+            gOverlays.push(c);
+          });
+        }
+
+        // Arcs (native geodesic!)
+        if (state.showArcs) {
+          dests.forEach((d) => {
+            const isSel = state.selectedIata === d.iata;
+            const line = new google.maps.Polyline({
+              map: gMap,
+              path: [
+                { lat: ORIGIN.lat, lng: ORIGIN.lng },
+                { lat: d.lat, lng: d.lng },
+              ],
+              geodesic: true,
+              strokeColor: pinColor(d),
+              strokeOpacity: state.selectedIata ? (isSel ? 0.95 : 0.16) : d.type === "international" ? 0.62 : 0.45,
+              strokeWeight: isSel ? 3.5 : d.type === "international" ? 2 : 1.5,
+            });
+            line.addListener("click", () => selectDestination(d.iata, false));
+            gOverlays.push(line);
+          });
+        }
+
+        // Origin AMD
+        const originMarker = new google.maps.Marker({
+          map: gMap,
+          position: { lat: ORIGIN.lat, lng: ORIGIN.lng },
+          title: "Ahmedabad (AMD) — Origin Hub",
+          zIndex: 1000,
+          icon: {
+            path: google.maps.SymbolPath.CIRCLE,
+            scale: 11,
+            fillColor: "#f59e0b",
+            fillOpacity: 1,
+            strokeColor: "#ffffff",
+            strokeWeight: 3,
+          },
+          label: {
+            text: "★",
+            color: "#ffffff",
+            fontSize: "11px",
+            fontWeight: "700",
+          },
+        });
+        gOverlays.push(originMarker);
+
+        // Destination markers
+        dests.forEach((d) => {
+          const isSel = state.selectedIata === d.iata;
+          const markerOpts = {
+            map: gMap,
+            position: { lat: d.lat, lng: d.lng },
+            title: `${d.city} (${d.iata}) — ~${d.duration}`,
+            zIndex: isSel ? 900 : d.type === "international" ? 500 : 300,
+            icon: {
+              path: google.maps.SymbolPath.CIRCLE,
+              scale: isSel ? 9 : 6.5,
+              fillColor: pinColor(d),
+              fillOpacity: 1,
+              strokeColor: "#ffffff",
+              strokeWeight: 2,
+            },
+          };
+          if (state.showLabels || isSel) {
+            markerOpts.label = {
+              text: d.iata,
+              color: "#111827",
+              fontSize: "10px",
+              fontWeight: "700",
+              className: "gmaps-iata-label",
+            };
+          }
+          const marker = new google.maps.Marker(markerOpts);
+          marker.addListener("click", () => {
+            selectDestination(d.iata, false);
+            gInfoWindow.setContent(popupHtml(d));
+            gInfoWindow.open(gMap, marker);
+          });
+          gOverlays.push(marker);
+          gMarkerByIata.set(d.iata, marker);
+        });
+      }
+
+      function setGoogleLayer(key) {
+        if (!gMap) return;
+        const mapTypes = { m: "roadmap", y: "hybrid", s: "satellite", p: "terrain" };
+        gMap.setMapTypeId(mapTypes[key] || "roadmap");
+      }
+
+      function activateGoogleMapsApi(apiKey) {
+        if (!apiKey) return;
+        localStorage.setItem("amd_gmaps_api_key", apiKey);
+
+        const finishInit = () => {
+          state.engine = "google";
+          document.body.classList.add("gmaps-active");
+          els.leafletDiv.style.display = "none";
+          els.googleDiv.style.display = "block";
+          els.osmLayerBtn.style.display = "none";
+          els.customZoomStack.style.display = "none";
+          els.engineLabel.textContent = "Google Maps JS API";
+          els.engineDot.style.background = "#4ade80";
+          els.clearApiKeyBtn.style.display = "inline-block";
+
+          const center = leafletMap.getCenter();
+          const zoom = leafletMap.getZoom();
+
+          if (!gMap) {
+            gMap = new google.maps.Map(els.googleDiv, {
+              center: { lat: center.lat, lng: center.lng },
+              zoom: zoom,
+              mapTypeId: state.layer === "y" ? "hybrid" : state.layer === "s" ? "satellite" : state.layer === "p" ? "terrain" : "roadmap",
+              clickableIcons: true,
+              streetViewControl: true,
+              mapTypeControl: false,
+              fullscreenControl: false,
+              zoomControl: true,
+              scaleControl: true,
+              gestureHandling: "greedy",
+            });
+            gInfoWindow = new google.maps.InfoWindow();
+          } else {
+            gMap.setCenter({ lat: center.lat, lng: center.lng });
+            gMap.setZoom(zoom);
+          }
+
+          renderAll();
+          showToast("Connected to official Google Maps JavaScript API!");
+        };
+
+        if (googleApiLoaded && window.google && window.google.maps) {
+          finishInit();
+          return;
+        }
+
+        window.gm_authFailure = () => {
+          showToast("Google Maps API key failed authentication — switched back to Instant Mode.");
+          disconnectGoogleMapsApi();
+        };
+
+        window.__initGoogleMaps = () => {
+          googleApiLoaded = true;
+          finishInit();
+        };
+
+        const script = document.createElement("script");
+        script.src = `https://maps.googleapis.com/maps/api/js?key=${encodeURIComponent(apiKey)}&callback=__initGoogleMaps`;
+        script.async = true;
+        script.defer = true;
+        script.onerror = () => {
+          showToast("Could not load Google Maps JS API. Check your key or internet connection.");
+        };
+        document.head.appendChild(script);
+      }
+
+      function disconnectGoogleMapsApi() {
+        localStorage.removeItem("amd_gmaps_api_key");
+        state.engine = "leaflet";
+        document.body.classList.remove("gmaps-active");
+        els.googleDiv.style.display = "none";
+        els.leafletDiv.style.display = "block";
+        els.osmLayerBtn.style.display = "inline-block";
+        els.customZoomStack.style.display = "flex";
+        els.engineLabel.textContent = "Google Maps API";
+        els.engineDot.style.background = "#10b981";
+        els.clearApiKeyBtn.style.display = "none";
+        els.gmapsKeyInput.value = "";
+        leafletMap.invalidateSize();
+        renderAll();
+      }
+
+      // ============================================================
+      // SIDEBAR & SELECTION LOGIC
+      // ============================================================
+      function renderSidebarList(dests) {
+        const intlCount = dests.filter((d) => d.type === "international").length;
+        const domCount = dests.filter((d) => d.type === "domestic").length;
+        els.sidebarTitle.textContent = `${dests.length} Direct Destination${dests.length === 1 ? "" : "s"} from AMD`;
+        els.sidebarSubtitle.textContent = `${intlCount} International • ${domCount} Domestic`;
+
+        if (!dests.length) {
+          els.destList.innerHTML = `<div style="padding:28px 16px;text-align:center;color:var(--text-muted);font-size:13px;">No matching direct destinations. Try clearing a filter.</div>`;
+          return;
+        }
+
+        els.destList.innerHTML = dests
+          .map(
+            (d) => `
+          <div class="dest-item ${state.selectedIata === d.iata ? "selected" : ""}" data-iata="${d.iata}">
+            <div class="iata-badge ${pinClass(d)}">${d.iata}</div>
+            <div class="dest-main">
+              <div class="dest-city">
+                <span>${d.city}</span>
+                ${d.seasonal ? `<span class="seasonal-tag">Seasonal</span>` : ""}
+              </div>
+              <div class="dest-meta">${d.country} • ${d.airlines.join(", ")}</div>
+            </div>
+            <div class="dest-right">
+              <div class="dest-duration">~${d.duration}</div>
+              <div class="dest-dist">${d.distanceKm.toLocaleString()} km</div>
+            </div>
+          </div>
+        `
+          )
+          .join("");
+
+        els.destList.querySelectorAll(".dest-item").forEach((el) => {
+          el.addEventListener("click", () => selectDestination(el.dataset.iata, true));
+        });
+      }
+
+      function renderDetailPane(d) {
+        if (!d) {
+          els.detailPane.classList.remove("visible");
+          els.listView.style.display = "flex";
+          return;
+        }
+        els.listView.style.display = "none";
+        els.detailPane.classList.add("visible");
+
+        document.getElementById("detail-route-line").textContent = `AMD → ${d.iata} • ${d.type.toUpperCase()}`;
+        document.getElementById("detail-city-title").textContent = `${d.city}, ${d.country}`;
+        document.getElementById("detail-airport-name").textContent = d.airport;
+        document.getElementById("detail-duration").textContent = `~${d.duration}`;
+        document.getElementById("detail-distance").textContent = `${d.distanceKm.toLocaleString()} km (${d.distanceMi.toLocaleString()} mi)`;
+        document.getElementById("detail-region").textContent = d.region;
+        document.getElementById("detail-schedule").textContent = d.seasonal ? "Seasonal / Periodic" : "Year-round";
+
+        const airlinesWrap = document.getElementById("detail-airlines");
+        airlinesWrap.innerHTML = d.airlines
+          .map((a) => `<button class="airline-chip" data-airline="${a}">${a}</button>`)
+          .join("");
+        airlinesWrap.querySelectorAll(".airline-chip").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            state.airline = btn.dataset.airline;
+            els.airlineFilter.value = state.airline;
+            els.airlineFilter.classList.add("active");
+            state.selectedIata = null;
+            renderAll();
+            fitRoutes();
+            showToast(`Filtered by ${state.airline}`);
+          });
+        });
+
+        document.getElementById("detail-gmaps-link").href = googleMapsUrl(d);
+        document.getElementById("detail-gflights-link").href = googleFlightsUrl(d);
+      }
+
+      function selectDestination(iata, panToDest = true) {
+        const d = ALL_DESTS.find((x) => x.iata === iata);
+        if (!d) return;
+        state.selectedIata = iata;
+        if (!state.sidebarOpen) toggleSidebar(true);
+
+        renderAll();
+        renderDetailPane(d);
+
+        if (panToDest) {
+          if (state.engine === "leaflet") {
+            const bounds = L.latLngBounds([ORIGIN.lat, ORIGIN.lng], [d.lat, d.lng]).pad(0.32);
+            leafletMap.fitBounds(bounds, { maxZoom: 7, animate: true, duration: 0.65 });
+            const m = lfMarkerByIata.get(iata);
+            if (m) setTimeout(() => m.openPopup(), 250);
+          } else if (gMap) {
+            const bounds = new google.maps.LatLngBounds();
+            bounds.extend({ lat: ORIGIN.lat, lng: ORIGIN.lng });
+            bounds.extend({ lat: d.lat, lng: d.lng });
+            gMap.fitBounds(bounds, 90);
+            const m = gMarkerByIata.get(iata);
+            if (m) {
+              gInfoWindow.setContent(popupHtml(d));
+              gInfoWindow.open(gMap, m);
+            }
+          }
+        }
+      }
+
+      function clearSelection() {
+        state.selectedIata = null;
+        renderDetailPane(null);
+        if (state.engine === "leaflet") leafletMap.closePopup();
+        if (gInfoWindow) gInfoWindow.close();
+        renderAll();
+      }
+
+      function fitRoutes() {
+        const dests = getFilteredDests();
+        const pts = [[ORIGIN.lat, ORIGIN.lng], ...dests.map((d) => [d.lat, d.lng])];
+        if (state.engine === "leaflet") {
+          leafletMap.fitBounds(L.latLngBounds(pts), { padding: [70, 70], maxZoom: 6 });
+        } else if (gMap) {
+          const b = new google.maps.LatLngBounds();
+          pts.forEach(([lat, lng]) => b.extend({ lat, lng }));
+          gMap.fitBounds(b, 70);
+        }
+      }
+
+      function renderAll() {
+        const dests = getFilteredDests();
+        renderSidebarList(dests);
+        if (state.engine === "leaflet") {
+          renderLeafletOverlays(dests);
+        } else {
+          renderGoogleOverlays(dests);
+        }
+      }
+
+      function toggleSidebar(force) {
+        state.sidebarOpen = typeof force === "boolean" ? force : !state.sidebarOpen;
+        els.sidebar.classList.toggle("collapsed", !state.sidebarOpen);
+      }
+
+      // ============================================================
+      // CLIENT-SIDE KML GENERATOR FOR INSTANT DOWNLOAD
+      // ============================================================
+      function escapeXml(str) {
+        return String(str).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+      }
+
+      function buildKml(dests, title) {
+        const styles = `
+    <Style id="originStyle"><IconStyle><scale>1.35</scale><Icon><href>https://maps.google.com/mapfiles/kml/paddle/ylw-stars.png</href></Icon></IconStyle></Style>
+    <Style id="intlStyle"><IconStyle><scale>1.1</scale><Icon><href>https://maps.google.com/mapfiles/kml/paddle/red-circle.png</href></Icon></IconStyle></Style>
+    <Style id="intlSeasonalStyle"><IconStyle><scale>1.0</scale><Icon><href>https://maps.google.com/mapfiles/kml/paddle/orange-circle.png</href></Icon></IconStyle></Style>
+    <Style id="domStyle"><IconStyle><scale>1.0</scale><Icon><href>https://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href></Icon></IconStyle></Style>
+    <Style id="domSeasonalStyle"><IconStyle><scale>0.95</scale><Icon><href>https://maps.google.com/mapfiles/kml/paddle/purple-circle.png</href></Icon></IconStyle></Style>
+    <Style id="intlArcStyle"><LineStyle><color>b33543ea</color><width>2.2</width></LineStyle></Style>
+    <Style id="domArcStyle"><LineStyle><color>99e8731a</color><width>1.8</width></LineStyle></Style>`;
+
+        const originPm = `
+      <Placemark>
+        <name>${escapeXml(ORIGIN.city)} (${ORIGIN.iata}) — Origin Hub</name>
+        <description><![CDATA[<b>${ORIGIN.airport} (${ORIGIN.iata})</b><br/>Direct destinations included: ${dests.length}]]></description>
+        <styleUrl>#originStyle</styleUrl>
+        <Point><coordinates>${ORIGIN.lng},${ORIGIN.lat},0</coordinates></Point>
+      </Placemark>`;
+
+        const destPms = dests
+          .map((d) => {
+            const st = d.type === "international" ? (d.seasonal ? "#intlSeasonalStyle" : "#intlStyle") : (d.seasonal ? "#domSeasonalStyle" : "#domStyle");
+            const desc = `<b>${d.airport} (${d.iata})</b><br/>${d.city}, ${d.country} (${d.region})<br/>Flight time: ~${d.duration} • ${d.distanceKm.toLocaleString()} km<br/>Airlines: ${d.airlines.join(", ")}<br/><a href="${googleFlightsUrl(d)}">Google Flights</a>`;
+            return `
+      <Placemark>
+        <name>${escapeXml(d.city)} (${d.iata})</name>
+        <description><![CDATA[${desc}]]></description>
+        <styleUrl>${st}</styleUrl>
+        <Point><coordinates>${d.lng},${d.lat},0</coordinates></Point>
+      </Placemark>`;
+          })
+          .join("");
+
+        const arcPms = dests
+          .map((d) => {
+            const pts = greatCirclePoints(ORIGIN.lat, ORIGIN.lng, d.lat, d.lng, 32)
+              .map(([lat, lng]) => `${lng.toFixed(5)},${lat.toFixed(5)},0`)
+              .join(" ");
+            const st = d.type === "international" ? "#intlArcStyle" : "#domArcStyle";
+            return `
+      <Placemark>
+        <name>AMD → ${d.iata} (${escapeXml(d.city)})</name>
+        <styleUrl>${st}</styleUrl>
+        <LineString><tessellate>1</tessellate><coordinates>${pts}</coordinates></LineString>
+      </Placemark>`;
+          })
+          .join("");
+
+        return `<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>${escapeXml(title)}</name>${styles}
+    <Folder><name>Origin Hub (AMD)</name>${originPm}
+    </Folder>
+    <Folder><name>Direct Destinations (${dests.length})</name>${destPms}
+    </Folder>
+    <Folder><name>Flight Routes (${dests.length})</name>${arcPms}
+    </Folder>
+  </Document>
+</kml>`;
+      }
+
+      function downloadKml(dests, filename, title) {
+        const xml = buildKml(dests, title);
+        const blob = new Blob([xml], { type: "application/vnd.google-earth.kml+xml" });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement("a");
+        a.href = url;
+        a.download = filename;
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        URL.revokeObjectURL(url);
+        showToast(`Downloaded ${filename}`);
+      }
+
+      // ============================================================
+      // EVENT WIRING
+      // ============================================================
+      document.getElementById("toggle-sidebar-btn").addEventListener("click", () => toggleSidebar());
+      document.getElementById("detail-back-btn").addEventListener("click", clearSelection);
+
+      els.searchInput.addEventListener("input", (e) => {
+        state.search = e.target.value;
+        els.clearSearchBtn.style.display = state.search ? "inline-flex" : "none";
+        if (state.selectedIata) renderDetailPane(null);
+        state.selectedIata = null;
+        renderAll();
+      });
+
+      els.clearSearchBtn.addEventListener("click", () => {
+        els.searchInput.value = "";
+        state.search = "";
+        els.clearSearchBtn.style.display = "none";
+        renderAll();
+      });
+
+      els.filterChips.querySelectorAll(".chip").forEach((chip) => {
+        chip.addEventListener("click", () => {
+          els.filterChips.querySelectorAll(".chip").forEach((c) => c.classList.remove("active"));
+          chip.classList.add("active");
+          state.filter = chip.dataset.filter;
+          state.selectedIata = null;
+          renderDetailPane(null);
+          renderAll();
+          fitRoutes();
+        });
+      });
+
+      els.airlineFilter.addEventListener("change", (e) => {
+        state.airline = e.target.value;
+        els.airlineFilter.classList.toggle("active", state.airline !== "all");
+        state.selectedIata = null;
+        renderDetailPane(null);
+        renderAll();
+        fitRoutes();
+      });
+
+      els.sortSelect.addEventListener("change", (e) => {
+        state.sort = e.target.value;
+        renderAll();
+      });
+
+      // Layer switcher
+      els.layersBar.querySelectorAll(".layer-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          els.layersBar.querySelectorAll(".layer-btn").forEach((b) => b.classList.remove("active"));
+          btn.classList.add("active");
+          state.layer = btn.dataset.layer;
+          if (state.engine === "leaflet") {
+            setLeafletLayer(state.layer);
+          } else {
+            setGoogleLayer(state.layer);
+          }
+        });
+      });
+
+      // Right controls
+      els.toggleArcsBtn.addEventListener("click", () => {
+        state.showArcs = !state.showArcs;
+        els.toggleArcsBtn.classList.toggle("active", state.showArcs);
+        renderAll();
+      });
+
+      els.toggleLabelsBtn.addEventListener("click", () => {
+        state.showLabels = !state.showLabels;
+        els.toggleLabelsBtn.classList.toggle("active", state.showLabels);
+        renderAll();
+      });
+
+      els.toggleRingsBtn.addEventListener("click", () => {
+        state.showRings = !state.showRings;
+        els.toggleRingsBtn.classList.toggle("active", state.showRings);
+        renderAll();
+      });
+
+      document.getElementById("fit-all-btn").addEventListener("click", fitRoutes);
+      document.getElementById("center-amd-btn").addEventListener("click", () => {
+        if (state.engine === "leaflet") {
+          leafletMap.setView([ORIGIN.lat, ORIGIN.lng], 6, { animate: true });
+        } else if (gMap) {
+          gMap.panTo({ lat: ORIGIN.lat, lng: ORIGIN.lng });
+          gMap.setZoom(6);
+        }
+      });
+
+      document.getElementById("zoom-in-btn").addEventListener("click", () => leafletMap.zoomIn());
+      document.getElementById("zoom-out-btn").addEventListener("click", () => leafletMap.zoomOut());
+
+      // Modals
+      function openModal(id) {
+        document.getElementById(id).classList.add("open");
+      }
+      function closeModal(id) {
+        document.getElementById(id).classList.remove("open");
+      }
+
+      document.getElementById("open-kml-modal-btn").addEventListener("click", () => openModal("kml-modal"));
+      document.getElementById("open-api-modal-btn").addEventListener("click", () => {
+        const saved = localStorage.getItem("amd_gmaps_api_key") || "";
+        els.gmapsKeyInput.value = saved;
+        els.clearApiKeyBtn.style.display = saved ? "inline-block" : "none";
+        openModal("api-modal");
+      });
+
+      document.querySelectorAll("[data-close-modal]").forEach((btn) => {
+        btn.addEventListener("click", () => closeModal(btn.dataset.closeModal));
+      });
+      document.querySelectorAll(".modal-backdrop").forEach((backdrop) => {
+        backdrop.addEventListener("click", (e) => {
+          if (e.target === backdrop) backdrop.classList.remove("open");
+        });
+      });
+
+      document.getElementById("download-all-kml-btn").addEventListener("click", () => {
+        downloadKml(ALL_DESTS, "amd-direct-flights.kml", "Direct Flights from Ahmedabad (AMD)");
+        closeModal("kml-modal");
+      });
+      document.getElementById("download-filtered-kml-btn").addEventListener("click", () => {
+        const filtered = getFilteredDests();
+        downloadKml(filtered, "amd-direct-flights-filtered.kml", `Direct Flights from AMD (${filtered.length} filtered)`);
+        closeModal("kml-modal");
+      });
+
+      document.getElementById("save-api-key-btn").addEventListener("click", () => {
+        const key = els.gmapsKeyInput.value.trim();
+        if (!key) {
+          showToast("Please paste a valid Google Maps API key.");
+          return;
+        }
+        closeModal("api-modal");
+        activateGoogleMapsApi(key);
+      });
+
+      els.clearApiKeyBtn.addEventListener("click", () => {
+        disconnectGoogleMapsApi();
+        closeModal("api-modal");
+        showToast("Switched back to Instant Google Tiles Mode.");
+      });
+
+      // Keyboard shortcuts
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "/" && document.activeElement !== els.searchInput && document.activeElement !== els.gmapsKeyInput) {
+          e.preventDefault();
+          els.searchInput.focus();
+        } else if (e.key === "Escape") {
+          document.querySelectorAll(".modal-backdrop.open").forEach((m) => m.classList.remove("open"));
+          if (state.selectedIata) clearSelection();
+        }
+      });
+
+      // Initial render
+      renderAll();
+      setTimeout(fitRoutes, 100);
+
+      // Auto-activate Google Maps JS API if key passed in URL (?gmaps_key=...) or saved in localStorage
+      const urlKey = new URLSearchParams(window.location.search).get("gmaps_key");
+      const savedKey = urlKey || localStorage.getItem("amd_gmaps_api_key");
+      if (savedKey) {
+        els.gmapsKeyInput.value = savedKey;
+        activateGoogleMapsApi(savedKey);
+      }
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,736 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>AMD Domestic Direct Destinations</name>
+    <description>36 direct domestic destinations across India from AMD.</description>
+    <Style id="originStyle">
+      <IconStyle>
+        <scale>1.35</scale>
+        <Icon><href>https://maps.google.com/mapfiles/kml/paddle/ylw-stars.png</href></Icon>
+      </IconStyle>
+    </Style>
+    <Style id="intlStyle">
+      <IconStyle>
+        <scale>1.1</scale>
+        <Icon><href>https://maps.google.com/mapfiles/kml/paddle/red-circle.png</href></Icon>
+      </IconStyle>
+    </Style>
+    <Style id="intlSeasonalStyle">
+      <IconStyle>
+        <scale>1.0</scale>
+        <Icon><href>https://maps.google.com/mapfiles/kml/paddle/orange-circle.png</href></Icon>
+      </IconStyle>
+    </Style>
+    <Style id="domStyle">
+      <IconStyle>
+        <scale>1.0</scale>
+        <Icon><href>https://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href></Icon>
+      </IconStyle>
+    </Style>
+    <Style id="domSeasonalStyle">
+      <IconStyle>
+        <scale>0.95</scale>
+        <Icon><href>https://maps.google.com/mapfiles/kml/paddle/purple-circle.png</href></Icon>
+      </IconStyle>
+    </Style>
+    <Style id="intlArcStyle">
+      <LineStyle>
+        <color>b33543ea</color>
+        <width>2.2</width>
+      </LineStyle>
+    </Style>
+    <Style id="domArcStyle">
+      <LineStyle>
+        <color>99e8731a</color>
+        <width>1.8</width>
+      </LineStyle>
+    </Style>
+    <Folder>
+      <name>Domestic Destinations</name>
+      <Placemark>
+        <name>New Delhi (DEL)</name>
+        <description><![CDATA[<b>Indira Gandhi International Airport (DEL)</b><br/>Location: New Delhi, India (Domestic (India))<br/>Flight Time: ~1h 40m non-stop<br/>Distance from AMD: 755 km (469 mi)<br/>Schedule: Year-round Scheduled<br/>Airlines: IndiGo, Air India, Akasa Air, SpiceJet<br/><a href="https://www.google.com/travel/flights?q=Flights%20from%20AMD%20to%20DEL%20nonstop">Search Direct Flights on Google Flights</a>]]></description>
+        <styleUrl>#domStyle</styleUrl>
+        <ExtendedData>
+          <Data name="IATA"><value>DEL</value></Data>
+          <Data name="Airport"><value>Indira Gandhi International Airport</value></Data>
+          <Data name="Country"><value>India</value></Data>
+          <Data name="Region"><value>Domestic (India)</value></Data>
+          <Data name="Type"><value>Domestic</value></Data>
+          <Data name="Schedule"><value>Year-round Scheduled</value></Data>
+          <Data name="Flight Time"><value>1h 40m</value></Data>
+          <Data name="Distance (km)"><value>755</value></Data>
+          <Data name="Airlines"><value>IndiGo, Air India, Akasa Air, SpiceJet</value></Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>77.1,28.5562,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Mumbai (BOM)</name>
+        <description><![CDATA[<b>Chhatrapati Shivaji Maharaj International Airport (BOM)</b><br/>Location: Mumbai, India (Domestic (India))<br/>Flight Time: ~1h 20m non-stop<br/>Distance from AMD: 444 km (276 mi)<br/>Schedule: Year-round Scheduled<br/>Airlines: IndiGo, Air India, Air India Express, Akasa Air, SpiceJet<br/><a href="https://www.google.com/travel/flights?q=Flights%20from%20AMD%20to%20BOM%20nonstop">Search Direct Flights on Google Flights</a>]]></description>
+        <styleUrl>#domStyle</styleUrl>
+        <ExtendedData>
+          <Data name="IATA"><value>BOM</value></Data>
+          <Data name="Airport"><value>Chhatrapati Shivaji Maharaj International Airport</value></Data>
+          <Data name="Country"><value>India</value></Data>
+          <Data name="Region"><value>Domestic (India)</value></Data>
+          <Data name="Type"><value>Domestic</value></Data>
+          <Data name="Schedule"><value>Year-round Scheduled</value></Data>
+          <Data name="Flight Time"><value>1h 20m</value></Data>
+          <Data name="Distance (km)"><value>444</value></Data>
+          <Data name="Airlines"><value>IndiGo, Air India, Air India Express, Akasa Air, SpiceJet</value></Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>72.8656,19.0896,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Navi Mumbai (NMI)</name>
+        <description><![CDATA[<b>Navi Mumbai International Airport (NMI)</b><br/>Location: Navi Mumbai, India (Domestic (India))<br/>Flight Time: ~1h 30m non-stop<br/>Distance from AMD: 457 km (284 mi)<br/>Schedule: Year-round Scheduled<br/>Airlines: IndiGo<br/><a href="https://www.google.com/travel/flights?q=Flights%20from%20AMD%20to%20NMI%20nonstop">Search Direct Flights on Google Flights</a>]]></description>
+        <styleUrl>#domStyle</styleUrl>
+        <ExtendedData>
+          <Data name="IATA"><value>NMI</value></Data>
+          <Data name="Airport"><value>Navi Mumbai International Airport</value></Data>
+          <Data name="Country"><value>India</value></Data>
+          <Data name="Region"><value>Domestic (India)</value></Data>
+          <Data name="Type"><value>Domestic</value></Data>
+          <Data name="Schedule"><value>Year-round Scheduled</value></Data>
+          <Data name="Flight Time"><value>1h 30m</value></Data>
+          <Data name="Distance (km)"><value>457</value></Data>
+          <Data name="Airlines"><value>IndiGo</value></Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>73.0715,18.9906,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Bengaluru (BLR)</name>
+        <description><![CDATA[<b>Kempegowda International Airport (BLR)</b><br/>Location: Bengaluru, India (Domestic (India))<br/>Flight Time: ~2h 15m non-stop<br/>Distance from AMD: 1,222 km (759 mi)<br/>Schedule: Year-round Scheduled<br/>Airlines: IndiGo, Air India, Air India Express, Akasa Air, SpiceJet<br/><a href="https://www.google.com/travel/flights?q=Flights%20from%20AMD%20to%20BLR%20nonstop">Search Direct Flights on Google Flights</a>]]></description>
+        <styleUrl>#domStyle</styleUrl>
+        <ExtendedData>
+          <Data name="IATA"><value>BLR</value></Data>
+          <Data name="Airport"><value>Kempegowda International Airport</value></Data>
+          <Data name="Country"><value>India</value></Data>
+          <Data name="Region"><value>Domestic (India)</value></Data>
+          <Data name="Type"><value>Domestic</value></Data>
+          <Data name="Schedule"><value>Year-round Scheduled</value></Data>
+          <Data name="Flight Time"><value>2h 15m</value></Data>
+          <Data name="Distance (km)"><value>1222</value></Data>
+          <Data name="Airlines"><value>IndiGo, Air India, Air India Express, Akasa Air, SpiceJet</value></Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>77.7066,13.1986,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Hyderabad (HYD)</name>
+        <description><![CDATA[<b>Rajiv Gandhi International Airport (HYD)</b><br/>Location: Hyderabad, India (Domestic (India))<br/>Flight Time: ~1h 50m non-stop<br/>Distance from AMD: 887 km (551 mi)<br/>Schedule: Year-round Scheduled<br/>Airlines: IndiGo, Air India Express, Akasa Air<br/><a href="https://www.google.com/travel/flights?q=Flights%20from%20AMD%20to%20HYD%20nonstop">Search Direct Flights on Google Flights</a>]]></description>
+        <styleUrl>#domStyle</styleUrl>
+        <ExtendedData>
+          <Data name="IATA"><value>HYD</value></Data>
+          <Data name="Airport"><value>Rajiv Gandhi International Airport</value></Data>
+          <Data name="Country"><value>India</value></Data>
+          <Data name="Region"><value>Domestic (India)</value></Data>
+          <Data name="Type"><value>Domestic</value></Data>
+          <Data name="Schedule"><value>Year-round Scheduled</value></Data>
+          <Data name="Flight Time"><value>1h 50m</value></Data>
+          <Data name="Distance (km)"><value>887</value></Data>
+          <Data name="Airlines"><value>IndiGo, Air India Express, Akasa Air</value></Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>78.4294,17.2403,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Chennai (MAA)</name>
+        <description><![CDATA[<b>Chennai International Airport (MAA)</b><br/>Location: Chennai, India (Domestic (India))<br/>Flight Time: ~2h 30m non-stop<br/>Distance from AMD: 1,375 km (854 mi)<br/>Schedule: Year-round Scheduled<br/>Airlines: IndiGo<br/><a href="https://www.google.com/travel/flights?q=Flights%20from%20AMD%20to%20MAA%20nonstop">Search Direct Flights on Google Flights</a>]]></description>
+        <styleUrl>#domStyle</styleUrl>
+        <ExtendedData>
+          <Data name="IATA"><value>MAA</value></Data>
+          <Data name="Airport"><value>Chennai International Airport</value></Data>
+          <Data name="Country"><value>India</value></Data>
+          <Data name="Region"><value>Domestic (India)</value></Data>
+          <Data name="Type"><value>Domestic</value></Data>
+          <Data name="Schedule"><value>Year-round Scheduled</value></Data>
+          <Data name="Flight Time"><value>2h 30m</value></Data>
+          <Data name="Distance (km)"><value>1375</value></Data>
+          <Data name="Airlines"><value>IndiGo</value></Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>80.1709,12.9941,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Kolkata (CCU)</name>
+        <description><![CDATA[<b>Netaji Subhas Chandra Bose International Airport (CCU)</b><br/>Location: Kolkata, India (Domestic (India))<br/>Flight Time: ~2h 40m non-stop<br/>Distance from AMD: 1,620 km (1,007 mi)<br/>Schedule: Year-round Scheduled<br/>Airlines: IndiGo, Akasa Air, SpiceJet<br/><a href="https://www.google.com/travel/flights?q=Flights%20from%20AMD%20to%20CCU%20nonstop">Search Direct Flights on Google Flights</a>]]></description>
+        <styleUrl>#domStyle</styleUrl>
+        <ExtendedData>
+          <Data name="IATA"><value>CCU</value></Data>
+          <Data name="Airport"><value>Netaji Subhas Chandra Bose International Airport</value></Data>
+          <Data name="Country"><value>India</value></Data>
+          <Data name="Region"><value>Domestic (India)</value></Data>
+          <Data name="Type"><value>Domestic</value></Data>
+          <Data name="Schedule"><value>Year-round Scheduled</value></Data>
+          <Data name="Flight Time"><value>2h 40m</value></Data>
+          <Data name="Distance (km)"><value>1620</value></Data>
+          <Data name="Airlines"><value>IndiGo, Akasa Air, SpiceJet</value></Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>88.4467,22.6547,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Pune (PNQ)</name>
+        <description><![CDATA[<b>Pune Airport (PNQ)</b><br/>Location: Pune, India (Domestic (India))<br/>Flight Time: ~1h 20m non-stop<br/>Distance from AMD: 517 km (321 mi)<br/>Schedule: Year-round Scheduled<br/>Airlines: IndiGo, Akasa Air, SpiceJet<br/><a href="https://www.google.com/travel/flights?q=Flights%20from%20AMD%20to%20PNQ%20nonstop">Search Direct Flights on Google Flights</a>]]></description>
+        <styleUrl>#domStyle</styleUrl>
+        <ExtendedData>
+          <Data name="IATA"><value>PNQ</value></Data>
+          <Data name="Airport"><value>Pune Airport</value></Data>
+          <Data name="Country"><value>India</value></Data>
+          <Data name="Region"><value>Domestic (India)</value></Data>
+          <Data name="Type"><value>Domestic</value></Data>
+          <Data name="Schedule"><value>Year-round Scheduled</value></Data>
+          <Data name="Flight Time"><value>1h 20m</value></Data>
+          <Data name="Distance (km)"><value>517</value></Data>
+          <Data name="Airlines"><value>IndiGo, Akasa Air, SpiceJet</value></Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>73.9197,18.5822,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Goa (Dabolim) (GOI)</name>
+        <description><![CDATA[<b>Dabolim Airport (GOI)</b><br/>Location: Goa (Dabolim), India (Domestic (India))<br/>Flight Time: ~1h 45m non-stop<br/>Distance from AMD: 865 km (537 mi)<br/>Schedule: Year-round Scheduled<br/>Airlines: IndiGo, SpiceJet<br/><a href="https://www.google.com/travel/flights?q=Flights%20from%20AMD%20to%20GOI%20nonstop">Search Direct Flights on Google Flights</a>]]></description>
+        <styleUrl>#domStyle</styleUrl>
+        <ExtendedData>
+          <Data name="IATA"><value>GOI</value></Data>
+          <Data name="Airport"><value>Dabolim Airport</value></Data>
+          <Data name="Country"><value>India</value></Data>
+          <Data name="Region"><value>Domestic (India)</value></Data>
+          <Data name="Type"><value>Domestic</value></Data>
+          <Data name="Schedule"><value>Year-round Scheduled</value></Data>
+          <Data name="Flight Time"><value>1h 45m</value></Data>
+          <Data name="Distance (km)"><value>865</value></Data>
+          <Data name="Airlines"><value>IndiGo, SpiceJet</value></Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>73.8314,15.3808,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Goa (Mopa) (GOX)</name>
+        <description><![CDATA[<b>Manohar International Airport (GOX)</b><br/>Location: Goa (Mopa), India (Domestic (India))<br/>Flight Time: ~1h 45m non-stop<br/>Distance from AMD: 827 km (514 mi)<br/>Schedule: Year-round Scheduled<br/>Airlines: IndiGo, Akasa Air<br/><a href="https://www.google.com/travel/flights?q=Flights%20from%20AMD%20to%20GOX%20nonstop">Search Direct Flights on Google Flights</a>]]></description>
+        <styleUrl>#domStyle</styleUrl>
+        <ExtendedData>
+          <Data name="IATA"><value>GOX</value></Data>
+          <Data name="Airport"><value>Manohar International Airport</value></Data>
+          <Data name="Country"><value>India</value></Data>
+          <Data name="Region"><value>Domestic (India)</value></Data>
+          <Data name="Type"><value>Domestic</value></Data>
+          <Data name="Schedule"><value>Year-round Scheduled</value></Data>
+          <Data name="Flight Time"><value>1h 45m</value></Data>
+          <Data name="Distance (km)"><value>827</value></Data>
+          <Data name="Airlines"><value>IndiGo, Akasa Air</value></Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>73.8682,15.7317,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Jaipur (JAI)</name>
+        <description><![CDATA[<b>Jaipur International Airport (JAI)</b><br/>Location: Jaipur, India (Domestic (India))<br/>Flight Time: ~1h 25m non-stop<br/>Distance from AMD: 526 km (327 mi)<br/>Schedule: Year-round Scheduled<br/>Airlines: IndiGo, SpiceJet<br/><a href="https://www.google.com/travel/flights?q=Flights%20from%20AMD%20to%20JAI%20nonstop">Search Direct Flights on Google Flights</a>]]></description>
+        <styleUrl>#domStyle</styleUrl>
+        <ExtendedData>
+          <Data name="IATA"><value>JAI</value></Data>
+          <Data name="Airport"><value>Jaipur International Airport</value></Data>
+          <Data name="Country"><value>India</value></Data>
+          <Data name="Region"><value>Domestic (India)</value></Data>
+          <Data name="Type"><value>Domestic</value></Data>
+          <Data name="Schedule"><value>Year-round Scheduled</value></Data>
+          <Data name="Flight Time"><value>1h 25m</value></Data>
+          <Data name="Distance (km)"><value>526</value></Data>
+          <Data name="Airlines"><value>IndiGo, SpiceJet</value></Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>75.8122,26.8242,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Lucknow (LKO)</name>
+        <description><![CDATA[<b>Chaudhary Charan Singh International Airport (LKO)</b><br/>Location: Lucknow, India (Domestic (India))<br/>Flight Time: ~1h 50m non-stop<br/>Distance from AMD: 927 km (576 mi)<br/>Schedule: Year-round Scheduled<br/>Airlines: IndiGo<br/><a href="https://www.google.com/travel/flights?q=Flights%20from%20AMD%20to%20LKO%20nonstop">Search Direct Flights on Google Flights</a>]]></description>
+        <styleUrl>#domStyle</styleUrl>
+        <ExtendedData>
+          <Data name="IATA"><value>LKO</value></Data>
+          <Data name="Airport"><value>Chaudhary Charan Singh International Airport</value></Data>
+          <Data name="Country"><value>India</value></Data>
+          <Data name="Region"><value>Domestic (India)</value></Data>
+          <Data name="Type"><value>Domestic</value></Data>
+          <Data name="Schedule"><value>Year-round Scheduled</value></Data>
+          <Data name="Flight Time"><value>1h 50m</value></Data>
+          <Data name="Distance (km)"><value>927</value></Data>
+          <Data name="Airlines"><value>IndiGo</value></Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>80.8893,26.7606,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Varanasi (VNS)</name>
+        <description><![CDATA[<b>Lal Bahadur Shastri International Airport (VNS)</b><br/>Location: Varanasi, India (Domestic (India))<br/>Flight Time: ~2h 05m non-stop<br/>Distance from AMD: 1,069 km (664 mi)<br/>Schedule: Year-round Scheduled<br/>Airlines: IndiGo<br/><a href="https://www.google.com/travel/flights?q=Flights%20from%20AMD%20to%20VNS%20nonstop">Search Direct Flights on Google Flights</a>]]></description>
+        <styleUrl>#domStyle</styleUrl>
+        <ExtendedData>
+          <Data name="IATA"><value>VNS</value></Data>
+          <Data name="Airport"><value>Lal Bahadur Shastri International Airport</value></Data>
+          <Data name="Country"><value>India</value></Data>
+          <Data name="Region"><value>Domestic (India)</value></Data>
+          <Data name="Type"><value>Domestic</value></Data>
+          <Data name="Schedule"><value>Year-round Scheduled</value></Data>
+          <Data name="Flight Time"><value>2h 05m</value></Data>
+          <Data name="Distance (km)"><value>1069</value></Data>
+          <Data name="Airlines"><value>IndiGo</value></Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>82.8593,25.4524,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Ayodhya (AYJ)</name>
+        <description><![CDATA[<b>Maharishi Valmiki International Airport (AYJ)</b><br/>Location: Ayodhya, India (Domestic (India))<br/>Flight Time: ~1h 50m non-stop<br/>Distance from AMD: 1,042 km (647 mi)<br/>Schedule: Year-round Scheduled<br/>Airlines: IndiGo, SpiceJet<br/><a href="https://www.google.com/travel/flights?q=Flights%20from%20AMD%20to%20AYJ%20nonstop">Search Direct Flights on Google Flights</a>]]></description>
+        <styleUrl>#domStyle</styleUrl>
+        <ExtendedData>
+          <Data name="IATA"><value>AYJ</value></Data>
+          <Data name="Airport"><value>Maharishi Valmiki International Airport</value></Data>
+          <Data name="Country"><value>India</value></Data>
+          <Data name="Region"><value>Domestic (India)</value></Data>
+          <Data name="Type"><value>Domestic</value></Data>
+          <Data name="Schedule"><value>Year-round Scheduled</value></Data>
+          <Data name="Flight Time"><value>1h 50m</value></Data>
+          <Data name="Distance (km)"><value>1042</value></Data>
+          <Data name="Airlines"><value>IndiGo, SpiceJet</value></Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>82.1506,26.7483,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Kochi (COK)</name>
+        <description><![CDATA[<b>Cochin International Airport (COK)</b><br/>Location: Kochi, India (Domestic (India))<br/>Flight Time: ~2h 30m non-stop<br/>Distance from AMD: 1,492 km (927 mi)<br/>Schedule: Year-round Scheduled<br/>Airlines: IndiGo<br/><a href="https://www.google.com/travel/flights?q=Flights%20from%20AMD%20to%20COK%20nonstop">Search Direct Flights on Google Flights</a>]]></description>
+        <styleUrl>#domStyle</styleUrl>
+        <ExtendedData>
+          <Data name="IATA"><value>COK</value></Data>
+          <Data name="Airport"><value>Cochin International Airport</value></Data>
+          <Data name="Country"><value>India</value></Data>
+          <Data name="Region"><value>Domestic (India)</value></Data>
+          <Data name="Type"><value>Domestic</value></Data>
+          <Data name="Schedule"><value>Year-round Scheduled</value></Data>
+          <Data name="Flight Time"><value>2h 30m</value></Data>
+          <Data name="Distance (km)"><value>1492</value></Data>
+          <Data name="Airlines"><value>IndiGo</value></Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>76.4019,10.152,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Chandigarh (IXC)</name>
+        <description><![CDATA[<b>Shaheed Bhagat Singh International Airport (IXC)</b><br/>Location: Chandigarh, India (Domestic (India))<br/>Flight Time: ~1h 55m non-stop<br/>Distance from AMD: 940 km (584 mi)<br/>Schedule: Year-round Scheduled<br/>Airlines: IndiGo<br/><a href="https://www.google.com/travel/flights?q=Flights%20from%20AMD%20to%20IXC%20nonstop">Search Direct Flights on Google Flights</a>]]></description>
+        <styleUrl>#domStyle</styleUrl>
+        <ExtendedData>
+          <Data name="IATA"><value>IXC</value></Data>
+          <Data name="Airport"><value>Shaheed Bhagat Singh International Airport</value></Data>
+          <Data name="Country"><value>India</value></Data>
+          <Data name="Region"><value>Domestic (India)</value></Data>
+          <Data name="Type"><value>Domestic</value></Data>
+          <Data name="Schedule"><value>Year-round Scheduled</value></Data>
+          <Data name="Flight Time"><value>1h 55m</value></Data>
+          <Data name="Distance (km)"><value>940</value></Data>
+          <Data name="Airlines"><value>IndiGo</value></Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>76.7885,30.6735,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Amritsar (ATQ)</name>
+        <description><![CDATA[<b>Sri Guru Ram Dass Jee International Airport (ATQ)</b><br/>Location: Amritsar, India (Domestic (India))<br/>Flight Time: ~1h 55m non-stop<br/>Distance from AMD: 983 km (611 mi)<br/>Schedule: Year-round Scheduled<br/>Airlines: IndiGo<br/><a href="https://www.google.com/travel/flights?q=Flights%20from%20AMD%20to%20ATQ%20nonstop">Search Direct Flights on Google Flights</a>]]></description>
+        <styleUrl>#domStyle</styleUrl>
+        <ExtendedData>
+          <Data name="IATA"><value>ATQ</value></Data>
+          <Data name="Airport"><value>Sri Guru Ram Dass Jee International Airport</value></Data>
+          <Data name="Country"><value>India</value></Data>
+          <Data name="Region"><value>Domestic (India)</value></Data>
+          <Data name="Type"><value>Domestic</value></Data>
+          <Data name="Schedule"><value>Year-round Scheduled</value></Data>
+          <Data name="Flight Time"><value>1h 55m</value></Data>
+          <Data name="Distance (km)"><value>983</value></Data>
+          <Data name="Airlines"><value>IndiGo</value></Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>74.7973,31.7096,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Dehradun (DED)</name>
+        <description><![CDATA[<b>Jolly Grant Airport (DED)</b><br/>Location: Dehradun, India (Domestic (India))<br/>Flight Time: ~2h 00m non-stop<br/>Distance from AMD: 964 km (599 mi)<br/>Schedule: Year-round Scheduled<br/>Airlines: IndiGo<br/><a href="https://www.google.com/travel/flights?q=Flights%20from%20AMD%20to%20DED%20nonstop">Search Direct Flights on Google Flights</a>]]></description>
+        <styleUrl>#domStyle</styleUrl>
+        <ExtendedData>
+          <Data name="IATA"><value>DED</value></Data>
+          <Data name="Airport"><value>Jolly Grant Airport</value></Data>
+          <Data name="Country"><value>India</value></Data>
+          <Data name="Region"><value>Domestic (India)</value></Data>
+          <Data name="Type"><value>Domestic</value></Data>
+          <Data name="Schedule"><value>Year-round Scheduled</value></Data>
+          <Data name="Flight Time"><value>2h 00m</value></Data>
+          <Data name="Distance (km)"><value>964</value></Data>
+          <Data name="Airlines"><value>IndiGo</value></Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>78.1803,30.1897,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Srinagar (SXR)</name>
+        <description><![CDATA[<b>Sheikh ul-Alam International Airport (SXR)</b><br/>Location: Srinagar, India (Domestic (India))<br/>Flight Time: ~2h 20m non-stop<br/>Distance from AMD: 1,231 km (765 mi)<br/>Schedule: Year-round Scheduled<br/>Airlines: IndiGo<br/><a href="https://www.google.com/travel/flights?q=Flights%20from%20AMD%20to%20SXR%20nonstop">Search Direct Flights on Google Flights</a>]]></description>
+        <styleUrl>#domStyle</styleUrl>
+        <ExtendedData>
+          <Data name="IATA"><value>SXR</value></Data>
+          <Data name="Airport"><value>Sheikh ul-Alam International Airport</value></Data>
+          <Data name="Country"><value>India</value></Data>
+          <Data name="Region"><value>Domestic (India)</value></Data>
+          <Data name="Type"><value>Domestic</value></Data>
+          <Data name="Schedule"><value>Year-round Scheduled</value></Data>
+          <Data name="Flight Time"><value>2h 20m</value></Data>
+          <Data name="Distance (km)"><value>1231</value></Data>
+          <Data name="Airlines"><value>IndiGo</value></Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>74.7742,33.9871,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Jammu (IXJ)</name>
+        <description><![CDATA[<b>Jammu Airport (IXJ)</b><br/>Location: Jammu, India (Domestic (India))<br/>Flight Time: ~2h 10m non-stop<br/>Distance from AMD: 1,090 km (677 mi)<br/>Schedule: Year-round Scheduled<br/>Airlines: IndiGo<br/><a href="https://www.google.com/travel/flights?q=Flights%20from%20AMD%20to%20IXJ%20nonstop">Search Direct Flights on Google Flights</a>]]></description>
+        <styleUrl>#domStyle</styleUrl>
+        <ExtendedData>
+          <Data name="IATA"><value>IXJ</value></Data>
+          <Data name="Airport"><value>Jammu Airport</value></Data>
+          <Data name="Country"><value>India</value></Data>
+          <Data name="Region"><value>Domestic (India)</value></Data>
+          <Data name="Type"><value>Domestic</value></Data>
+          <Data name="Schedule"><value>Year-round Scheduled</value></Data>
+          <Data name="Flight Time"><value>2h 10m</value></Data>
+          <Data name="Distance (km)"><value>1090</value></Data>
+          <Data name="Airlines"><value>IndiGo</value></Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>74.8374,32.6891,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Indore (IDR)</name>
+        <description><![CDATA[<b>Devi Ahilya Bai Holkar Airport (IDR)</b><br/>Location: Indore, India (Domestic (India))<br/>Flight Time: ~1h 05m non-stop<br/>Distance from AMD: 327 km (203 mi)<br/>Schedule: Year-round Scheduled<br/>Airlines: IndiGo<br/><a href="https://www.google.com/travel/flights?q=Flights%20from%20AMD%20to%20IDR%20nonstop">Search Direct Flights on Google Flights</a>]]></description>
+        <styleUrl>#domStyle</styleUrl>
+        <ExtendedData>
+          <Data name="IATA"><value>IDR</value></Data>
+          <Data name="Airport"><value>Devi Ahilya Bai Holkar Airport</value></Data>
+          <Data name="Country"><value>India</value></Data>
+          <Data name="Region"><value>Domestic (India)</value></Data>
+          <Data name="Type"><value>Domestic</value></Data>
+          <Data name="Schedule"><value>Year-round Scheduled</value></Data>
+          <Data name="Flight Time"><value>1h 05m</value></Data>
+          <Data name="Distance (km)"><value>327</value></Data>
+          <Data name="Airlines"><value>IndiGo</value></Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>75.8011,22.7218,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Bhopal (BHO)</name>
+        <description><![CDATA[<b>Raja Bhoj Airport (BHO)</b><br/>Location: Bhopal, India (Domestic (India))<br/>Flight Time: ~1h 20m non-stop<br/>Distance from AMD: 481 km (299 mi)<br/>Schedule: Year-round Scheduled<br/>Airlines: IndiGo<br/><a href="https://www.google.com/travel/flights?q=Flights%20from%20AMD%20to%20BHO%20nonstop">Search Direct Flights on Google Flights</a>]]></description>
+        <styleUrl>#domStyle</styleUrl>
+        <ExtendedData>
+          <Data name="IATA"><value>BHO</value></Data>
+          <Data name="Airport"><value>Raja Bhoj Airport</value></Data>
+          <Data name="Country"><value>India</value></Data>
+          <Data name="Region"><value>Domestic (India)</value></Data>
+          <Data name="Type"><value>Domestic</value></Data>
+          <Data name="Schedule"><value>Year-round Scheduled</value></Data>
+          <Data name="Flight Time"><value>1h 20m</value></Data>
+          <Data name="Distance (km)"><value>481</value></Data>
+          <Data name="Airlines"><value>IndiGo</value></Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>77.3374,23.2875,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Nagpur (NAG)</name>
+        <description><![CDATA[<b>Dr. Babasaheb Ambedkar International Airport (NAG)</b><br/>Location: Nagpur, India (Domestic (India))<br/>Flight Time: ~1h 40m non-stop<br/>Distance from AMD: 697 km (433 mi)<br/>Schedule: Year-round Scheduled<br/>Airlines: IndiGo<br/><a href="https://www.google.com/travel/flights?q=Flights%20from%20AMD%20to%20NAG%20nonstop">Search Direct Flights on Google Flights</a>]]></description>
+        <styleUrl>#domStyle</styleUrl>
+        <ExtendedData>
+          <Data name="IATA"><value>NAG</value></Data>
+          <Data name="Airport"><value>Dr. Babasaheb Ambedkar International Airport</value></Data>
+          <Data name="Country"><value>India</value></Data>
+          <Data name="Region"><value>Domestic (India)</value></Data>
+          <Data name="Type"><value>Domestic</value></Data>
+          <Data name="Schedule"><value>Year-round Scheduled</value></Data>
+          <Data name="Flight Time"><value>1h 40m</value></Data>
+          <Data name="Distance (km)"><value>697</value></Data>
+          <Data name="Airlines"><value>IndiGo</value></Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>79.0472,21.0922,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Nashik (ISK)</name>
+        <description><![CDATA[<b>Ozar Airport (ISK)</b><br/>Location: Nashik, India (Domestic (India))<br/>Flight Time: ~1h 10m non-stop<br/>Distance from AMD: 354 km (220 mi)<br/>Schedule: Year-round Scheduled<br/>Airlines: IndiGo<br/><a href="https://www.google.com/travel/flights?q=Flights%20from%20AMD%20to%20ISK%20nonstop">Search Direct Flights on Google Flights</a>]]></description>
+        <styleUrl>#domStyle</styleUrl>
+        <ExtendedData>
+          <Data name="IATA"><value>ISK</value></Data>
+          <Data name="Airport"><value>Ozar Airport</value></Data>
+          <Data name="Country"><value>India</value></Data>
+          <Data name="Region"><value>Domestic (India)</value></Data>
+          <Data name="Type"><value>Domestic</value></Data>
+          <Data name="Schedule"><value>Year-round Scheduled</value></Data>
+          <Data name="Flight Time"><value>1h 10m</value></Data>
+          <Data name="Distance (km)"><value>354</value></Data>
+          <Data name="Airlines"><value>IndiGo</value></Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>73.9136,20.1194,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Shirdi (SAG)</name>
+        <description><![CDATA[<b>Shirdi Airport (SAG)</b><br/>Location: Shirdi, India (Domestic (India))<br/>Flight Time: ~1h 15m non-stop<br/>Distance from AMD: 418 km (260 mi)<br/>Schedule: Seasonal / Periodic<br/>Airlines: IndiGo, Akasa Air<br/><a href="https://www.google.com/travel/flights?q=Flights%20from%20AMD%20to%20SAG%20nonstop">Search Direct Flights on Google Flights</a>]]></description>
+        <styleUrl>#domSeasonalStyle</styleUrl>
+        <ExtendedData>
+          <Data name="IATA"><value>SAG</value></Data>
+          <Data name="Airport"><value>Shirdi Airport</value></Data>
+          <Data name="Country"><value>India</value></Data>
+          <Data name="Region"><value>Domestic (India)</value></Data>
+          <Data name="Type"><value>Domestic</value></Data>
+          <Data name="Schedule"><value>Seasonal / Periodic</value></Data>
+          <Data name="Flight Time"><value>1h 15m</value></Data>
+          <Data name="Distance (km)"><value>418</value></Data>
+          <Data name="Airlines"><value>IndiGo, Akasa Air</value></Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>74.3789,19.6886,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Patna (PAT)</name>
+        <description><![CDATA[<b>Jay Prakash Narayan Airport (PAT)</b><br/>Location: Patna, India (Domestic (India))<br/>Flight Time: ~2h 15m non-stop<br/>Distance from AMD: 1,292 km (803 mi)<br/>Schedule: Year-round Scheduled<br/>Airlines: IndiGo<br/><a href="https://www.google.com/travel/flights?q=Flights%20from%20AMD%20to%20PAT%20nonstop">Search Direct Flights on Google Flights</a>]]></description>
+        <styleUrl>#domStyle</styleUrl>
+        <ExtendedData>
+          <Data name="IATA"><value>PAT</value></Data>
+          <Data name="Airport"><value>Jay Prakash Narayan Airport</value></Data>
+          <Data name="Country"><value>India</value></Data>
+          <Data name="Region"><value>Domestic (India)</value></Data>
+          <Data name="Type"><value>Domestic</value></Data>
+          <Data name="Schedule"><value>Year-round Scheduled</value></Data>
+          <Data name="Flight Time"><value>2h 15m</value></Data>
+          <Data name="Distance (km)"><value>1292</value></Data>
+          <Data name="Airlines"><value>IndiGo</value></Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>85.088,25.5913,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Ranchi (IXR)</name>
+        <description><![CDATA[<b>Birsa Munda Airport (IXR)</b><br/>Location: Ranchi, India (Domestic (India))<br/>Flight Time: ~2h 20m non-stop<br/>Distance from AMD: 1,297 km (806 mi)<br/>Schedule: Year-round Scheduled<br/>Airlines: IndiGo<br/><a href="https://www.google.com/travel/flights?q=Flights%20from%20AMD%20to%20IXR%20nonstop">Search Direct Flights on Google Flights</a>]]></description>
+        <styleUrl>#domStyle</styleUrl>
+        <ExtendedData>
+          <Data name="IATA"><value>IXR</value></Data>
+          <Data name="Airport"><value>Birsa Munda Airport</value></Data>
+          <Data name="Country"><value>India</value></Data>
+          <Data name="Region"><value>Domestic (India)</value></Data>
+          <Data name="Type"><value>Domestic</value></Data>
+          <Data name="Schedule"><value>Year-round Scheduled</value></Data>
+          <Data name="Flight Time"><value>2h 20m</value></Data>
+          <Data name="Distance (km)"><value>1297</value></Data>
+          <Data name="Airlines"><value>IndiGo</value></Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>85.3217,23.3143,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Bhubaneswar (BBI)</name>
+        <description><![CDATA[<b>Biju Patnaik International Airport (BBI)</b><br/>Location: Bhubaneswar, India (Domestic (India))<br/>Flight Time: ~2h 25m non-stop<br/>Distance from AMD: 1,398 km (869 mi)<br/>Schedule: Year-round Scheduled<br/>Airlines: IndiGo<br/><a href="https://www.google.com/travel/flights?q=Flights%20from%20AMD%20to%20BBI%20nonstop">Search Direct Flights on Google Flights</a>]]></description>
+        <styleUrl>#domStyle</styleUrl>
+        <ExtendedData>
+          <Data name="IATA"><value>BBI</value></Data>
+          <Data name="Airport"><value>Biju Patnaik International Airport</value></Data>
+          <Data name="Country"><value>India</value></Data>
+          <Data name="Region"><value>Domestic (India)</value></Data>
+          <Data name="Type"><value>Domestic</value></Data>
+          <Data name="Schedule"><value>Year-round Scheduled</value></Data>
+          <Data name="Flight Time"><value>2h 25m</value></Data>
+          <Data name="Distance (km)"><value>1398</value></Data>
+          <Data name="Airlines"><value>IndiGo</value></Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>85.8178,20.2444,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Raipur (RPR)</name>
+        <description><![CDATA[<b>Swami Vivekananda Airport (RPR)</b><br/>Location: Raipur, India (Domestic (India))<br/>Flight Time: ~1h 55m non-stop<br/>Distance from AMD: 961 km (597 mi)<br/>Schedule: Year-round Scheduled<br/>Airlines: IndiGo<br/><a href="https://www.google.com/travel/flights?q=Flights%20from%20AMD%20to%20RPR%20nonstop">Search Direct Flights on Google Flights</a>]]></description>
+        <styleUrl>#domStyle</styleUrl>
+        <ExtendedData>
+          <Data name="IATA"><value>RPR</value></Data>
+          <Data name="Airport"><value>Swami Vivekananda Airport</value></Data>
+          <Data name="Country"><value>India</value></Data>
+          <Data name="Region"><value>Domestic (India)</value></Data>
+          <Data name="Type"><value>Domestic</value></Data>
+          <Data name="Schedule"><value>Year-round Scheduled</value></Data>
+          <Data name="Flight Time"><value>1h 55m</value></Data>
+          <Data name="Distance (km)"><value>961</value></Data>
+          <Data name="Airlines"><value>IndiGo</value></Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>81.7388,21.1804,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Guwahati (GAU)</name>
+        <description><![CDATA[<b>Lokpriya Gopinath Bordoloi International Airport (GAU)</b><br/>Location: Guwahati, India (Domestic (India))<br/>Flight Time: ~3h 00m non-stop<br/>Distance from AMD: 1,944 km (1,208 mi)<br/>Schedule: Year-round Scheduled<br/>Airlines: IndiGo<br/><a href="https://www.google.com/travel/flights?q=Flights%20from%20AMD%20to%20GAU%20nonstop">Search Direct Flights on Google Flights</a>]]></description>
+        <styleUrl>#domStyle</styleUrl>
+        <ExtendedData>
+          <Data name="IATA"><value>GAU</value></Data>
+          <Data name="Airport"><value>Lokpriya Gopinath Bordoloi International Airport</value></Data>
+          <Data name="Country"><value>India</value></Data>
+          <Data name="Region"><value>Domestic (India)</value></Data>
+          <Data name="Type"><value>Domestic</value></Data>
+          <Data name="Schedule"><value>Year-round Scheduled</value></Data>
+          <Data name="Flight Time"><value>3h 00m</value></Data>
+          <Data name="Distance (km)"><value>1944</value></Data>
+          <Data name="Airlines"><value>IndiGo</value></Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>91.5859,26.1061,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Bagdogra (IXB)</name>
+        <description><![CDATA[<b>Bagdogra Airport (IXB)</b><br/>Location: Bagdogra, India (Domestic (India))<br/>Flight Time: ~2h 35m non-stop<br/>Distance from AMD: 1,632 km (1,014 mi)<br/>Schedule: Seasonal / Periodic<br/>Airlines: IndiGo, SpiceJet<br/><a href="https://www.google.com/travel/flights?q=Flights%20from%20AMD%20to%20IXB%20nonstop">Search Direct Flights on Google Flights</a>]]></description>
+        <styleUrl>#domSeasonalStyle</styleUrl>
+        <ExtendedData>
+          <Data name="IATA"><value>IXB</value></Data>
+          <Data name="Airport"><value>Bagdogra Airport</value></Data>
+          <Data name="Country"><value>India</value></Data>
+          <Data name="Region"><value>Domestic (India)</value></Data>
+          <Data name="Type"><value>Domestic</value></Data>
+          <Data name="Schedule"><value>Seasonal / Periodic</value></Data>
+          <Data name="Flight Time"><value>2h 35m</value></Data>
+          <Data name="Distance (km)"><value>1632</value></Data>
+          <Data name="Airlines"><value>IndiGo, SpiceJet</value></Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>88.3286,26.6812,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Jodhpur (JDH)</name>
+        <description><![CDATA[<b>Jodhpur Airport (JDH)</b><br/>Location: Jodhpur, India (Domestic (India))<br/>Flight Time: ~1h 10m non-stop<br/>Distance from AMD: 355 km (221 mi)<br/>Schedule: Year-round Scheduled<br/>Airlines: IndiGo<br/><a href="https://www.google.com/travel/flights?q=Flights%20from%20AMD%20to%20JDH%20nonstop">Search Direct Flights on Google Flights</a>]]></description>
+        <styleUrl>#domStyle</styleUrl>
+        <ExtendedData>
+          <Data name="IATA"><value>JDH</value></Data>
+          <Data name="Airport"><value>Jodhpur Airport</value></Data>
+          <Data name="Country"><value>India</value></Data>
+          <Data name="Region"><value>Domestic (India)</value></Data>
+          <Data name="Type"><value>Domestic</value></Data>
+          <Data name="Schedule"><value>Year-round Scheduled</value></Data>
+          <Data name="Flight Time"><value>1h 10m</value></Data>
+          <Data name="Distance (km)"><value>355</value></Data>
+          <Data name="Airlines"><value>IndiGo</value></Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>73.0489,26.2511,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Udaipur (UDR)</name>
+        <description><![CDATA[<b>Maharana Pratap Airport (UDR)</b><br/>Location: Udaipur, India (Domestic (India))<br/>Flight Time: ~0h 55m non-stop<br/>Distance from AMD: 214 km (133 mi)<br/>Schedule: Seasonal / Periodic<br/>Airlines: IndiGo<br/><a href="https://www.google.com/travel/flights?q=Flights%20from%20AMD%20to%20UDR%20nonstop">Search Direct Flights on Google Flights</a>]]></description>
+        <styleUrl>#domSeasonalStyle</styleUrl>
+        <ExtendedData>
+          <Data name="IATA"><value>UDR</value></Data>
+          <Data name="Airport"><value>Maharana Pratap Airport</value></Data>
+          <Data name="Country"><value>India</value></Data>
+          <Data name="Region"><value>Domestic (India)</value></Data>
+          <Data name="Type"><value>Domestic</value></Data>
+          <Data name="Schedule"><value>Seasonal / Periodic</value></Data>
+          <Data name="Flight Time"><value>0h 55m</value></Data>
+          <Data name="Distance (km)"><value>214</value></Data>
+          <Data name="Airlines"><value>IndiGo</value></Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>73.8961,24.6177,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Diu (DIU)</name>
+        <description><![CDATA[<b>Diu Airport (DIU)</b><br/>Location: Diu, India (Domestic (India))<br/>Flight Time: ~1h 00m non-stop<br/>Distance from AMD: 317 km (197 mi)<br/>Schedule: Year-round Scheduled<br/>Airlines: Star Air, IndiGo<br/><a href="https://www.google.com/travel/flights?q=Flights%20from%20AMD%20to%20DIU%20nonstop">Search Direct Flights on Google Flights</a>]]></description>
+        <styleUrl>#domStyle</styleUrl>
+        <ExtendedData>
+          <Data name="IATA"><value>DIU</value></Data>
+          <Data name="Airport"><value>Diu Airport</value></Data>
+          <Data name="Country"><value>India</value></Data>
+          <Data name="Region"><value>Domestic (India)</value></Data>
+          <Data name="Type"><value>Domestic</value></Data>
+          <Data name="Schedule"><value>Year-round Scheduled</value></Data>
+          <Data name="Flight Time"><value>1h 00m</value></Data>
+          <Data name="Distance (km)"><value>317</value></Data>
+          <Data name="Airlines"><value>Star Air, IndiGo</value></Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>70.9211,20.7131,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Jamnagar (JGA)</name>
+        <description><![CDATA[<b>Jamnagar Airport (JGA)</b><br/>Location: Jamnagar, India (Domestic (India))<br/>Flight Time: ~0h 55m non-stop<br/>Distance from AMD: 277 km (172 mi)<br/>Schedule: Year-round Scheduled<br/>Airlines: Star Air<br/><a href="https://www.google.com/travel/flights?q=Flights%20from%20AMD%20to%20JGA%20nonstop">Search Direct Flights on Google Flights</a>]]></description>
+        <styleUrl>#domStyle</styleUrl>
+        <ExtendedData>
+          <Data name="IATA"><value>JGA</value></Data>
+          <Data name="Airport"><value>Jamnagar Airport</value></Data>
+          <Data name="Country"><value>India</value></Data>
+          <Data name="Region"><value>Domestic (India)</value></Data>
+          <Data name="Type"><value>Domestic</value></Data>
+          <Data name="Schedule"><value>Year-round Scheduled</value></Data>
+          <Data name="Flight Time"><value>0h 55m</value></Data>
+          <Data name="Distance (km)"><value>277</value></Data>
+          <Data name="Airlines"><value>Star Air</value></Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>70.0126,22.4655,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Bhuj (BHJ)</name>
+        <description><![CDATA[<b>Bhuj Airport (BHJ)</b><br/>Location: Bhuj, India (Domestic (India))<br/>Flight Time: ~1h 00m non-stop<br/>Distance from AMD: 304 km (189 mi)<br/>Schedule: Seasonal / Periodic<br/>Airlines: Star Air<br/><a href="https://www.google.com/travel/flights?q=Flights%20from%20AMD%20to%20BHJ%20nonstop">Search Direct Flights on Google Flights</a>]]></description>
+        <styleUrl>#domSeasonalStyle</styleUrl>
+        <ExtendedData>
+          <Data name="IATA"><value>BHJ</value></Data>
+          <Data name="Airport"><value>Bhuj Airport</value></Data>
+          <Data name="Country"><value>India</value></Data>
+          <Data name="Region"><value>Domestic (India)</value></Data>
+          <Data name="Type"><value>Domestic</value></Data>
+          <Data name="Schedule"><value>Seasonal / Periodic</value></Data>
+          <Data name="Flight Time"><value>1h 00m</value></Data>
+          <Data name="Distance (km)"><value>304</value></Data>
+          <Data name="Airlines"><value>Star Air</value></Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>69.6702,23.2878,0</coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+  </Document>
+</kml>

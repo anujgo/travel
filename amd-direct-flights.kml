@@ -1,0 +1,1640 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Direct Flights from Ahmedabad (AMD)</name>
+    <description>All 56 non-stop destinations from Sardar Vallabhbhai Patel International Airport (AMD): 20 international and 36 domestic.</description>
+    <Style id="originStyle">
+      <IconStyle>
+        <scale>1.35</scale>
+        <Icon><href>https://maps.google.com/mapfiles/kml/paddle/ylw-stars.png</href></Icon>
+      </IconStyle>
+    </Style>
+    <Style id="intlStyle">
+      <IconStyle>
+        <scale>1.1</scale>
+        <Icon><href>https://maps.google.com/mapfiles/kml/paddle/red-circle.png</href></Icon>
+      </IconStyle>
+    </Style>
+    <Style id="intlSeasonalStyle">
+      <IconStyle>
+        <scale>1.0</scale>
+        <Icon><href>https://maps.google.com/mapfiles/kml/paddle/orange-circle.png</href></Icon>
+      </IconStyle>
+    </Style>
+    <Style id="domStyle">
+      <IconStyle>
+        <scale>1.0</scale>
+        <Icon><href>https://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href></Icon>
+      </IconStyle>
+    </Style>
+    <Style id="domSeasonalStyle">
+      <IconStyle>
+        <scale>0.95</scale>
+        <Icon><href>https://maps.google.com/mapfiles/kml/paddle/purple-circle.png</href></Icon>
+      </IconStyle>
+    </Style>
+    <Style id="intlArcStyle">
+      <LineStyle>
+        <color>b33543ea</color>
+        <width>2.2</width>
+      </LineStyle>
+    </Style>
+    <Style id="domArcStyle">
+      <LineStyle>
+        <color>99e8731a</color>
+        <width>1.8</width>
+      </LineStyle>
+    </Style>
+    <Folder>
+      <name>Origin Hub (AMD)</name>
+      <Placemark>
+        <name>Ahmedabad (AMD) — Origin Hub</name>
+        <description><![CDATA[<b>Sardar Vallabhbhai Patel International Airport (AMD)</b><br/>Hub Origin — Ahmedabad, India<br/>Direct Destinations: 56 (20 International, 36 Domestic)]]></description>
+        <styleUrl>#originStyle</styleUrl>
+        <Point>
+          <coordinates>72.6347,23.0772,0</coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>International Destinations (20)</name>
+      <Placemark>
+        <name>Dubai (DXB)</name>
+        <description><![CDATA[<b>Dubai International Airport (DXB)</b><br/>Location: Dubai, United Arab Emirates (Middle East)<br/>Flight Time: ~3h 05m non-stop<br/>Distance from AMD: 1,767 km (1,098 mi)<br/>Schedule: Year-round Scheduled<br/>Airlines: Emirates, flydubai, IndiGo, SpiceJet<br/><a href="https://www.google.com/travel/flights?q=Flights%20from%20AMD%20to%20DXB%20nonstop">Search Direct Flights on Google Flights</a>]]></description>
+        <styleUrl>#intlStyle</styleUrl>
+        <ExtendedData>
+          <Data name="IATA"><value>DXB</value></Data>
+          <Data name="Airport"><value>Dubai International Airport</value></Data>
+          <Data name="Country"><value>United Arab Emirates</value></Data>
+          <Data name="Region"><value>Middle East</value></Data>
+          <Data name="Type"><value>International</value></Data>
+          <Data name="Schedule"><value>Year-round Scheduled</value></Data>
+          <Data name="Flight Time"><value>3h 05m</value></Data>
+          <Data name="Distance (km)"><value>1767</value></Data>
+          <Data name="Airlines"><value>Emirates, flydubai, IndiGo, SpiceJet</value></Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>55.3657,25.2532,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Abu Dhabi (AUH)</name>
+        <description><![CDATA[<b>Zayed International Airport (AUH)</b><br/>Location: Abu Dhabi, United Arab Emirates (Middle East)<br/>Flight Time: ~3h 15m non-stop<br/>Distance from AMD: 1,835 km (1,140 mi)<br/>Schedule: Year-round Scheduled<br/>Airlines: Etihad Airways, IndiGo, Air Arabia Abu Dhabi<br/><a href="https://www.google.com/travel/flights?q=Flights%20from%20AMD%20to%20AUH%20nonstop">Search Direct Flights on Google Flights</a>]]></description>
+        <styleUrl>#intlStyle</styleUrl>
+        <ExtendedData>
+          <Data name="IATA"><value>AUH</value></Data>
+          <Data name="Airport"><value>Zayed International Airport</value></Data>
+          <Data name="Country"><value>United Arab Emirates</value></Data>
+          <Data name="Region"><value>Middle East</value></Data>
+          <Data name="Type"><value>International</value></Data>
+          <Data name="Schedule"><value>Year-round Scheduled</value></Data>
+          <Data name="Flight Time"><value>3h 15m</value></Data>
+          <Data name="Distance (km)"><value>1835</value></Data>
+          <Data name="Airlines"><value>Etihad Airways, IndiGo, Air Arabia Abu Dhabi</value></Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>54.6511,24.433,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Sharjah (SHJ)</name>
+        <description><![CDATA[<b>Sharjah International Airport (SHJ)</b><br/>Location: Sharjah, United Arab Emirates (Middle East)<br/>Flight Time: ~3h 05m non-stop<br/>Distance from AMD: 1,753 km (1,089 mi)<br/>Schedule: Year-round Scheduled<br/>Airlines: Air Arabia<br/><a href="https://www.google.com/travel/flights?q=Flights%20from%20AMD%20to%20SHJ%20nonstop">Search Direct Flights on Google Flights</a>]]></description>
+        <styleUrl>#intlStyle</styleUrl>
+        <ExtendedData>
+          <Data name="IATA"><value>SHJ</value></Data>
+          <Data name="Airport"><value>Sharjah International Airport</value></Data>
+          <Data name="Country"><value>United Arab Emirates</value></Data>
+          <Data name="Region"><value>Middle East</value></Data>
+          <Data name="Type"><value>International</value></Data>
+          <Data name="Schedule"><value>Year-round Scheduled</value></Data>
+          <Data name="Flight Time"><value>3h 05m</value></Data>
+          <Data name="Distance (km)"><value>1753</value></Data>
+          <Data name="Airlines"><value>Air Arabia</value></Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>55.5172,25.3286,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Doha (DOH)</name>
+        <description><![CDATA[<b>Hamad International Airport (DOH)</b><br/>Location: Doha, Qatar (Middle East)<br/>Flight Time: ~3h 40m non-stop<br/>Distance from AMD: 2,145 km (1,333 mi)<br/>Schedule: Year-round Scheduled<br/>Airlines: Qatar Airways<br/><a href="https://www.google.com/travel/flights?q=Flights%20from%20AMD%20to%20DOH%20nonstop">Search Direct Flights on Google Flights</a>]]></description>
+        <styleUrl>#intlStyle</styleUrl>
+        <ExtendedData>
+          <Data name="IATA"><value>DOH</value></Data>
+          <Data name="Airport"><value>Hamad International Airport</value></Data>
+          <Data name="Country"><value>Qatar</value></Data>
+          <Data name="Region"><value>Middle East</value></Data>
+          <Data name="Type"><value>International</value></Data>
+          <Data name="Schedule"><value>Year-round Scheduled</value></Data>
+          <Data name="Flight Time"><value>3h 40m</value></Data>
+          <Data name="Distance (km)"><value>2145</value></Data>
+          <Data name="Airlines"><value>Qatar Airways</value></Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>51.6081,25.2731,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Kuwait City (KWI)</name>
+        <description><![CDATA[<b>Kuwait International Airport (KWI)</b><br/>Location: Kuwait City, Kuwait (Middle East)<br/>Flight Time: ~4h 15m non-stop<br/>Distance from AMD: 2,550 km (1,584 mi)<br/>Schedule: Year-round Scheduled<br/>Airlines: Kuwait Airways, Jazeera Airways, IndiGo<br/><a href="https://www.google.com/travel/flights?q=Flights%20from%20AMD%20to%20KWI%20nonstop">Search Direct Flights on Google Flights</a>]]></description>
+        <styleUrl>#intlStyle</styleUrl>
+        <ExtendedData>
+          <Data name="IATA"><value>KWI</value></Data>
+          <Data name="Airport"><value>Kuwait International Airport</value></Data>
+          <Data name="Country"><value>Kuwait</value></Data>
+          <Data name="Region"><value>Middle East</value></Data>
+          <Data name="Type"><value>International</value></Data>
+          <Data name="Schedule"><value>Year-round Scheduled</value></Data>
+          <Data name="Flight Time"><value>4h 15m</value></Data>
+          <Data name="Distance (km)"><value>2550</value></Data>
+          <Data name="Airlines"><value>Kuwait Airways, Jazeera Airways, IndiGo</value></Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>47.9689,29.2266,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Muscat (MCT)</name>
+        <description><![CDATA[<b>Muscat International Airport (MCT)</b><br/>Location: Muscat, Oman (Middle East)<br/>Flight Time: ~2h 40m non-stop<br/>Distance from AMD: 1,466 km (911 mi)<br/>Schedule: Year-round Scheduled<br/>Airlines: Oman Air, IndiGo<br/><a href="https://www.google.com/travel/flights?q=Flights%20from%20AMD%20to%20MCT%20nonstop">Search Direct Flights on Google Flights</a>]]></description>
+        <styleUrl>#intlStyle</styleUrl>
+        <ExtendedData>
+          <Data name="IATA"><value>MCT</value></Data>
+          <Data name="Airport"><value>Muscat International Airport</value></Data>
+          <Data name="Country"><value>Oman</value></Data>
+          <Data name="Region"><value>Middle East</value></Data>
+          <Data name="Type"><value>International</value></Data>
+          <Data name="Schedule"><value>Year-round Scheduled</value></Data>
+          <Data name="Flight Time"><value>2h 40m</value></Data>
+          <Data name="Distance (km)"><value>1466</value></Data>
+          <Data name="Airlines"><value>Oman Air, IndiGo</value></Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>58.2844,23.5933,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Bahrain (BAH)</name>
+        <description><![CDATA[<b>Bahrain International Airport (BAH)</b><br/>Location: Bahrain, Bahrain (Middle East)<br/>Flight Time: ~3h 55m non-stop<br/>Distance from AMD: 2,248 km (1,397 mi)<br/>Schedule: Year-round Scheduled<br/>Airlines: Gulf Air<br/><a href="https://www.google.com/travel/flights?q=Flights%20from%20AMD%20to%20BAH%20nonstop">Search Direct Flights on Google Flights</a>]]></description>
+        <styleUrl>#intlStyle</styleUrl>
+        <ExtendedData>
+          <Data name="IATA"><value>BAH</value></Data>
+          <Data name="Airport"><value>Bahrain International Airport</value></Data>
+          <Data name="Country"><value>Bahrain</value></Data>
+          <Data name="Region"><value>Middle East</value></Data>
+          <Data name="Type"><value>International</value></Data>
+          <Data name="Schedule"><value>Year-round Scheduled</value></Data>
+          <Data name="Flight Time"><value>3h 55m</value></Data>
+          <Data name="Distance (km)"><value>2248</value></Data>
+          <Data name="Airlines"><value>Gulf Air</value></Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>50.6336,26.2708,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Jeddah (JED)</name>
+        <description><![CDATA[<b>King Abdulaziz International Airport (JED)</b><br/>Location: Jeddah, Saudi Arabia (Middle East)<br/>Flight Time: ~5h 15m non-stop<br/>Distance from AMD: 3,438 km (2,136 mi)<br/>Schedule: Year-round Scheduled<br/>Airlines: Saudia, Akasa Air, IndiGo<br/><a href="https://www.google.com/travel/flights?q=Flights%20from%20AMD%20to%20JED%20nonstop">Search Direct Flights on Google Flights</a>]]></description>
+        <styleUrl>#intlStyle</styleUrl>
+        <ExtendedData>
+          <Data name="IATA"><value>JED</value></Data>
+          <Data name="Airport"><value>King Abdulaziz International Airport</value></Data>
+          <Data name="Country"><value>Saudi Arabia</value></Data>
+          <Data name="Region"><value>Middle East</value></Data>
+          <Data name="Type"><value>International</value></Data>
+          <Data name="Schedule"><value>Year-round Scheduled</value></Data>
+          <Data name="Flight Time"><value>5h 15m</value></Data>
+          <Data name="Distance (km)"><value>3438</value></Data>
+          <Data name="Airlines"><value>Saudia, Akasa Air, IndiGo</value></Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>39.1565,21.6796,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Madinah (MED)</name>
+        <description><![CDATA[<b>Prince Mohammad bin Abdulaziz International Airport (MED)</b><br/>Location: Madinah, Saudi Arabia (Middle East)<br/>Flight Time: ~5h 10m non-stop<br/>Distance from AMD: 3,346 km (2,079 mi)<br/>Schedule: Seasonal / Periodic<br/>Airlines: Saudia<br/><a href="https://www.google.com/travel/flights?q=Flights%20from%20AMD%20to%20MED%20nonstop">Search Direct Flights on Google Flights</a>]]></description>
+        <styleUrl>#intlSeasonalStyle</styleUrl>
+        <ExtendedData>
+          <Data name="IATA"><value>MED</value></Data>
+          <Data name="Airport"><value>Prince Mohammad bin Abdulaziz International Airport</value></Data>
+          <Data name="Country"><value>Saudi Arabia</value></Data>
+          <Data name="Region"><value>Middle East</value></Data>
+          <Data name="Type"><value>International</value></Data>
+          <Data name="Schedule"><value>Seasonal / Periodic</value></Data>
+          <Data name="Flight Time"><value>5h 10m</value></Data>
+          <Data name="Distance (km)"><value>3346</value></Data>
+          <Data name="Airlines"><value>Saudia</value></Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>39.7051,24.5534,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Najaf (NJF)</name>
+        <description><![CDATA[<b>Al Najaf International Airport (NJF)</b><br/>Location: Najaf, Iraq (Middle East)<br/>Flight Time: ~4h 40m non-stop<br/>Distance from AMD: 2,944 km (1,829 mi)<br/>Schedule: Seasonal / Periodic<br/>Airlines: Iraqi Airways<br/><a href="https://www.google.com/travel/flights?q=Flights%20from%20AMD%20to%20NJF%20nonstop">Search Direct Flights on Google Flights</a>]]></description>
+        <styleUrl>#intlSeasonalStyle</styleUrl>
+        <ExtendedData>
+          <Data name="IATA"><value>NJF</value></Data>
+          <Data name="Airport"><value>Al Najaf International Airport</value></Data>
+          <Data name="Country"><value>Iraq</value></Data>
+          <Data name="Region"><value>Middle East</value></Data>
+          <Data name="Type"><value>International</value></Data>
+          <Data name="Schedule"><value>Seasonal / Periodic</value></Data>
+          <Data name="Flight Time"><value>4h 40m</value></Data>
+          <Data name="Distance (km)"><value>2944</value></Data>
+          <Data name="Airlines"><value>Iraqi Airways</value></Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>44.4043,31.9897,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Colombo (CMB)</name>
+        <description><![CDATA[<b>Bandaranaike International Airport (CMB)</b><br/>Location: Colombo, Sri Lanka (South Asia)<br/>Flight Time: ~3h 05m non-stop<br/>Distance from AMD: 1,930 km (1,199 mi)<br/>Schedule: Year-round Scheduled<br/>Airlines: SriLankan Airlines, FitsAir<br/><a href="https://www.google.com/travel/flights?q=Flights%20from%20AMD%20to%20CMB%20nonstop">Search Direct Flights on Google Flights</a>]]></description>
+        <styleUrl>#intlStyle</styleUrl>
+        <ExtendedData>
+          <Data name="IATA"><value>CMB</value></Data>
+          <Data name="Airport"><value>Bandaranaike International Airport</value></Data>
+          <Data name="Country"><value>Sri Lanka</value></Data>
+          <Data name="Region"><value>South Asia</value></Data>
+          <Data name="Type"><value>International</value></Data>
+          <Data name="Schedule"><value>Year-round Scheduled</value></Data>
+          <Data name="Flight Time"><value>3h 05m</value></Data>
+          <Data name="Distance (km)"><value>1930</value></Data>
+          <Data name="Airlines"><value>SriLankan Airlines, FitsAir</value></Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>79.8841,7.1808,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Singapore (SIN)</name>
+        <description><![CDATA[<b>Singapore Changi Airport (SIN)</b><br/>Location: Singapore, Singapore (Southeast Asia)<br/>Flight Time: ~5h 40m non-stop<br/>Distance from AMD: 4,155 km (2,582 mi)<br/>Schedule: Year-round Scheduled<br/>Airlines: Singapore Airlines, IndiGo<br/><a href="https://www.google.com/travel/flights?q=Flights%20from%20AMD%20to%20SIN%20nonstop">Search Direct Flights on Google Flights</a>]]></description>
+        <styleUrl>#intlStyle</styleUrl>
+        <ExtendedData>
+          <Data name="IATA"><value>SIN</value></Data>
+          <Data name="Airport"><value>Singapore Changi Airport</value></Data>
+          <Data name="Country"><value>Singapore</value></Data>
+          <Data name="Region"><value>Southeast Asia</value></Data>
+          <Data name="Type"><value>International</value></Data>
+          <Data name="Schedule"><value>Year-round Scheduled</value></Data>
+          <Data name="Flight Time"><value>5h 40m</value></Data>
+          <Data name="Distance (km)"><value>4155</value></Data>
+          <Data name="Airlines"><value>Singapore Airlines, IndiGo</value></Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>103.9915,1.3644,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Kuala Lumpur (KUL)</name>
+        <description><![CDATA[<b>Kuala Lumpur International Airport (KUL)</b><br/>Location: Kuala Lumpur, Malaysia (Southeast Asia)<br/>Flight Time: ~5h 25m non-stop<br/>Distance from AMD: 3,861 km (2,399 mi)<br/>Schedule: Year-round Scheduled<br/>Airlines: Malaysia Airlines, AirAsia, Batik Air Malaysia<br/><a href="https://www.google.com/travel/flights?q=Flights%20from%20AMD%20to%20KUL%20nonstop">Search Direct Flights on Google Flights</a>]]></description>
+        <styleUrl>#intlStyle</styleUrl>
+        <ExtendedData>
+          <Data name="IATA"><value>KUL</value></Data>
+          <Data name="Airport"><value>Kuala Lumpur International Airport</value></Data>
+          <Data name="Country"><value>Malaysia</value></Data>
+          <Data name="Region"><value>Southeast Asia</value></Data>
+          <Data name="Type"><value>International</value></Data>
+          <Data name="Schedule"><value>Year-round Scheduled</value></Data>
+          <Data name="Flight Time"><value>5h 25m</value></Data>
+          <Data name="Distance (km)"><value>3861</value></Data>
+          <Data name="Airlines"><value>Malaysia Airlines, AirAsia, Batik Air Malaysia</value></Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>101.7099,2.7456,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Bangkok (Suvarnabhumi) (BKK)</name>
+        <description><![CDATA[<b>Suvarnabhumi Airport (BKK)</b><br/>Location: Bangkok (Suvarnabhumi), Thailand (Southeast Asia)<br/>Flight Time: ~4h 30m non-stop<br/>Distance from AMD: 3,138 km (1,950 mi)<br/>Schedule: Year-round Scheduled<br/>Airlines: Thai Airways<br/><a href="https://www.google.com/travel/flights?q=Flights%20from%20AMD%20to%20BKK%20nonstop">Search Direct Flights on Google Flights</a>]]></description>
+        <styleUrl>#intlStyle</styleUrl>
+        <ExtendedData>
+          <Data name="IATA"><value>BKK</value></Data>
+          <Data name="Airport"><value>Suvarnabhumi Airport</value></Data>
+          <Data name="Country"><value>Thailand</value></Data>
+          <Data name="Region"><value>Southeast Asia</value></Data>
+          <Data name="Type"><value>International</value></Data>
+          <Data name="Schedule"><value>Year-round Scheduled</value></Data>
+          <Data name="Flight Time"><value>4h 30m</value></Data>
+          <Data name="Distance (km)"><value>3138</value></Data>
+          <Data name="Airlines"><value>Thai Airways</value></Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>100.7501,13.69,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Bangkok (Don Mueang) (DMK)</name>
+        <description><![CDATA[<b>Don Mueang International Airport (DMK)</b><br/>Location: Bangkok (Don Mueang), Thailand (Southeast Asia)<br/>Flight Time: ~4h 25m non-stop<br/>Distance from AMD: 3,114 km (1,935 mi)<br/>Schedule: Year-round Scheduled<br/>Airlines: Thai AirAsia, Thai Lion Air<br/><a href="https://www.google.com/travel/flights?q=Flights%20from%20AMD%20to%20DMK%20nonstop">Search Direct Flights on Google Flights</a>]]></description>
+        <styleUrl>#intlStyle</styleUrl>
+        <ExtendedData>
+          <Data name="IATA"><value>DMK</value></Data>
+          <Data name="Airport"><value>Don Mueang International Airport</value></Data>
+          <Data name="Country"><value>Thailand</value></Data>
+          <Data name="Region"><value>Southeast Asia</value></Data>
+          <Data name="Type"><value>International</value></Data>
+          <Data name="Schedule"><value>Year-round Scheduled</value></Data>
+          <Data name="Flight Time"><value>4h 25m</value></Data>
+          <Data name="Distance (km)"><value>3114</value></Data>
+          <Data name="Airlines"><value>Thai AirAsia, Thai Lion Air</value></Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>100.6067,13.9126,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Ho Chi Minh City (SGN)</name>
+        <description><![CDATA[<b>Tan Son Nhat International Airport (SGN)</b><br/>Location: Ho Chi Minh City, Vietnam (Southeast Asia)<br/>Flight Time: ~5h 20m non-stop<br/>Distance from AMD: 3,854 km (2,395 mi)<br/>Schedule: Year-round Scheduled<br/>Airlines: VietJet Air<br/><a href="https://www.google.com/travel/flights?q=Flights%20from%20AMD%20to%20SGN%20nonstop">Search Direct Flights on Google Flights</a>]]></description>
+        <styleUrl>#intlStyle</styleUrl>
+        <ExtendedData>
+          <Data name="IATA"><value>SGN</value></Data>
+          <Data name="Airport"><value>Tan Son Nhat International Airport</value></Data>
+          <Data name="Country"><value>Vietnam</value></Data>
+          <Data name="Region"><value>Southeast Asia</value></Data>
+          <Data name="Type"><value>International</value></Data>
+          <Data name="Schedule"><value>Year-round Scheduled</value></Data>
+          <Data name="Flight Time"><value>5h 20m</value></Data>
+          <Data name="Distance (km)"><value>3854</value></Data>
+          <Data name="Airlines"><value>VietJet Air</value></Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>106.6519,10.8188,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Hanoi (HAN)</name>
+        <description><![CDATA[<b>Noi Bai International Airport (HAN)</b><br/>Location: Hanoi, Vietnam (Southeast Asia)<br/>Flight Time: ~4h 50m non-stop<br/>Distance from AMD: 3,415 km (2,122 mi)<br/>Schedule: Year-round Scheduled<br/>Airlines: VietJet Air<br/><a href="https://www.google.com/travel/flights?q=Flights%20from%20AMD%20to%20HAN%20nonstop">Search Direct Flights on Google Flights</a>]]></description>
+        <styleUrl>#intlStyle</styleUrl>
+        <ExtendedData>
+          <Data name="IATA"><value>HAN</value></Data>
+          <Data name="Airport"><value>Noi Bai International Airport</value></Data>
+          <Data name="Country"><value>Vietnam</value></Data>
+          <Data name="Region"><value>Southeast Asia</value></Data>
+          <Data name="Type"><value>International</value></Data>
+          <Data name="Schedule"><value>Year-round Scheduled</value></Data>
+          <Data name="Flight Time"><value>4h 50m</value></Data>
+          <Data name="Distance (km)"><value>3415</value></Data>
+          <Data name="Airlines"><value>VietJet Air</value></Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>105.8072,21.2212,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Da Nang (DAD)</name>
+        <description><![CDATA[<b>Da Nang International Airport (DAD)</b><br/>Location: Da Nang, Vietnam (Southeast Asia)<br/>Flight Time: ~5h 15m non-stop<br/>Distance from AMD: 3,798 km (2,360 mi)<br/>Schedule: Seasonal / Periodic<br/>Airlines: VietJet Air<br/><a href="https://www.google.com/travel/flights?q=Flights%20from%20AMD%20to%20DAD%20nonstop">Search Direct Flights on Google Flights</a>]]></description>
+        <styleUrl>#intlSeasonalStyle</styleUrl>
+        <ExtendedData>
+          <Data name="IATA"><value>DAD</value></Data>
+          <Data name="Airport"><value>Da Nang International Airport</value></Data>
+          <Data name="Country"><value>Vietnam</value></Data>
+          <Data name="Region"><value>Southeast Asia</value></Data>
+          <Data name="Type"><value>International</value></Data>
+          <Data name="Schedule"><value>Seasonal / Periodic</value></Data>
+          <Data name="Flight Time"><value>5h 15m</value></Data>
+          <Data name="Distance (km)"><value>3798</value></Data>
+          <Data name="Airlines"><value>VietJet Air</value></Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>108.1994,16.0439,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Phu Quoc (PQC)</name>
+        <description><![CDATA[<b>Phu Quoc International Airport (PQC)</b><br/>Location: Phu Quoc, Vietnam (Southeast Asia)<br/>Flight Time: ~5h 05m non-stop<br/>Distance from AMD: 3,625 km (2,252 mi)<br/>Schedule: Seasonal / Periodic<br/>Airlines: Sun PhuQuoc Airways, VietJet Air<br/><a href="https://www.google.com/travel/flights?q=Flights%20from%20AMD%20to%20PQC%20nonstop">Search Direct Flights on Google Flights</a>]]></description>
+        <styleUrl>#intlSeasonalStyle</styleUrl>
+        <ExtendedData>
+          <Data name="IATA"><value>PQC</value></Data>
+          <Data name="Airport"><value>Phu Quoc International Airport</value></Data>
+          <Data name="Country"><value>Vietnam</value></Data>
+          <Data name="Region"><value>Southeast Asia</value></Data>
+          <Data name="Type"><value>International</value></Data>
+          <Data name="Schedule"><value>Seasonal / Periodic</value></Data>
+          <Data name="Flight Time"><value>5h 05m</value></Data>
+          <Data name="Distance (km)"><value>3625</value></Data>
+          <Data name="Airlines"><value>Sun PhuQuoc Airways, VietJet Air</value></Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>103.9931,10.1698,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>London (Gatwick) (LGW)</name>
+        <description><![CDATA[<b>London Gatwick Airport (LGW)</b><br/>Location: London (Gatwick), United Kingdom (Europe)<br/>Flight Time: ~10h 15m non-stop<br/>Distance from AMD: 6,849 km (4,256 mi)<br/>Schedule: Year-round Scheduled<br/>Airlines: Air India<br/><a href="https://www.google.com/travel/flights?q=Flights%20from%20AMD%20to%20LGW%20nonstop">Search Direct Flights on Google Flights</a>]]></description>
+        <styleUrl>#intlStyle</styleUrl>
+        <ExtendedData>
+          <Data name="IATA"><value>LGW</value></Data>
+          <Data name="Airport"><value>London Gatwick Airport</value></Data>
+          <Data name="Country"><value>United Kingdom</value></Data>
+          <Data name="Region"><value>Europe</value></Data>
+          <Data name="Type"><value>International</value></Data>
+          <Data name="Schedule"><value>Year-round Scheduled</value></Data>
+          <Data name="Flight Time"><value>10h 15m</value></Data>
+          <Data name="Distance (km)"><value>6849</value></Data>
+          <Data name="Airlines"><value>Air India</value></Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>-0.1821,51.1537,0</coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>Domestic Destinations (36)</name>
+      <Placemark>
+        <name>New Delhi (DEL)</name>
+        <description><![CDATA[<b>Indira Gandhi International Airport (DEL)</b><br/>Location: New Delhi, India (Domestic (India))<br/>Flight Time: ~1h 40m non-stop<br/>Distance from AMD: 755 km (469 mi)<br/>Schedule: Year-round Scheduled<br/>Airlines: IndiGo, Air India, Akasa Air, SpiceJet<br/><a href="https://www.google.com/travel/flights?q=Flights%20from%20AMD%20to%20DEL%20nonstop">Search Direct Flights on Google Flights</a>]]></description>
+        <styleUrl>#domStyle</styleUrl>
+        <ExtendedData>
+          <Data name="IATA"><value>DEL</value></Data>
+          <Data name="Airport"><value>Indira Gandhi International Airport</value></Data>
+          <Data name="Country"><value>India</value></Data>
+          <Data name="Region"><value>Domestic (India)</value></Data>
+          <Data name="Type"><value>Domestic</value></Data>
+          <Data name="Schedule"><value>Year-round Scheduled</value></Data>
+          <Data name="Flight Time"><value>1h 40m</value></Data>
+          <Data name="Distance (km)"><value>755</value></Data>
+          <Data name="Airlines"><value>IndiGo, Air India, Akasa Air, SpiceJet</value></Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>77.1,28.5562,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Mumbai (BOM)</name>
+        <description><![CDATA[<b>Chhatrapati Shivaji Maharaj International Airport (BOM)</b><br/>Location: Mumbai, India (Domestic (India))<br/>Flight Time: ~1h 20m non-stop<br/>Distance from AMD: 444 km (276 mi)<br/>Schedule: Year-round Scheduled<br/>Airlines: IndiGo, Air India, Air India Express, Akasa Air, SpiceJet<br/><a href="https://www.google.com/travel/flights?q=Flights%20from%20AMD%20to%20BOM%20nonstop">Search Direct Flights on Google Flights</a>]]></description>
+        <styleUrl>#domStyle</styleUrl>
+        <ExtendedData>
+          <Data name="IATA"><value>BOM</value></Data>
+          <Data name="Airport"><value>Chhatrapati Shivaji Maharaj International Airport</value></Data>
+          <Data name="Country"><value>India</value></Data>
+          <Data name="Region"><value>Domestic (India)</value></Data>
+          <Data name="Type"><value>Domestic</value></Data>
+          <Data name="Schedule"><value>Year-round Scheduled</value></Data>
+          <Data name="Flight Time"><value>1h 20m</value></Data>
+          <Data name="Distance (km)"><value>444</value></Data>
+          <Data name="Airlines"><value>IndiGo, Air India, Air India Express, Akasa Air, SpiceJet</value></Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>72.8656,19.0896,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Navi Mumbai (NMI)</name>
+        <description><![CDATA[<b>Navi Mumbai International Airport (NMI)</b><br/>Location: Navi Mumbai, India (Domestic (India))<br/>Flight Time: ~1h 30m non-stop<br/>Distance from AMD: 457 km (284 mi)<br/>Schedule: Year-round Scheduled<br/>Airlines: IndiGo<br/><a href="https://www.google.com/travel/flights?q=Flights%20from%20AMD%20to%20NMI%20nonstop">Search Direct Flights on Google Flights</a>]]></description>
+        <styleUrl>#domStyle</styleUrl>
+        <ExtendedData>
+          <Data name="IATA"><value>NMI</value></Data>
+          <Data name="Airport"><value>Navi Mumbai International Airport</value></Data>
+          <Data name="Country"><value>India</value></Data>
+          <Data name="Region"><value>Domestic (India)</value></Data>
+          <Data name="Type"><value>Domestic</value></Data>
+          <Data name="Schedule"><value>Year-round Scheduled</value></Data>
+          <Data name="Flight Time"><value>1h 30m</value></Data>
+          <Data name="Distance (km)"><value>457</value></Data>
+          <Data name="Airlines"><value>IndiGo</value></Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>73.0715,18.9906,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Bengaluru (BLR)</name>
+        <description><![CDATA[<b>Kempegowda International Airport (BLR)</b><br/>Location: Bengaluru, India (Domestic (India))<br/>Flight Time: ~2h 15m non-stop<br/>Distance from AMD: 1,222 km (759 mi)<br/>Schedule: Year-round Scheduled<br/>Airlines: IndiGo, Air India, Air India Express, Akasa Air, SpiceJet<br/><a href="https://www.google.com/travel/flights?q=Flights%20from%20AMD%20to%20BLR%20nonstop">Search Direct Flights on Google Flights</a>]]></description>
+        <styleUrl>#domStyle</styleUrl>
+        <ExtendedData>
+          <Data name="IATA"><value>BLR</value></Data>
+          <Data name="Airport"><value>Kempegowda International Airport</value></Data>
+          <Data name="Country"><value>India</value></Data>
+          <Data name="Region"><value>Domestic (India)</value></Data>
+          <Data name="Type"><value>Domestic</value></Data>
+          <Data name="Schedule"><value>Year-round Scheduled</value></Data>
+          <Data name="Flight Time"><value>2h 15m</value></Data>
+          <Data name="Distance (km)"><value>1222</value></Data>
+          <Data name="Airlines"><value>IndiGo, Air India, Air India Express, Akasa Air, SpiceJet</value></Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>77.7066,13.1986,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Hyderabad (HYD)</name>
+        <description><![CDATA[<b>Rajiv Gandhi International Airport (HYD)</b><br/>Location: Hyderabad, India (Domestic (India))<br/>Flight Time: ~1h 50m non-stop<br/>Distance from AMD: 887 km (551 mi)<br/>Schedule: Year-round Scheduled<br/>Airlines: IndiGo, Air India Express, Akasa Air<br/><a href="https://www.google.com/travel/flights?q=Flights%20from%20AMD%20to%20HYD%20nonstop">Search Direct Flights on Google Flights</a>]]></description>
+        <styleUrl>#domStyle</styleUrl>
+        <ExtendedData>
+          <Data name="IATA"><value>HYD</value></Data>
+          <Data name="Airport"><value>Rajiv Gandhi International Airport</value></Data>
+          <Data name="Country"><value>India</value></Data>
+          <Data name="Region"><value>Domestic (India)</value></Data>
+          <Data name="Type"><value>Domestic</value></Data>
+          <Data name="Schedule"><value>Year-round Scheduled</value></Data>
+          <Data name="Flight Time"><value>1h 50m</value></Data>
+          <Data name="Distance (km)"><value>887</value></Data>
+          <Data name="Airlines"><value>IndiGo, Air India Express, Akasa Air</value></Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>78.4294,17.2403,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Chennai (MAA)</name>
+        <description><![CDATA[<b>Chennai International Airport (MAA)</b><br/>Location: Chennai, India (Domestic (India))<br/>Flight Time: ~2h 30m non-stop<br/>Distance from AMD: 1,375 km (854 mi)<br/>Schedule: Year-round Scheduled<br/>Airlines: IndiGo<br/><a href="https://www.google.com/travel/flights?q=Flights%20from%20AMD%20to%20MAA%20nonstop">Search Direct Flights on Google Flights</a>]]></description>
+        <styleUrl>#domStyle</styleUrl>
+        <ExtendedData>
+          <Data name="IATA"><value>MAA</value></Data>
+          <Data name="Airport"><value>Chennai International Airport</value></Data>
+          <Data name="Country"><value>India</value></Data>
+          <Data name="Region"><value>Domestic (India)</value></Data>
+          <Data name="Type"><value>Domestic</value></Data>
+          <Data name="Schedule"><value>Year-round Scheduled</value></Data>
+          <Data name="Flight Time"><value>2h 30m</value></Data>
+          <Data name="Distance (km)"><value>1375</value></Data>
+          <Data name="Airlines"><value>IndiGo</value></Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>80.1709,12.9941,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Kolkata (CCU)</name>
+        <description><![CDATA[<b>Netaji Subhas Chandra Bose International Airport (CCU)</b><br/>Location: Kolkata, India (Domestic (India))<br/>Flight Time: ~2h 40m non-stop<br/>Distance from AMD: 1,620 km (1,007 mi)<br/>Schedule: Year-round Scheduled<br/>Airlines: IndiGo, Akasa Air, SpiceJet<br/><a href="https://www.google.com/travel/flights?q=Flights%20from%20AMD%20to%20CCU%20nonstop">Search Direct Flights on Google Flights</a>]]></description>
+        <styleUrl>#domStyle</styleUrl>
+        <ExtendedData>
+          <Data name="IATA"><value>CCU</value></Data>
+          <Data name="Airport"><value>Netaji Subhas Chandra Bose International Airport</value></Data>
+          <Data name="Country"><value>India</value></Data>
+          <Data name="Region"><value>Domestic (India)</value></Data>
+          <Data name="Type"><value>Domestic</value></Data>
+          <Data name="Schedule"><value>Year-round Scheduled</value></Data>
+          <Data name="Flight Time"><value>2h 40m</value></Data>
+          <Data name="Distance (km)"><value>1620</value></Data>
+          <Data name="Airlines"><value>IndiGo, Akasa Air, SpiceJet</value></Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>88.4467,22.6547,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Pune (PNQ)</name>
+        <description><![CDATA[<b>Pune Airport (PNQ)</b><br/>Location: Pune, India (Domestic (India))<br/>Flight Time: ~1h 20m non-stop<br/>Distance from AMD: 517 km (321 mi)<br/>Schedule: Year-round Scheduled<br/>Airlines: IndiGo, Akasa Air, SpiceJet<br/><a href="https://www.google.com/travel/flights?q=Flights%20from%20AMD%20to%20PNQ%20nonstop">Search Direct Flights on Google Flights</a>]]></description>
+        <styleUrl>#domStyle</styleUrl>
+        <ExtendedData>
+          <Data name="IATA"><value>PNQ</value></Data>
+          <Data name="Airport"><value>Pune Airport</value></Data>
+          <Data name="Country"><value>India</value></Data>
+          <Data name="Region"><value>Domestic (India)</value></Data>
+          <Data name="Type"><value>Domestic</value></Data>
+          <Data name="Schedule"><value>Year-round Scheduled</value></Data>
+          <Data name="Flight Time"><value>1h 20m</value></Data>
+          <Data name="Distance (km)"><value>517</value></Data>
+          <Data name="Airlines"><value>IndiGo, Akasa Air, SpiceJet</value></Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>73.9197,18.5822,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Goa (Dabolim) (GOI)</name>
+        <description><![CDATA[<b>Dabolim Airport (GOI)</b><br/>Location: Goa (Dabolim), India (Domestic (India))<br/>Flight Time: ~1h 45m non-stop<br/>Distance from AMD: 865 km (537 mi)<br/>Schedule: Year-round Scheduled<br/>Airlines: IndiGo, SpiceJet<br/><a href="https://www.google.com/travel/flights?q=Flights%20from%20AMD%20to%20GOI%20nonstop">Search Direct Flights on Google Flights</a>]]></description>
+        <styleUrl>#domStyle</styleUrl>
+        <ExtendedData>
+          <Data name="IATA"><value>GOI</value></Data>
+          <Data name="Airport"><value>Dabolim Airport</value></Data>
+          <Data name="Country"><value>India</value></Data>
+          <Data name="Region"><value>Domestic (India)</value></Data>
+          <Data name="Type"><value>Domestic</value></Data>
+          <Data name="Schedule"><value>Year-round Scheduled</value></Data>
+          <Data name="Flight Time"><value>1h 45m</value></Data>
+          <Data name="Distance (km)"><value>865</value></Data>
+          <Data name="Airlines"><value>IndiGo, SpiceJet</value></Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>73.8314,15.3808,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Goa (Mopa) (GOX)</name>
+        <description><![CDATA[<b>Manohar International Airport (GOX)</b><br/>Location: Goa (Mopa), India (Domestic (India))<br/>Flight Time: ~1h 45m non-stop<br/>Distance from AMD: 827 km (514 mi)<br/>Schedule: Year-round Scheduled<br/>Airlines: IndiGo, Akasa Air<br/><a href="https://www.google.com/travel/flights?q=Flights%20from%20AMD%20to%20GOX%20nonstop">Search Direct Flights on Google Flights</a>]]></description>
+        <styleUrl>#domStyle</styleUrl>
+        <ExtendedData>
+          <Data name="IATA"><value>GOX</value></Data>
+          <Data name="Airport"><value>Manohar International Airport</value></Data>
+          <Data name="Country"><value>India</value></Data>
+          <Data name="Region"><value>Domestic (India)</value></Data>
+          <Data name="Type"><value>Domestic</value></Data>
+          <Data name="Schedule"><value>Year-round Scheduled</value></Data>
+          <Data name="Flight Time"><value>1h 45m</value></Data>
+          <Data name="Distance (km)"><value>827</value></Data>
+          <Data name="Airlines"><value>IndiGo, Akasa Air</value></Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>73.8682,15.7317,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Jaipur (JAI)</name>
+        <description><![CDATA[<b>Jaipur International Airport (JAI)</b><br/>Location: Jaipur, India (Domestic (India))<br/>Flight Time: ~1h 25m non-stop<br/>Distance from AMD: 526 km (327 mi)<br/>Schedule: Year-round Scheduled<br/>Airlines: IndiGo, SpiceJet<br/><a href="https://www.google.com/travel/flights?q=Flights%20from%20AMD%20to%20JAI%20nonstop">Search Direct Flights on Google Flights</a>]]></description>
+        <styleUrl>#domStyle</styleUrl>
+        <ExtendedData>
+          <Data name="IATA"><value>JAI</value></Data>
+          <Data name="Airport"><value>Jaipur International Airport</value></Data>
+          <Data name="Country"><value>India</value></Data>
+          <Data name="Region"><value>Domestic (India)</value></Data>
+          <Data name="Type"><value>Domestic</value></Data>
+          <Data name="Schedule"><value>Year-round Scheduled</value></Data>
+          <Data name="Flight Time"><value>1h 25m</value></Data>
+          <Data name="Distance (km)"><value>526</value></Data>
+          <Data name="Airlines"><value>IndiGo, SpiceJet</value></Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>75.8122,26.8242,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Lucknow (LKO)</name>
+        <description><![CDATA[<b>Chaudhary Charan Singh International Airport (LKO)</b><br/>Location: Lucknow, India (Domestic (India))<br/>Flight Time: ~1h 50m non-stop<br/>Distance from AMD: 927 km (576 mi)<br/>Schedule: Year-round Scheduled<br/>Airlines: IndiGo<br/><a href="https://www.google.com/travel/flights?q=Flights%20from%20AMD%20to%20LKO%20nonstop">Search Direct Flights on Google Flights</a>]]></description>
+        <styleUrl>#domStyle</styleUrl>
+        <ExtendedData>
+          <Data name="IATA"><value>LKO</value></Data>
+          <Data name="Airport"><value>Chaudhary Charan Singh International Airport</value></Data>
+          <Data name="Country"><value>India</value></Data>
+          <Data name="Region"><value>Domestic (India)</value></Data>
+          <Data name="Type"><value>Domestic</value></Data>
+          <Data name="Schedule"><value>Year-round Scheduled</value></Data>
+          <Data name="Flight Time"><value>1h 50m</value></Data>
+          <Data name="Distance (km)"><value>927</value></Data>
+          <Data name="Airlines"><value>IndiGo</value></Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>80.8893,26.7606,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Varanasi (VNS)</name>
+        <description><![CDATA[<b>Lal Bahadur Shastri International Airport (VNS)</b><br/>Location: Varanasi, India (Domestic (India))<br/>Flight Time: ~2h 05m non-stop<br/>Distance from AMD: 1,069 km (664 mi)<br/>Schedule: Year-round Scheduled<br/>Airlines: IndiGo<br/><a href="https://www.google.com/travel/flights?q=Flights%20from%20AMD%20to%20VNS%20nonstop">Search Direct Flights on Google Flights</a>]]></description>
+        <styleUrl>#domStyle</styleUrl>
+        <ExtendedData>
+          <Data name="IATA"><value>VNS</value></Data>
+          <Data name="Airport"><value>Lal Bahadur Shastri International Airport</value></Data>
+          <Data name="Country"><value>India</value></Data>
+          <Data name="Region"><value>Domestic (India)</value></Data>
+          <Data name="Type"><value>Domestic</value></Data>
+          <Data name="Schedule"><value>Year-round Scheduled</value></Data>
+          <Data name="Flight Time"><value>2h 05m</value></Data>
+          <Data name="Distance (km)"><value>1069</value></Data>
+          <Data name="Airlines"><value>IndiGo</value></Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>82.8593,25.4524,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Ayodhya (AYJ)</name>
+        <description><![CDATA[<b>Maharishi Valmiki International Airport (AYJ)</b><br/>Location: Ayodhya, India (Domestic (India))<br/>Flight Time: ~1h 50m non-stop<br/>Distance from AMD: 1,042 km (647 mi)<br/>Schedule: Year-round Scheduled<br/>Airlines: IndiGo, SpiceJet<br/><a href="https://www.google.com/travel/flights?q=Flights%20from%20AMD%20to%20AYJ%20nonstop">Search Direct Flights on Google Flights</a>]]></description>
+        <styleUrl>#domStyle</styleUrl>
+        <ExtendedData>
+          <Data name="IATA"><value>AYJ</value></Data>
+          <Data name="Airport"><value>Maharishi Valmiki International Airport</value></Data>
+          <Data name="Country"><value>India</value></Data>
+          <Data name="Region"><value>Domestic (India)</value></Data>
+          <Data name="Type"><value>Domestic</value></Data>
+          <Data name="Schedule"><value>Year-round Scheduled</value></Data>
+          <Data name="Flight Time"><value>1h 50m</value></Data>
+          <Data name="Distance (km)"><value>1042</value></Data>
+          <Data name="Airlines"><value>IndiGo, SpiceJet</value></Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>82.1506,26.7483,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Kochi (COK)</name>
+        <description><![CDATA[<b>Cochin International Airport (COK)</b><br/>Location: Kochi, India (Domestic (India))<br/>Flight Time: ~2h 30m non-stop<br/>Distance from AMD: 1,492 km (927 mi)<br/>Schedule: Year-round Scheduled<br/>Airlines: IndiGo<br/><a href="https://www.google.com/travel/flights?q=Flights%20from%20AMD%20to%20COK%20nonstop">Search Direct Flights on Google Flights</a>]]></description>
+        <styleUrl>#domStyle</styleUrl>
+        <ExtendedData>
+          <Data name="IATA"><value>COK</value></Data>
+          <Data name="Airport"><value>Cochin International Airport</value></Data>
+          <Data name="Country"><value>India</value></Data>
+          <Data name="Region"><value>Domestic (India)</value></Data>
+          <Data name="Type"><value>Domestic</value></Data>
+          <Data name="Schedule"><value>Year-round Scheduled</value></Data>
+          <Data name="Flight Time"><value>2h 30m</value></Data>
+          <Data name="Distance (km)"><value>1492</value></Data>
+          <Data name="Airlines"><value>IndiGo</value></Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>76.4019,10.152,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Chandigarh (IXC)</name>
+        <description><![CDATA[<b>Shaheed Bhagat Singh International Airport (IXC)</b><br/>Location: Chandigarh, India (Domestic (India))<br/>Flight Time: ~1h 55m non-stop<br/>Distance from AMD: 940 km (584 mi)<br/>Schedule: Year-round Scheduled<br/>Airlines: IndiGo<br/><a href="https://www.google.com/travel/flights?q=Flights%20from%20AMD%20to%20IXC%20nonstop">Search Direct Flights on Google Flights</a>]]></description>
+        <styleUrl>#domStyle</styleUrl>
+        <ExtendedData>
+          <Data name="IATA"><value>IXC</value></Data>
+          <Data name="Airport"><value>Shaheed Bhagat Singh International Airport</value></Data>
+          <Data name="Country"><value>India</value></Data>
+          <Data name="Region"><value>Domestic (India)</value></Data>
+          <Data name="Type"><value>Domestic</value></Data>
+          <Data name="Schedule"><value>Year-round Scheduled</value></Data>
+          <Data name="Flight Time"><value>1h 55m</value></Data>
+          <Data name="Distance (km)"><value>940</value></Data>
+          <Data name="Airlines"><value>IndiGo</value></Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>76.7885,30.6735,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Amritsar (ATQ)</name>
+        <description><![CDATA[<b>Sri Guru Ram Dass Jee International Airport (ATQ)</b><br/>Location: Amritsar, India (Domestic (India))<br/>Flight Time: ~1h 55m non-stop<br/>Distance from AMD: 983 km (611 mi)<br/>Schedule: Year-round Scheduled<br/>Airlines: IndiGo<br/><a href="https://www.google.com/travel/flights?q=Flights%20from%20AMD%20to%20ATQ%20nonstop">Search Direct Flights on Google Flights</a>]]></description>
+        <styleUrl>#domStyle</styleUrl>
+        <ExtendedData>
+          <Data name="IATA"><value>ATQ</value></Data>
+          <Data name="Airport"><value>Sri Guru Ram Dass Jee International Airport</value></Data>
+          <Data name="Country"><value>India</value></Data>
+          <Data name="Region"><value>Domestic (India)</value></Data>
+          <Data name="Type"><value>Domestic</value></Data>
+          <Data name="Schedule"><value>Year-round Scheduled</value></Data>
+          <Data name="Flight Time"><value>1h 55m</value></Data>
+          <Data name="Distance (km)"><value>983</value></Data>
+          <Data name="Airlines"><value>IndiGo</value></Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>74.7973,31.7096,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Dehradun (DED)</name>
+        <description><![CDATA[<b>Jolly Grant Airport (DED)</b><br/>Location: Dehradun, India (Domestic (India))<br/>Flight Time: ~2h 00m non-stop<br/>Distance from AMD: 964 km (599 mi)<br/>Schedule: Year-round Scheduled<br/>Airlines: IndiGo<br/><a href="https://www.google.com/travel/flights?q=Flights%20from%20AMD%20to%20DED%20nonstop">Search Direct Flights on Google Flights</a>]]></description>
+        <styleUrl>#domStyle</styleUrl>
+        <ExtendedData>
+          <Data name="IATA"><value>DED</value></Data>
+          <Data name="Airport"><value>Jolly Grant Airport</value></Data>
+          <Data name="Country"><value>India</value></Data>
+          <Data name="Region"><value>Domestic (India)</value></Data>
+          <Data name="Type"><value>Domestic</value></Data>
+          <Data name="Schedule"><value>Year-round Scheduled</value></Data>
+          <Data name="Flight Time"><value>2h 00m</value></Data>
+          <Data name="Distance (km)"><value>964</value></Data>
+          <Data name="Airlines"><value>IndiGo</value></Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>78.1803,30.1897,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Srinagar (SXR)</name>
+        <description><![CDATA[<b>Sheikh ul-Alam International Airport (SXR)</b><br/>Location: Srinagar, India (Domestic (India))<br/>Flight Time: ~2h 20m non-stop<br/>Distance from AMD: 1,231 km (765 mi)<br/>Schedule: Year-round Scheduled<br/>Airlines: IndiGo<br/><a href="https://www.google.com/travel/flights?q=Flights%20from%20AMD%20to%20SXR%20nonstop">Search Direct Flights on Google Flights</a>]]></description>
+        <styleUrl>#domStyle</styleUrl>
+        <ExtendedData>
+          <Data name="IATA"><value>SXR</value></Data>
+          <Data name="Airport"><value>Sheikh ul-Alam International Airport</value></Data>
+          <Data name="Country"><value>India</value></Data>
+          <Data name="Region"><value>Domestic (India)</value></Data>
+          <Data name="Type"><value>Domestic</value></Data>
+          <Data name="Schedule"><value>Year-round Scheduled</value></Data>
+          <Data name="Flight Time"><value>2h 20m</value></Data>
+          <Data name="Distance (km)"><value>1231</value></Data>
+          <Data name="Airlines"><value>IndiGo</value></Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>74.7742,33.9871,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Jammu (IXJ)</name>
+        <description><![CDATA[<b>Jammu Airport (IXJ)</b><br/>Location: Jammu, India (Domestic (India))<br/>Flight Time: ~2h 10m non-stop<br/>Distance from AMD: 1,090 km (677 mi)<br/>Schedule: Year-round Scheduled<br/>Airlines: IndiGo<br/><a href="https://www.google.com/travel/flights?q=Flights%20from%20AMD%20to%20IXJ%20nonstop">Search Direct Flights on Google Flights</a>]]></description>
+        <styleUrl>#domStyle</styleUrl>
+        <ExtendedData>
+          <Data name="IATA"><value>IXJ</value></Data>
+          <Data name="Airport"><value>Jammu Airport</value></Data>
+          <Data name="Country"><value>India</value></Data>
+          <Data name="Region"><value>Domestic (India)</value></Data>
+          <Data name="Type"><value>Domestic</value></Data>
+          <Data name="Schedule"><value>Year-round Scheduled</value></Data>
+          <Data name="Flight Time"><value>2h 10m</value></Data>
+          <Data name="Distance (km)"><value>1090</value></Data>
+          <Data name="Airlines"><value>IndiGo</value></Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>74.8374,32.6891,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Indore (IDR)</name>
+        <description><![CDATA[<b>Devi Ahilya Bai Holkar Airport (IDR)</b><br/>Location: Indore, India (Domestic (India))<br/>Flight Time: ~1h 05m non-stop<br/>Distance from AMD: 327 km (203 mi)<br/>Schedule: Year-round Scheduled<br/>Airlines: IndiGo<br/><a href="https://www.google.com/travel/flights?q=Flights%20from%20AMD%20to%20IDR%20nonstop">Search Direct Flights on Google Flights</a>]]></description>
+        <styleUrl>#domStyle</styleUrl>
+        <ExtendedData>
+          <Data name="IATA"><value>IDR</value></Data>
+          <Data name="Airport"><value>Devi Ahilya Bai Holkar Airport</value></Data>
+          <Data name="Country"><value>India</value></Data>
+          <Data name="Region"><value>Domestic (India)</value></Data>
+          <Data name="Type"><value>Domestic</value></Data>
+          <Data name="Schedule"><value>Year-round Scheduled</value></Data>
+          <Data name="Flight Time"><value>1h 05m</value></Data>
+          <Data name="Distance (km)"><value>327</value></Data>
+          <Data name="Airlines"><value>IndiGo</value></Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>75.8011,22.7218,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Bhopal (BHO)</name>
+        <description><![CDATA[<b>Raja Bhoj Airport (BHO)</b><br/>Location: Bhopal, India (Domestic (India))<br/>Flight Time: ~1h 20m non-stop<br/>Distance from AMD: 481 km (299 mi)<br/>Schedule: Year-round Scheduled<br/>Airlines: IndiGo<br/><a href="https://www.google.com/travel/flights?q=Flights%20from%20AMD%20to%20BHO%20nonstop">Search Direct Flights on Google Flights</a>]]></description>
+        <styleUrl>#domStyle</styleUrl>
+        <ExtendedData>
+          <Data name="IATA"><value>BHO</value></Data>
+          <Data name="Airport"><value>Raja Bhoj Airport</value></Data>
+          <Data name="Country"><value>India</value></Data>
+          <Data name="Region"><value>Domestic (India)</value></Data>
+          <Data name="Type"><value>Domestic</value></Data>
+          <Data name="Schedule"><value>Year-round Scheduled</value></Data>
+          <Data name="Flight Time"><value>1h 20m</value></Data>
+          <Data name="Distance (km)"><value>481</value></Data>
+          <Data name="Airlines"><value>IndiGo</value></Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>77.3374,23.2875,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Nagpur (NAG)</name>
+        <description><![CDATA[<b>Dr. Babasaheb Ambedkar International Airport (NAG)</b><br/>Location: Nagpur, India (Domestic (India))<br/>Flight Time: ~1h 40m non-stop<br/>Distance from AMD: 697 km (433 mi)<br/>Schedule: Year-round Scheduled<br/>Airlines: IndiGo<br/><a href="https://www.google.com/travel/flights?q=Flights%20from%20AMD%20to%20NAG%20nonstop">Search Direct Flights on Google Flights</a>]]></description>
+        <styleUrl>#domStyle</styleUrl>
+        <ExtendedData>
+          <Data name="IATA"><value>NAG</value></Data>
+          <Data name="Airport"><value>Dr. Babasaheb Ambedkar International Airport</value></Data>
+          <Data name="Country"><value>India</value></Data>
+          <Data name="Region"><value>Domestic (India)</value></Data>
+          <Data name="Type"><value>Domestic</value></Data>
+          <Data name="Schedule"><value>Year-round Scheduled</value></Data>
+          <Data name="Flight Time"><value>1h 40m</value></Data>
+          <Data name="Distance (km)"><value>697</value></Data>
+          <Data name="Airlines"><value>IndiGo</value></Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>79.0472,21.0922,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Nashik (ISK)</name>
+        <description><![CDATA[<b>Ozar Airport (ISK)</b><br/>Location: Nashik, India (Domestic (India))<br/>Flight Time: ~1h 10m non-stop<br/>Distance from AMD: 354 km (220 mi)<br/>Schedule: Year-round Scheduled<br/>Airlines: IndiGo<br/><a href="https://www.google.com/travel/flights?q=Flights%20from%20AMD%20to%20ISK%20nonstop">Search Direct Flights on Google Flights</a>]]></description>
+        <styleUrl>#domStyle</styleUrl>
+        <ExtendedData>
+          <Data name="IATA"><value>ISK</value></Data>
+          <Data name="Airport"><value>Ozar Airport</value></Data>
+          <Data name="Country"><value>India</value></Data>
+          <Data name="Region"><value>Domestic (India)</value></Data>
+          <Data name="Type"><value>Domestic</value></Data>
+          <Data name="Schedule"><value>Year-round Scheduled</value></Data>
+          <Data name="Flight Time"><value>1h 10m</value></Data>
+          <Data name="Distance (km)"><value>354</value></Data>
+          <Data name="Airlines"><value>IndiGo</value></Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>73.9136,20.1194,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Shirdi (SAG)</name>
+        <description><![CDATA[<b>Shirdi Airport (SAG)</b><br/>Location: Shirdi, India (Domestic (India))<br/>Flight Time: ~1h 15m non-stop<br/>Distance from AMD: 418 km (260 mi)<br/>Schedule: Seasonal / Periodic<br/>Airlines: IndiGo, Akasa Air<br/><a href="https://www.google.com/travel/flights?q=Flights%20from%20AMD%20to%20SAG%20nonstop">Search Direct Flights on Google Flights</a>]]></description>
+        <styleUrl>#domSeasonalStyle</styleUrl>
+        <ExtendedData>
+          <Data name="IATA"><value>SAG</value></Data>
+          <Data name="Airport"><value>Shirdi Airport</value></Data>
+          <Data name="Country"><value>India</value></Data>
+          <Data name="Region"><value>Domestic (India)</value></Data>
+          <Data name="Type"><value>Domestic</value></Data>
+          <Data name="Schedule"><value>Seasonal / Periodic</value></Data>
+          <Data name="Flight Time"><value>1h 15m</value></Data>
+          <Data name="Distance (km)"><value>418</value></Data>
+          <Data name="Airlines"><value>IndiGo, Akasa Air</value></Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>74.3789,19.6886,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Patna (PAT)</name>
+        <description><![CDATA[<b>Jay Prakash Narayan Airport (PAT)</b><br/>Location: Patna, India (Domestic (India))<br/>Flight Time: ~2h 15m non-stop<br/>Distance from AMD: 1,292 km (803 mi)<br/>Schedule: Year-round Scheduled<br/>Airlines: IndiGo<br/><a href="https://www.google.com/travel/flights?q=Flights%20from%20AMD%20to%20PAT%20nonstop">Search Direct Flights on Google Flights</a>]]></description>
+        <styleUrl>#domStyle</styleUrl>
+        <ExtendedData>
+          <Data name="IATA"><value>PAT</value></Data>
+          <Data name="Airport"><value>Jay Prakash Narayan Airport</value></Data>
+          <Data name="Country"><value>India</value></Data>
+          <Data name="Region"><value>Domestic (India)</value></Data>
+          <Data name="Type"><value>Domestic</value></Data>
+          <Data name="Schedule"><value>Year-round Scheduled</value></Data>
+          <Data name="Flight Time"><value>2h 15m</value></Data>
+          <Data name="Distance (km)"><value>1292</value></Data>
+          <Data name="Airlines"><value>IndiGo</value></Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>85.088,25.5913,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Ranchi (IXR)</name>
+        <description><![CDATA[<b>Birsa Munda Airport (IXR)</b><br/>Location: Ranchi, India (Domestic (India))<br/>Flight Time: ~2h 20m non-stop<br/>Distance from AMD: 1,297 km (806 mi)<br/>Schedule: Year-round Scheduled<br/>Airlines: IndiGo<br/><a href="https://www.google.com/travel/flights?q=Flights%20from%20AMD%20to%20IXR%20nonstop">Search Direct Flights on Google Flights</a>]]></description>
+        <styleUrl>#domStyle</styleUrl>
+        <ExtendedData>
+          <Data name="IATA"><value>IXR</value></Data>
+          <Data name="Airport"><value>Birsa Munda Airport</value></Data>
+          <Data name="Country"><value>India</value></Data>
+          <Data name="Region"><value>Domestic (India)</value></Data>
+          <Data name="Type"><value>Domestic</value></Data>
+          <Data name="Schedule"><value>Year-round Scheduled</value></Data>
+          <Data name="Flight Time"><value>2h 20m</value></Data>
+          <Data name="Distance (km)"><value>1297</value></Data>
+          <Data name="Airlines"><value>IndiGo</value></Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>85.3217,23.3143,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Bhubaneswar (BBI)</name>
+        <description><![CDATA[<b>Biju Patnaik International Airport (BBI)</b><br/>Location: Bhubaneswar, India (Domestic (India))<br/>Flight Time: ~2h 25m non-stop<br/>Distance from AMD: 1,398 km (869 mi)<br/>Schedule: Year-round Scheduled<br/>Airlines: IndiGo<br/><a href="https://www.google.com/travel/flights?q=Flights%20from%20AMD%20to%20BBI%20nonstop">Search Direct Flights on Google Flights</a>]]></description>
+        <styleUrl>#domStyle</styleUrl>
+        <ExtendedData>
+          <Data name="IATA"><value>BBI</value></Data>
+          <Data name="Airport"><value>Biju Patnaik International Airport</value></Data>
+          <Data name="Country"><value>India</value></Data>
+          <Data name="Region"><value>Domestic (India)</value></Data>
+          <Data name="Type"><value>Domestic</value></Data>
+          <Data name="Schedule"><value>Year-round Scheduled</value></Data>
+          <Data name="Flight Time"><value>2h 25m</value></Data>
+          <Data name="Distance (km)"><value>1398</value></Data>
+          <Data name="Airlines"><value>IndiGo</value></Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>85.8178,20.2444,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Raipur (RPR)</name>
+        <description><![CDATA[<b>Swami Vivekananda Airport (RPR)</b><br/>Location: Raipur, India (Domestic (India))<br/>Flight Time: ~1h 55m non-stop<br/>Distance from AMD: 961 km (597 mi)<br/>Schedule: Year-round Scheduled<br/>Airlines: IndiGo<br/><a href="https://www.google.com/travel/flights?q=Flights%20from%20AMD%20to%20RPR%20nonstop">Search Direct Flights on Google Flights</a>]]></description>
+        <styleUrl>#domStyle</styleUrl>
+        <ExtendedData>
+          <Data name="IATA"><value>RPR</value></Data>
+          <Data name="Airport"><value>Swami Vivekananda Airport</value></Data>
+          <Data name="Country"><value>India</value></Data>
+          <Data name="Region"><value>Domestic (India)</value></Data>
+          <Data name="Type"><value>Domestic</value></Data>
+          <Data name="Schedule"><value>Year-round Scheduled</value></Data>
+          <Data name="Flight Time"><value>1h 55m</value></Data>
+          <Data name="Distance (km)"><value>961</value></Data>
+          <Data name="Airlines"><value>IndiGo</value></Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>81.7388,21.1804,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Guwahati (GAU)</name>
+        <description><![CDATA[<b>Lokpriya Gopinath Bordoloi International Airport (GAU)</b><br/>Location: Guwahati, India (Domestic (India))<br/>Flight Time: ~3h 00m non-stop<br/>Distance from AMD: 1,944 km (1,208 mi)<br/>Schedule: Year-round Scheduled<br/>Airlines: IndiGo<br/><a href="https://www.google.com/travel/flights?q=Flights%20from%20AMD%20to%20GAU%20nonstop">Search Direct Flights on Google Flights</a>]]></description>
+        <styleUrl>#domStyle</styleUrl>
+        <ExtendedData>
+          <Data name="IATA"><value>GAU</value></Data>
+          <Data name="Airport"><value>Lokpriya Gopinath Bordoloi International Airport</value></Data>
+          <Data name="Country"><value>India</value></Data>
+          <Data name="Region"><value>Domestic (India)</value></Data>
+          <Data name="Type"><value>Domestic</value></Data>
+          <Data name="Schedule"><value>Year-round Scheduled</value></Data>
+          <Data name="Flight Time"><value>3h 00m</value></Data>
+          <Data name="Distance (km)"><value>1944</value></Data>
+          <Data name="Airlines"><value>IndiGo</value></Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>91.5859,26.1061,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Bagdogra (IXB)</name>
+        <description><![CDATA[<b>Bagdogra Airport (IXB)</b><br/>Location: Bagdogra, India (Domestic (India))<br/>Flight Time: ~2h 35m non-stop<br/>Distance from AMD: 1,632 km (1,014 mi)<br/>Schedule: Seasonal / Periodic<br/>Airlines: IndiGo, SpiceJet<br/><a href="https://www.google.com/travel/flights?q=Flights%20from%20AMD%20to%20IXB%20nonstop">Search Direct Flights on Google Flights</a>]]></description>
+        <styleUrl>#domSeasonalStyle</styleUrl>
+        <ExtendedData>
+          <Data name="IATA"><value>IXB</value></Data>
+          <Data name="Airport"><value>Bagdogra Airport</value></Data>
+          <Data name="Country"><value>India</value></Data>
+          <Data name="Region"><value>Domestic (India)</value></Data>
+          <Data name="Type"><value>Domestic</value></Data>
+          <Data name="Schedule"><value>Seasonal / Periodic</value></Data>
+          <Data name="Flight Time"><value>2h 35m</value></Data>
+          <Data name="Distance (km)"><value>1632</value></Data>
+          <Data name="Airlines"><value>IndiGo, SpiceJet</value></Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>88.3286,26.6812,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Jodhpur (JDH)</name>
+        <description><![CDATA[<b>Jodhpur Airport (JDH)</b><br/>Location: Jodhpur, India (Domestic (India))<br/>Flight Time: ~1h 10m non-stop<br/>Distance from AMD: 355 km (221 mi)<br/>Schedule: Year-round Scheduled<br/>Airlines: IndiGo<br/><a href="https://www.google.com/travel/flights?q=Flights%20from%20AMD%20to%20JDH%20nonstop">Search Direct Flights on Google Flights</a>]]></description>
+        <styleUrl>#domStyle</styleUrl>
+        <ExtendedData>
+          <Data name="IATA"><value>JDH</value></Data>
+          <Data name="Airport"><value>Jodhpur Airport</value></Data>
+          <Data name="Country"><value>India</value></Data>
+          <Data name="Region"><value>Domestic (India)</value></Data>
+          <Data name="Type"><value>Domestic</value></Data>
+          <Data name="Schedule"><value>Year-round Scheduled</value></Data>
+          <Data name="Flight Time"><value>1h 10m</value></Data>
+          <Data name="Distance (km)"><value>355</value></Data>
+          <Data name="Airlines"><value>IndiGo</value></Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>73.0489,26.2511,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Udaipur (UDR)</name>
+        <description><![CDATA[<b>Maharana Pratap Airport (UDR)</b><br/>Location: Udaipur, India (Domestic (India))<br/>Flight Time: ~0h 55m non-stop<br/>Distance from AMD: 214 km (133 mi)<br/>Schedule: Seasonal / Periodic<br/>Airlines: IndiGo<br/><a href="https://www.google.com/travel/flights?q=Flights%20from%20AMD%20to%20UDR%20nonstop">Search Direct Flights on Google Flights</a>]]></description>
+        <styleUrl>#domSeasonalStyle</styleUrl>
+        <ExtendedData>
+          <Data name="IATA"><value>UDR</value></Data>
+          <Data name="Airport"><value>Maharana Pratap Airport</value></Data>
+          <Data name="Country"><value>India</value></Data>
+          <Data name="Region"><value>Domestic (India)</value></Data>
+          <Data name="Type"><value>Domestic</value></Data>
+          <Data name="Schedule"><value>Seasonal / Periodic</value></Data>
+          <Data name="Flight Time"><value>0h 55m</value></Data>
+          <Data name="Distance (km)"><value>214</value></Data>
+          <Data name="Airlines"><value>IndiGo</value></Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>73.8961,24.6177,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Diu (DIU)</name>
+        <description><![CDATA[<b>Diu Airport (DIU)</b><br/>Location: Diu, India (Domestic (India))<br/>Flight Time: ~1h 00m non-stop<br/>Distance from AMD: 317 km (197 mi)<br/>Schedule: Year-round Scheduled<br/>Airlines: Star Air, IndiGo<br/><a href="https://www.google.com/travel/flights?q=Flights%20from%20AMD%20to%20DIU%20nonstop">Search Direct Flights on Google Flights</a>]]></description>
+        <styleUrl>#domStyle</styleUrl>
+        <ExtendedData>
+          <Data name="IATA"><value>DIU</value></Data>
+          <Data name="Airport"><value>Diu Airport</value></Data>
+          <Data name="Country"><value>India</value></Data>
+          <Data name="Region"><value>Domestic (India)</value></Data>
+          <Data name="Type"><value>Domestic</value></Data>
+          <Data name="Schedule"><value>Year-round Scheduled</value></Data>
+          <Data name="Flight Time"><value>1h 00m</value></Data>
+          <Data name="Distance (km)"><value>317</value></Data>
+          <Data name="Airlines"><value>Star Air, IndiGo</value></Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>70.9211,20.7131,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Jamnagar (JGA)</name>
+        <description><![CDATA[<b>Jamnagar Airport (JGA)</b><br/>Location: Jamnagar, India (Domestic (India))<br/>Flight Time: ~0h 55m non-stop<br/>Distance from AMD: 277 km (172 mi)<br/>Schedule: Year-round Scheduled<br/>Airlines: Star Air<br/><a href="https://www.google.com/travel/flights?q=Flights%20from%20AMD%20to%20JGA%20nonstop">Search Direct Flights on Google Flights</a>]]></description>
+        <styleUrl>#domStyle</styleUrl>
+        <ExtendedData>
+          <Data name="IATA"><value>JGA</value></Data>
+          <Data name="Airport"><value>Jamnagar Airport</value></Data>
+          <Data name="Country"><value>India</value></Data>
+          <Data name="Region"><value>Domestic (India)</value></Data>
+          <Data name="Type"><value>Domestic</value></Data>
+          <Data name="Schedule"><value>Year-round Scheduled</value></Data>
+          <Data name="Flight Time"><value>0h 55m</value></Data>
+          <Data name="Distance (km)"><value>277</value></Data>
+          <Data name="Airlines"><value>Star Air</value></Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>70.0126,22.4655,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Bhuj (BHJ)</name>
+        <description><![CDATA[<b>Bhuj Airport (BHJ)</b><br/>Location: Bhuj, India (Domestic (India))<br/>Flight Time: ~1h 00m non-stop<br/>Distance from AMD: 304 km (189 mi)<br/>Schedule: Seasonal / Periodic<br/>Airlines: Star Air<br/><a href="https://www.google.com/travel/flights?q=Flights%20from%20AMD%20to%20BHJ%20nonstop">Search Direct Flights on Google Flights</a>]]></description>
+        <styleUrl>#domSeasonalStyle</styleUrl>
+        <ExtendedData>
+          <Data name="IATA"><value>BHJ</value></Data>
+          <Data name="Airport"><value>Bhuj Airport</value></Data>
+          <Data name="Country"><value>India</value></Data>
+          <Data name="Region"><value>Domestic (India)</value></Data>
+          <Data name="Type"><value>Domestic</value></Data>
+          <Data name="Schedule"><value>Seasonal / Periodic</value></Data>
+          <Data name="Flight Time"><value>1h 00m</value></Data>
+          <Data name="Distance (km)"><value>304</value></Data>
+          <Data name="Airlines"><value>Star Air</value></Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>69.6702,23.2878,0</coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>International Flight Routes (20)</name>
+      <Placemark>
+        <name>AMD → DXB (Dubai)</name>
+        <description><![CDATA[<b>AMD → DXB (Dubai)</b><br/>Distance: 1,767 km • ~3h 05m non-stop<br/>Airlines: Emirates, flydubai, IndiGo, SpiceJet]]></description>
+        <styleUrl>#intlArcStyle</styleUrl>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>72.6347,23.0772,0 72.10501,23.17416,0 71.57457,23.26935,0 71.04337,23.36276,0 70.51143,23.45437,0 69.97876,23.54417,0 69.44536,23.63216,0 68.91126,23.71832,0 68.37646,23.80265,0 67.84097,23.88513,0 67.30481,23.96575,0 66.76798,24.04451,0 66.2305,24.1214,0 65.69239,24.1964,0 65.15365,24.26952,0 64.61429,24.34073,0 64.07434,24.41003,0 63.5338,24.47742,0 62.99269,24.54288,0 62.45103,24.60641,0 61.90882,24.66799,0 61.36609,24.72763,0 60.82284,24.78532,0 60.2791,24.84104,0 59.73487,24.8948,0 59.19018,24.94657,0 58.64505,24.99637,0 58.09947,25.04418,0 57.55349,25.08999,0 57.0071,25.13381,0 56.46032,25.17562,0 55.91319,25.21542,0 55.3657,25.2532,0</coordinates>
+        </LineString>
+      </Placemark>
+      <Placemark>
+        <name>AMD → AUH (Abu Dhabi)</name>
+        <description><![CDATA[<b>AMD → AUH (Abu Dhabi)</b><br/>Distance: 1,835 km • ~3h 15m non-stop<br/>Airlines: Etihad Airways, IndiGo, Air Arabia Abu Dhabi]]></description>
+        <styleUrl>#intlArcStyle</styleUrl>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>72.6347,23.0772,0 72.07968,23.15084,0 71.52405,23.22253,0 70.96784,23.29227,0 70.41105,23.36005,0 69.8537,23.42585,0 69.2958,23.48968,0 68.73738,23.55151,0 68.17843,23.61136,0 67.61898,23.6692,0 67.05905,23.72502,0 66.49864,23.77883,0 65.93778,23.83062,0 65.37648,23.88038,0 64.81476,23.9281,0 64.25263,23.97377,0 63.69011,24.0174,0 63.12722,24.05897,0 62.56397,24.09849,0 62.00039,24.13593,0 61.43648,24.17131,0 60.87227,24.20462,0 60.30777,24.23584,0 59.74301,24.26498,0 59.178,24.29204,0 58.61275,24.317,0 58.04729,24.33988,0 57.48164,24.36065,0 56.91581,24.37933,0 56.34982,24.3959,0 55.7837,24.41037,0 55.21745,24.42274,0 54.6511,24.433,0</coordinates>
+        </LineString>
+      </Placemark>
+      <Placemark>
+        <name>AMD → SHJ (Sharjah)</name>
+        <description><![CDATA[<b>AMD → SHJ (Sharjah)</b><br/>Distance: 1,753 km • ~3h 05m non-stop<br/>Airlines: Air Arabia]]></description>
+        <styleUrl>#intlArcStyle</styleUrl>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>72.6347,23.0772,0 72.10995,23.17602,0 71.58443,23.27311,0 71.05816,23.36844,0 70.53113,23.462,0 70.00336,23.5538,0 69.47486,23.64381,0 68.94564,23.73203,0 68.41571,23.81844,0 67.88508,23.90305,0 67.35377,23.98582,0 66.82178,24.06677,0 66.28912,24.14588,0 65.75582,24.22313,0 65.22187,24.29853,0 64.6873,24.37205,0 64.15211,24.4437,0 63.61632,24.51347,0 63.07995,24.58134,0 62.543,24.64731,0 62.00549,24.71137,0 61.46743,24.77351,0 60.92885,24.83373,0 60.38975,24.89201,0 59.85015,24.94836,0 59.31006,25.00277,0 58.76951,25.05522,0 58.2285,25.10571,0 57.68705,25.15424,0 57.14518,25.2008,0 56.6029,25.24538,0 56.06024,25.28798,0 55.5172,25.3286,0</coordinates>
+        </LineString>
+      </Placemark>
+      <Placemark>
+        <name>AMD → DOH (Doha)</name>
+        <description><![CDATA[<b>AMD → DOH (Doha)</b><br/>Distance: 2,145 km • ~3h 40m non-stop<br/>Airlines: Qatar Airways]]></description>
+        <styleUrl>#intlArcStyle</styleUrl>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>72.6347,23.0772,0 71.9906,23.18888,0 71.34544,23.29793,0 70.69924,23.40434,0 70.05201,23.50809,0 69.40377,23.60916,0 68.75454,23.70754,0 68.10435,23.8032,0 67.45321,23.89614,0 66.80115,23.98633,0 66.14819,24.07376,0 65.49436,24.15842,0 64.83967,24.24028,0 64.18415,24.31934,0 63.52783,24.39559,0 62.87073,24.469,0 62.21288,24.53957,0 61.5543,24.60728,0 60.89503,24.67212,0 60.23508,24.73408,0 59.57449,24.79315,0 58.91329,24.84932,0 58.2515,24.90258,0 57.58916,24.95291,0 56.92629,25.00031,0 56.26293,25.04478,0 55.5991,25.08629,0 54.93484,25.12485,0 54.27017,25.16045,0 53.60513,25.19308,0 52.93975,25.22274,0 52.27406,25.24941,0 51.6081,25.2731,0</coordinates>
+        </LineString>
+      </Placemark>
+      <Placemark>
+        <name>AMD → KWI (Kuwait City)</name>
+        <description><![CDATA[<b>AMD → KWI (Kuwait City)</b><br/>Distance: 2,550 km • ~4h 15m non-stop<br/>Airlines: Kuwait Airways, Jazeera Airways, IndiGo]]></description>
+        <styleUrl>#intlArcStyle</styleUrl>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>72.6347,23.0772,0 71.90523,23.32994,0 71.173,23.5793,0 70.43799,23.82521,0 69.70022,24.06762,0 68.95968,24.30648,0 68.21636,24.54174,0 67.47027,24.77334,0 66.72142,25.00123,0 65.9698,25.22535,0 65.21543,25.44567,0 64.45833,25.66211,0 63.69849,25.87464,0 62.93594,26.08319,0 62.1707,26.28772,0 61.40277,26.48818,0 60.6322,26.68452,0 59.85899,26.87669,0 59.08318,27.06463,0 58.30479,27.2483,0 57.52386,27.42766,0 56.74042,27.60264,0 55.95451,27.77322,0 55.16616,27.93934,0 54.37541,28.10095,0 53.58231,28.25802,0 52.78691,28.41049,0 51.98925,28.55833,0 51.18937,28.7015,0 50.38735,28.83995,0 49.58322,28.97364,0 48.77705,29.10254,0 47.9689,29.2266,0</coordinates>
+        </LineString>
+      </Placemark>
+      <Placemark>
+        <name>AMD → MCT (Muscat)</name>
+        <description><![CDATA[<b>AMD → MCT (Muscat)</b><br/>Distance: 1,466 km • ~2h 40m non-stop<br/>Airlines: Oman Air, IndiGo]]></description>
+        <styleUrl>#intlArcStyle</styleUrl>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>72.6347,23.0772,0 72.1886,23.11309,0 71.74228,23.14773,0 71.29572,23.1811,0 70.84894,23.21322,0 70.40196,23.24408,0 69.95477,23.27367,0 69.50739,23.30199,0 69.05982,23.32904,0 68.61207,23.35483,0 68.16416,23.37933,0 67.71608,23.40257,0 67.26785,23.42452,0 66.81947,23.44519,0 66.37096,23.46459,0 65.92232,23.4827,0 65.47356,23.49952,0 65.0247,23.51507,0 64.57573,23.52932,0 64.12666,23.54229,0 63.67752,23.55396,0 63.2283,23.56435,0 62.77901,23.57345,0 62.32966,23.58125,0 61.88027,23.58776,0 61.43083,23.59298,0 60.98136,23.59691,0 60.53187,23.59954,0 60.08237,23.60088,0 59.63286,23.60093,0 59.18336,23.59968,0 58.73387,23.59714,0 58.2844,23.5933,0</coordinates>
+        </LineString>
+      </Placemark>
+      <Placemark>
+        <name>AMD → BAH (Bahrain)</name>
+        <description><![CDATA[<b>AMD → BAH (Bahrain)</b><br/>Distance: 2,248 km • ~3h 55m non-stop<br/>Airlines: Gulf Air]]></description>
+        <styleUrl>#intlArcStyle</styleUrl>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>72.6347,23.0772,0 71.96639,23.22444,0 71.29663,23.36884,0 70.62541,23.51039,0 69.95277,23.64906,0 69.27872,23.78482,0 68.60327,23.91765,0 67.92644,24.04752,0 67.24826,24.17441,0 66.56875,24.29829,0 65.88793,24.41915,0 65.20581,24.53695,0 64.52244,24.65168,0 63.83782,24.76332,0 63.15199,24.87184,0 62.46497,24.97722,0 61.77679,25.07944,0 61.08747,25.17849,0 60.39706,25.27433,0 59.70557,25.36696,0 59.01303,25.45636,0 58.31949,25.5425,0 57.62497,25.62536,0 56.92951,25.70495,0 56.23313,25.78123,0 55.53587,25.85419,0 54.83778,25.92381,0 54.13888,25.99009,0 53.43921,26.053,0 52.73881,26.11255,0 52.03771,26.1687,0 51.33597,26.22145,0 50.6336,26.2708,0</coordinates>
+        </LineString>
+      </Placemark>
+      <Placemark>
+        <name>AMD → JED (Jeddah)</name>
+        <description><![CDATA[<b>AMD → JED (Jeddah)</b><br/>Distance: 3,438 km • ~5h 15m non-stop<br/>Airlines: Saudia, Akasa Air, IndiGo]]></description>
+        <styleUrl>#intlArcStyle</styleUrl>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>72.6347,23.0772,0 71.58642,23.14151,0 70.53719,23.19888,0 69.48711,23.2493,0 68.4363,23.29272,0 67.38485,23.32915,0 66.33289,23.35855,0 65.28051,23.38092,0 64.22783,23.39625,0 63.17497,23.40452,0 62.12202,23.40575,0 61.06912,23.39992,0 60.01637,23.38704,0 58.96387,23.36711,0 57.91175,23.34014,0 56.86011,23.30616,0 55.80906,23.26516,0 54.75872,23.21717,0 53.70918,23.16221,0 52.66056,23.1003,0 51.61296,23.03148,0 50.56648,22.95576,0 49.52123,22.87319,0 48.4773,22.7838,0 47.43478,22.68762,0 46.39379,22.58471,0 45.35439,22.4751,0 44.31669,22.35884,0 43.28077,22.23598,0 42.24671,22.10657,0 41.2146,21.97066,0 40.1845,21.82832,0 39.1565,21.6796,0</coordinates>
+        </LineString>
+      </Placemark>
+      <Placemark>
+        <name>AMD → MED (Madinah)</name>
+        <description><![CDATA[<b>AMD → MED (Madinah)</b><br/>Distance: 3,346 km • ~5h 10m non-stop<br/>Airlines: Saudia]]></description>
+        <styleUrl>#intlArcStyle</styleUrl>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>72.6347,23.0772,0 71.62552,23.22974,0 70.61408,23.37582,0 69.60046,23.51539,0 68.58474,23.64838,0 67.567,23.77474,0 66.54733,23.89442,0 65.52583,24.00737,0 64.50259,24.11353,0 63.47771,24.21288,0 62.45128,24.30535,0 61.42341,24.39092,0 60.3942,24.46954,0 59.36377,24.54119,0 58.33221,24.60582,0 57.29965,24.66342,0 56.26619,24.71395,0 55.23195,24.7574,0 54.19704,24.79375,0 53.16159,24.82297,0 52.12571,24.84507,0 51.08952,24.86001,0 50.05314,24.86781,0 49.01669,24.86846,0 47.98029,24.86196,0 46.94405,24.8483,0 45.90811,24.8275,0 44.87257,24.79956,0 43.83756,24.7645,0 42.80319,24.72234,0 41.76958,24.67309,0 40.73685,24.61676,0 39.7051,24.5534,0</coordinates>
+        </LineString>
+      </Placemark>
+      <Placemark>
+        <name>AMD → NJF (Najaf)</name>
+        <description><![CDATA[<b>AMD → NJF (Najaf)</b><br/>Distance: 2,944 km • ~4h 40m non-stop<br/>Airlines: Iraqi Airways]]></description>
+        <styleUrl>#intlArcStyle</styleUrl>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>72.6347,23.0772,0 71.82322,23.43603,0 71.00734,23.79064,0 70.18703,24.14094,0 69.36224,24.48683,0 68.53293,24.82822,0 67.69907,25.16501,0 66.86062,25.49711,0 66.01755,25.82441,0 65.16985,26.14682,0 64.31749,26.46424,0 63.46045,26.77657,0 62.59872,27.08372,0 61.7323,27.38559,0 60.86117,27.68207,0 59.98535,27.97308,0 59.10483,28.25852,0 58.21964,28.53828,0 57.32978,28.81227,0 56.43527,29.08039,0 55.53615,29.34255,0 54.63245,29.59866,0 53.7242,29.84861,0 52.81145,30.09231,0 51.89425,30.32968,0 50.97265,30.56061,0 50.04672,30.78503,0 49.11652,31.00283,0 48.18213,31.21394,0 47.24362,31.41827,0 46.30108,31.61572,0 45.35461,31.80623,0 44.4043,31.9897,0</coordinates>
+        </LineString>
+      </Placemark>
+      <Placemark>
+        <name>AMD → CMB (Colombo)</name>
+        <description><![CDATA[<b>AMD → CMB (Colombo)</b><br/>Distance: 1,930 km • ~3h 05m non-stop<br/>Airlines: SriLankan Airlines, FitsAir]]></description>
+        <styleUrl>#intlArcStyle</styleUrl>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>72.6347,23.0772,0 72.88124,22.58467,0 73.12602,22.09176,0 73.36909,21.59849,0 73.61052,21.10487,0 73.85034,20.61091,0 74.08861,20.11662,0 74.32538,19.62201,0 74.5607,19.1271,0 74.79461,18.63188,0 75.02716,18.13639,0 75.2584,17.64061,0 75.48836,17.14456,0 75.71711,16.64826,0 75.94467,16.15171,0 76.17109,15.65491,0 76.39641,15.15789,0 76.62067,14.66064,0 76.84392,14.16318,0 77.06619,13.66552,0 77.28753,13.16765,0 77.50797,12.6696,0 77.72754,12.17137,0 77.9463,11.67296,0 78.16427,11.17439,0 78.38149,10.67566,0 78.598,10.17678,0 78.81384,9.67776,0 79.02903,9.17861,0 79.24362,8.67933,0 79.45764,8.17993,0 79.67112,7.68042,0 79.8841,7.1808,0</coordinates>
+        </LineString>
+      </Placemark>
+      <Placemark>
+        <name>AMD → SIN (Singapore)</name>
+        <description><![CDATA[<b>AMD → SIN (Singapore)</b><br/>Distance: 4,155 km • ~5h 40m non-stop<br/>Airlines: Singapore Airlines, IndiGo]]></description>
+        <styleUrl>#intlArcStyle</styleUrl>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>72.6347,23.0772,0 73.71786,22.47183,0 74.79154,21.8593,0 75.856,21.23987,0 76.9115,20.61382,0 77.95832,19.98141,0 78.99673,19.34292,0 80.02701,18.69858,0 81.04944,18.04867,0 82.06431,17.39342,0 83.07191,16.73308,0 84.07253,16.06788,0 85.06645,15.39807,0 86.05397,14.72388,0 87.03538,14.04552,0 88.01098,13.36324,0 88.98107,12.67723,0 89.94592,11.98773,0 90.90585,11.29495,0 91.86114,10.59909,0 92.81209,9.90037,0 93.759,9.19898,0 94.70214,8.49514,0 95.64183,7.78903,0 96.57836,7.08086,0 97.512,6.37083,0 98.44307,5.65912,0 99.37184,4.94593,0 100.29861,4.23145,0 101.22367,3.51587,0 102.14731,2.79938,0 103.06983,2.08216,0 103.9915,1.3644,0</coordinates>
+        </LineString>
+      </Placemark>
+      <Placemark>
+        <name>AMD → KUL (Kuala Lumpur)</name>
+        <description><![CDATA[<b>AMD → KUL (Kuala Lumpur)</b><br/>Distance: 3,861 km • ~5h 25m non-stop<br/>Airlines: Malaysia Airlines, AirAsia, Batik Air Malaysia]]></description>
+        <styleUrl>#intlArcStyle</styleUrl>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>72.6347,23.0772,0 73.6356,22.50615,0 74.62823,21.92898,0 75.6128,21.34589,0 76.58953,20.75711,0 77.55864,20.16286,0 78.52037,19.56334,0 79.47495,18.95877,0 80.4226,18.34935,0 81.36356,17.73527,0 82.29807,17.11675,0 83.22637,16.49396,0 84.14869,15.86711,0 85.06527,15.23638,0 85.97636,14.60195,0 86.8822,13.964,0 87.78302,13.32273,0 88.67906,12.67829,0 89.57057,12.03087,0 90.45779,11.38063,0 91.34095,10.72775,0 92.22031,10.07239,0 93.09609,9.41471,0 93.96854,8.75489,0 94.83789,8.09307,0 95.70439,7.42942,0 96.56827,6.76409,0 97.42977,6.09725,0 98.28914,5.42904,0 99.14659,4.75961,0 100.00238,4.08913,0 100.85674,3.41775,0 101.7099,2.7456,0</coordinates>
+        </LineString>
+      </Placemark>
+      <Placemark>
+        <name>AMD → BKK (Bangkok (Suvarnabhumi))</name>
+        <description><![CDATA[<b>AMD → BKK (Bangkok (Suvarnabhumi))</b><br/>Distance: 3,138 km • ~4h 30m non-stop<br/>Airlines: Thai Airways]]></description>
+        <styleUrl>#intlArcStyle</styleUrl>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>72.6347,23.0772,0 73.56135,22.85412,0 74.48494,22.6257,0 75.40542,22.392,0 76.32278,22.15312,0 77.237,21.90912,0 78.14806,21.66009,0 79.05595,21.40611,0 79.96066,21.14726,0 80.86218,20.88362,0 81.76052,20.61527,0 82.65566,20.34229,0 83.54763,20.06477,0 84.43642,19.7828,0 85.32205,19.49645,0 86.20452,19.2058,0 87.08386,18.91095,0 87.96008,18.61198,0 88.8332,18.30897,0 89.70326,18.002,0 90.57027,17.69117,0 91.43427,17.37654,0 92.29529,17.05822,0 93.15336,16.73628,0 94.00852,16.41082,0 94.8608,16.0819,0 95.71026,15.74962,0 96.55693,15.41406,0 97.40086,15.0753,0 98.24209,14.73344,0 99.08067,14.38854,0 99.91666,14.0407,0 100.7501,13.69,0</coordinates>
+        </LineString>
+      </Placemark>
+      <Placemark>
+        <name>AMD → DMK (Bangkok (Don Mueang))</name>
+        <description><![CDATA[<b>AMD → DMK (Bangkok (Don Mueang))</b><br/>Distance: 3,114 km • ~4h 25m non-stop<br/>Airlines: Thai AirAsia, Thai Lion Air]]></description>
+        <styleUrl>#intlArcStyle</styleUrl>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>72.6347,23.0772,0 73.5556,22.86052,0 74.47353,22.63857,0 75.38846,22.4114,0 76.30037,22.17911,0 77.20925,21.94175,0 78.11506,21.69942,0 79.01779,21.45219,0 79.91744,21.20012,0 80.814,20.94332,0 81.70746,20.68184,0 82.59782,20.41578,0 83.48508,20.14521,0 84.36925,19.87021,0 85.25033,19.59087,0 86.12833,19.30726,0 87.00327,19.01947,0 87.87517,18.72758,0 88.74404,18.43167,0 89.6099,18.13181,0 90.47279,17.8281,0 91.33271,17.52062,0 92.18971,17.20944,0 93.04382,16.89466,0 93.89506,16.57634,0 94.74348,16.25458,0 95.58911,15.92946,0 96.43199,15.60105,0 97.27217,15.26943,0 98.10968,14.9347,0 98.94458,14.59693,0 99.7769,14.25621,0 100.6067,13.9126,0</coordinates>
+        </LineString>
+      </Placemark>
+      <Placemark>
+        <name>AMD → SGN (Ho Chi Minh City)</name>
+        <description><![CDATA[<b>AMD → SGN (Ho Chi Minh City)</b><br/>Distance: 3,854 km • ~5h 20m non-stop<br/>Airlines: VietJet Air]]></description>
+        <styleUrl>#intlArcStyle</styleUrl>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>72.6347,23.0772,0 73.7699,22.79426,0 74.90033,22.50332,0 76.02595,22.20453,0 77.14673,21.89804,0 78.26264,21.58399,0 79.37366,21.26254,0 80.47979,20.93384,0 81.58102,20.59805,0 82.67737,20.25532,0 83.76883,19.9058,0 84.85544,19.54966,0 85.93722,19.18705,0 87.01421,18.81812,0 88.08644,18.44305,0 89.15396,18.06197,0 90.21682,17.67507,0 91.27509,17.28248,0 92.32882,16.88437,0 93.37809,16.48089,0 94.42297,16.07222,0 95.46353,15.65849,0 96.49987,15.23987,0 97.53207,14.81652,0 98.56022,14.38859,0 99.58441,13.95624,0 100.60475,13.51961,0 101.62135,13.07887,0 102.63429,12.63417,0 103.64371,12.18566,0 104.64971,11.7335,0 105.6524,11.27783,0 106.6519,10.8188,0</coordinates>
+        </LineString>
+      </Placemark>
+      <Placemark>
+        <name>AMD → HAN (Hanoi)</name>
+        <description><![CDATA[<b>AMD → HAN (Hanoi)</b><br/>Distance: 3,415 km • ~4h 50m non-stop<br/>Airlines: VietJet Air]]></description>
+        <styleUrl>#intlArcStyle</styleUrl>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>72.6347,23.0772,0 73.67697,23.12482,0 74.71992,23.16559,0 75.76345,23.19949,0 76.80746,23.22651,0 77.85184,23.24663,0 78.89648,23.25984,0 79.94127,23.26614,0 80.98611,23.26553,0 82.03088,23.25801,0 83.07548,23.24357,0 84.1198,23.22223,0 85.16374,23.194,0 86.20718,23.15888,0 87.25002,23.1169,0 88.29215,23.06806,0 89.33347,23.0124,0 90.37389,22.94994,0 91.41329,22.8807,0 92.45158,22.80471,0 93.48866,22.722,0 94.52443,22.63262,0 95.55882,22.5366,0 96.59171,22.43397,0 97.62303,22.32479,0 98.65269,22.20909,0 99.6806,22.08693,0 100.70669,21.95835,0 101.73088,21.82342,0 102.7531,21.68218,0 103.77327,21.53469,0 104.79132,21.38101,0 105.8072,21.2212,0</coordinates>
+        </LineString>
+      </Placemark>
+      <Placemark>
+        <name>AMD → DAD (Da Nang)</name>
+        <description><![CDATA[<b>AMD → DAD (Da Nang)</b><br/>Distance: 3,798 km • ~5h 15m non-stop<br/>Airlines: VietJet Air]]></description>
+        <styleUrl>#intlArcStyle</styleUrl>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>72.6347,23.0772,0 73.7889,22.97382,0 74.94127,22.8621,0 76.09168,22.74209,0 77.24,22.61387,0 78.38611,22.47749,0 79.5299,22.33303,0 80.67126,22.18056,0 81.81008,22.02016,0 82.94626,21.85191,0 84.07971,21.67589,0 85.21033,21.4922,0 86.33804,21.30092,0 87.46277,21.10215,0 88.58443,20.89599,0 89.70296,20.68252,0 90.81829,20.46187,0 91.93037,20.23412,0 93.03915,19.99939,0 94.14458,19.75778,0 95.24662,19.50941,0 96.34523,19.25439,0 97.44039,18.99283,0 98.53207,18.72485,0 99.62026,18.45057,0 100.70494,18.1701,0 101.78609,17.88357,0 102.86373,17.59109,0 103.93786,17.2928,0 105.00847,16.9888,0 106.07558,16.67924,0 107.13922,16.36423,0 108.1994,16.0439,0</coordinates>
+        </LineString>
+      </Placemark>
+      <Placemark>
+        <name>AMD → PQC (Phu Quoc)</name>
+        <description><![CDATA[<b>AMD → PQC (Phu Quoc)</b><br/>Distance: 3,625 km • ~5h 05m non-stop<br/>Airlines: Sun PhuQuoc Airways, VietJet Air]]></description>
+        <styleUrl>#intlArcStyle</styleUrl>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>72.6347,23.0772,0 73.685,22.75792,0 74.73035,22.43181,0 75.77076,22.099,0 76.80621,21.75964,0 77.83674,21.41386,0 78.86235,21.06182,0 79.88309,20.70365,0 80.89897,20.33949,0 81.91003,19.96949,0 82.91633,19.59379,0 83.91791,19.21253,0 84.91482,18.82586,0 85.90712,18.43391,0 86.89487,18.03684,0 87.87815,17.63477,0 88.85703,17.22785,0 89.83158,16.81622,0 90.80189,16.40002,0 91.76803,15.97939,0 92.7301,15.55447,0 93.68818,15.12539,0 94.64238,14.69229,0 95.59278,14.25531,0 96.5395,13.81458,0 97.48262,13.37024,0 98.42226,12.92242,0 99.35853,12.47125,0 100.29152,12.01687,0 101.22136,11.5594,0 102.14816,11.09898,0 103.07204,10.63574,0 103.9931,10.1698,0</coordinates>
+        </LineString>
+      </Placemark>
+      <Placemark>
+        <name>AMD → LGW (London (Gatwick))</name>
+        <description><![CDATA[<b>AMD → LGW (London (Gatwick))</b><br/>Distance: 6,849 km • ~10h 15m non-stop<br/>Airlines: Air India]]></description>
+        <styleUrl>#intlArcStyle</styleUrl>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>72.6347,23.0772,0 71.19403,24.47957,0 69.72104,25.86797,0 68.21322,27.24116,0 66.66795,28.5978,0 65.08254,29.93646,0 63.4542,31.25564,0 61.78007,32.55371,0 60.05725,33.82896,0 58.28277,35.07952,0 56.45363,36.30344,0 54.56687,37.49862,0 52.61954,38.66282,0 50.60878,39.79368,0 48.5319,40.88869,0 46.38637,41.94521,0 44.16999,42.96046,0 41.88089,43.93154,0 39.51768,44.85543,0 37.07956,45.72902,0 34.56639,46.54914,0 31.97883,47.31258,0 29.31845,48.01611,0 26.58784,48.65658,0 23.79064,49.2309,0 20.93167,49.73616,0 18.01688,50.16965,0 15.05334,50.52894,0 12.04921,50.81194,0 9.01354,51.01694,0 5.95615,51.14267,0 2.88739,51.18836,0 -0.1821,51.1537,0</coordinates>
+        </LineString>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>Domestic Flight Routes (36)</name>
+      <Placemark>
+        <name>AMD → DEL (New Delhi)</name>
+        <description><![CDATA[<b>AMD → DEL (New Delhi)</b><br/>Distance: 755 km • ~1h 40m non-stop<br/>Airlines: IndiGo, Air India, Akasa Air, SpiceJet]]></description>
+        <styleUrl>#domArcStyle</styleUrl>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>72.6347,23.0772,0 72.76828,23.25038,0 72.9022,23.42344,0 73.03647,23.59639,0 73.1711,23.76923,0 73.30609,23.94195,0 73.44144,24.11455,0 73.57715,24.28703,0 73.71324,24.45939,0 73.84969,24.63162,0 73.98653,24.80374,0 74.12374,24.97573,0 74.26134,25.14759,0 74.39932,25.31932,0 74.5377,25.49093,0 74.67647,25.66241,0 74.81564,25.83375,0 74.95522,26.00496,0 75.0952,26.17604,0 75.23559,26.34698,0 75.3764,26.51779,0 75.51763,26.68845,0 75.65928,26.85898,0 75.80136,27.02936,0 75.94387,27.1996,0 76.08682,27.3697,0 76.23021,27.53965,0 76.37404,27.70945,0 76.51832,27.87911,0 76.66305,28.04861,0 76.80824,28.21796,0 76.95389,28.38716,0 77.1,28.5562,0</coordinates>
+        </LineString>
+      </Placemark>
+      <Placemark>
+        <name>AMD → BOM (Mumbai)</name>
+        <description><![CDATA[<b>AMD → BOM (Mumbai)</b><br/>Distance: 444 km • ~1h 20m non-stop<br/>Airlines: IndiGo, Air India, Air India Express, Akasa Air, SpiceJet]]></description>
+        <styleUrl>#domArcStyle</styleUrl>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>72.6347,23.0772,0 72.64211,22.95259,0 72.64951,22.82798,0 72.65689,22.70338,0 72.66426,22.57877,0 72.67162,22.45416,0 72.67896,22.32955,0 72.68629,22.20494,0 72.69361,22.08033,0 72.70092,21.95572,0 72.70821,21.83111,0 72.71549,21.7065,0 72.72276,21.58189,0 72.73001,21.45728,0 72.73725,21.33266,0 72.74448,21.20805,0 72.7517,21.08344,0 72.7589,20.95883,0 72.7661,20.83421,0 72.77328,20.7096,0 72.78045,20.58499,0 72.78761,20.46037,0 72.79475,20.33576,0 72.80189,20.21114,0 72.80901,20.08653,0 72.81612,19.96191,0 72.82323,19.8373,0 72.83031,19.71268,0 72.83739,19.58807,0 72.84446,19.46345,0 72.85152,19.33883,0 72.85856,19.21422,0 72.8656,19.0896,0</coordinates>
+        </LineString>
+      </Placemark>
+      <Placemark>
+        <name>AMD → NMI (Navi Mumbai)</name>
+        <description><![CDATA[<b>AMD → NMI (Navi Mumbai)</b><br/>Distance: 457 km • ~1h 30m non-stop<br/>Airlines: IndiGo]]></description>
+        <styleUrl>#domArcStyle</styleUrl>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>72.6347,23.0772,0 72.64873,22.94951,0 72.66273,22.82182,0 72.67671,22.69413,0 72.69066,22.56644,0 72.70458,22.43874,0 72.71848,22.31105,0 72.73235,22.18335,0 72.7462,22.05566,0 72.76002,21.92796,0 72.77382,21.80026,0 72.78759,21.67256,0 72.80134,21.54486,0 72.81507,21.41715,0 72.82877,21.28945,0 72.84244,21.16175,0 72.8561,21.03404,0 72.86973,20.90633,0 72.88333,20.77862,0 72.89692,20.65091,0 72.91048,20.5232,0 72.92402,20.39549,0 72.93753,20.26778,0 72.95103,20.14007,0 72.9645,20.01235,0 72.97795,19.88464,0 72.99138,19.75692,0 73.00478,19.6292,0 73.01817,19.50148,0 73.03153,19.37376,0 73.04488,19.24604,0 73.0582,19.11832,0 73.0715,18.9906,0</coordinates>
+        </LineString>
+      </Placemark>
+      <Placemark>
+        <name>AMD → BLR (Bengaluru)</name>
+        <description><![CDATA[<b>AMD → BLR (Bengaluru)</b><br/>Distance: 1,222 km • ~2h 15m non-stop<br/>Airlines: IndiGo, Air India, Air India Express, Akasa Air, SpiceJet]]></description>
+        <styleUrl>#domArcStyle</styleUrl>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>72.6347,23.0772,0 72.80286,22.77073,0 72.97027,22.46409,0 73.13694,22.15728,0 73.30289,21.85029,0 73.46812,21.54314,0 73.63265,21.23583,0 73.7965,20.92836,0 73.95968,20.62074,0 74.1222,20.31296,0 74.28408,20.00504,0 74.44532,19.69696,0 74.60595,19.38874,0 74.76596,19.08039,0 74.92538,18.77189,0 75.08422,18.46326,0 75.24249,18.1545,0 75.4002,17.84561,0 75.55736,17.53659,0 75.71399,17.22745,0 75.8701,16.91819,0 76.02569,16.60881,0 76.18078,16.29932,0 76.33539,15.98971,0 76.48951,15.68,0 76.64317,15.37017,0 76.79637,15.06024,0 76.94913,14.75021,0 77.10145,14.44008,0 77.25335,14.12985,0 77.40483,13.81952,0 77.55591,13.50911,0 77.7066,13.1986,0</coordinates>
+        </LineString>
+      </Placemark>
+      <Placemark>
+        <name>AMD → HYD (Hyderabad)</name>
+        <description><![CDATA[<b>AMD → HYD (Hyderabad)</b><br/>Distance: 887 km • ~1h 50m non-stop<br/>Airlines: IndiGo, Air India Express, Akasa Air]]></description>
+        <styleUrl>#domArcStyle</styleUrl>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>72.6347,23.0772,0 72.82273,22.89785,0 73.01026,22.71828,0 73.1973,22.53848,0 73.38385,22.35848,0 73.56993,22.17826,0 73.75552,21.99783,0 73.94064,21.81719,0 74.1253,21.63634,0 74.30949,21.4553,0 74.49323,21.27405,0 74.67652,21.0926,0 74.85935,20.91096,0 75.04175,20.72912,0 75.2237,20.54709,0 75.40523,20.36487,0 75.58632,20.18246,0 75.76699,19.99987,0 75.94725,19.8171,0 76.12708,19.63414,0 76.30651,19.45101,0 76.48554,19.2677,0 76.66416,19.08422,0 76.84239,18.90056,0 77.02023,18.71674,0 77.19768,18.53275,0 77.37475,18.34859,0 77.55144,18.16427,0 77.72776,17.97979,0 77.90371,17.79515,0 78.0793,17.61036,0 78.25453,17.4254,0 78.4294,17.2403,0</coordinates>
+        </LineString>
+      </Placemark>
+      <Placemark>
+        <name>AMD → MAA (Chennai)</name>
+        <description><![CDATA[<b>AMD → MAA (Chennai)</b><br/>Distance: 1,375 km • ~2h 30m non-stop<br/>Airlines: IndiGo]]></description>
+        <styleUrl>#domArcStyle</styleUrl>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>72.6347,23.0772,0 72.88478,22.76704,0 73.13373,22.45649,0 73.38157,22.14556,0 73.62831,21.83426,0 73.87398,21.52259,0 74.1186,21.21056,0 74.36218,20.89819,0 74.60476,20.58547,0 74.84634,20.27241,0 75.08694,19.95902,0 75.3266,19.64531,0 75.56531,19.33129,0 75.80311,19.01695,0 76.04001,18.70231,0 76.27603,18.38738,0 76.51119,18.07216,0 76.74551,17.75665,0 76.979,17.44086,0 77.21169,17.12481,0 77.44358,16.80848,0 77.67471,16.4919,0 77.90507,16.17507,0 78.1347,15.85799,0 78.36361,15.54067,0 78.59181,15.22311,0 78.81933,14.90533,0 79.04617,14.58732,0 79.27236,14.26909,0 79.49791,13.95065,0 79.72284,13.632,0 79.94717,13.31315,0 80.1709,12.9941,0</coordinates>
+        </LineString>
+      </Placemark>
+      <Placemark>
+        <name>AMD → CCU (Kolkata)</name>
+        <description><![CDATA[<b>AMD → CCU (Kolkata)</b><br/>Distance: 1,620 km • ~2h 40m non-stop<br/>Airlines: IndiGo, Akasa Air, SpiceJet]]></description>
+        <styleUrl>#domArcStyle</styleUrl>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>72.6347,23.0772,0 73.12945,23.08786,0 73.62427,23.09697,0 74.11916,23.10455,0 74.61409,23.11058,0 75.10906,23.11506,0 75.60406,23.118,0 76.09908,23.1194,0 76.5941,23.11926,0 77.08912,23.11757,0 77.58411,23.11433,0 78.07908,23.10955,0 78.574,23.10323,0 79.06888,23.09537,0 79.56369,23.08596,0 80.05842,23.07501,0 80.55307,23.06252,0 81.04762,23.04849,0 81.54207,23.03293,0 82.03639,23.01583,0 82.53058,22.99719,0 83.02463,22.97703,0 83.51853,22.95533,0 84.01226,22.9321,0 84.50582,22.90735,0 84.99919,22.88107,0 85.49236,22.85327,0 85.98533,22.82396,0 86.47808,22.79313,0 86.97061,22.76078,0 87.46289,22.72693,0 87.95492,22.69156,0 88.4467,22.6547,0</coordinates>
+        </LineString>
+      </Placemark>
+      <Placemark>
+        <name>AMD → PNQ (Pune)</name>
+        <description><![CDATA[<b>AMD → PNQ (Pune)</b><br/>Distance: 517 km • ~1h 20m non-stop<br/>Airlines: IndiGo, Akasa Air, SpiceJet]]></description>
+        <styleUrl>#domArcStyle</styleUrl>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>72.6347,23.0772,0 72.67607,22.93688,0 72.71736,22.79656,0 72.75856,22.65622,0 72.79968,22.51587,0 72.84071,22.37551,0 72.88167,22.23514,0 72.92254,22.09476,0 72.96332,21.95437,0 73.00403,21.81397,0 73.04466,21.67356,0 73.08521,21.53314,0 73.12568,21.39271,0 73.16607,21.25227,0 73.20639,21.11182,0 73.24663,20.97136,0 73.28679,20.8309,0 73.32688,20.69042,0 73.3669,20.54993,0 73.40684,20.40944,0 73.44671,20.26893,0 73.48651,20.12842,0 73.52623,19.9879,0 73.56589,19.84737,0 73.60547,19.70683,0 73.64499,19.56628,0 73.68443,19.42572,0 73.72381,19.28515,0 73.76312,19.14458,0 73.80236,19.004,0 73.84154,18.86341,0 73.88065,18.72281,0 73.9197,18.5822,0</coordinates>
+        </LineString>
+      </Placemark>
+      <Placemark>
+        <name>AMD → GOI (Goa (Dabolim))</name>
+        <description><![CDATA[<b>AMD → GOI (Goa (Dabolim))</b><br/>Distance: 865 km • ~1h 45m non-stop<br/>Airlines: IndiGo, SpiceJet]]></description>
+        <styleUrl>#domArcStyle</styleUrl>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>72.6347,23.0772,0 72.67394,22.83682,0 72.71305,22.59642,0 72.75201,22.35602,0 72.79084,22.1156,0 72.82955,21.87518,0 72.86812,21.63475,0 72.90656,21.39431,0 72.94487,21.15386,0 72.98307,20.9134,0 73.02114,20.67294,0 73.05908,20.43246,0 73.09691,20.19198,0 73.13463,19.95149,0 73.17223,19.71099,0 73.20971,19.47049,0 73.24709,19.22997,0 73.28436,18.98945,0 73.32151,18.74892,0 73.35857,18.50838,0 73.39551,18.26784,0 73.43236,18.02729,0 73.46911,17.78673,0 73.50575,17.54617,0 73.5423,17.3056,0 73.57876,17.06502,0 73.61512,16.82444,0 73.65139,16.58384,0 73.68756,16.34325,0 73.72365,16.10264,0 73.75965,15.86204,0 73.79557,15.62142,0 73.8314,15.3808,0</coordinates>
+        </LineString>
+      </Placemark>
+      <Placemark>
+        <name>AMD → GOX (Goa (Mopa))</name>
+        <description><![CDATA[<b>AMD → GOX (Goa (Mopa))</b><br/>Distance: 827 km • ~1h 45m non-stop<br/>Airlines: IndiGo, Akasa Air]]></description>
+        <styleUrl>#domArcStyle</styleUrl>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>72.6347,23.0772,0 72.67507,22.84779,0 72.71531,22.61837,0 72.75541,22.38894,0 72.79538,22.1595,0 72.83522,21.93005,0 72.87493,21.70059,0 72.91452,21.47112,0 72.95398,21.24164,0 72.99331,21.01215,0 73.03253,20.78265,0 73.07163,20.55315,0 73.11061,20.32363,0 73.14948,20.09411,0 73.18823,19.86458,0 73.22687,19.63504,0 73.2654,19.40549,0 73.30382,19.17593,0 73.34213,18.94637,0 73.38034,18.7168,0 73.41844,18.48722,0 73.45645,18.25763,0 73.49435,18.02803,0 73.53215,17.79843,0 73.56986,17.56882,0 73.60747,17.33921,0 73.64499,17.10958,0 73.68241,16.87995,0 73.71974,16.65031,0 73.75699,16.42067,0 73.79414,16.19102,0 73.83121,15.96136,0 73.8682,15.7317,0</coordinates>
+        </LineString>
+      </Placemark>
+      <Placemark>
+        <name>AMD → JAI (Jaipur)</name>
+        <description><![CDATA[<b>AMD → JAI (Jaipur)</b><br/>Distance: 526 km • ~1h 25m non-stop<br/>Airlines: IndiGo, SpiceJet]]></description>
+        <styleUrl>#domArcStyle</styleUrl>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>72.6347,23.0772,0 72.73116,23.19528,0 72.8278,23.3133,0 72.92461,23.43126,0 73.02159,23.54916,0 73.11874,23.667,0 73.21607,23.78477,0 73.31357,23.90249,0 73.41126,24.02015,0 73.50912,24.13774,0 73.60716,24.25527,0 73.70538,24.37274,0 73.80379,24.49015,0 73.90238,24.60749,0 74.00115,24.72477,0 74.10012,24.84198,0 74.19926,24.95912,0 74.2986,25.07621,0 74.39813,25.19322,0 74.49785,25.31017,0 74.59776,25.42705,0 74.69787,25.54386,0 74.79817,25.66061,0 74.89866,25.77728,0 74.99936,25.89389,0 75.10025,26.01043,0 75.20135,26.1269,0 75.30265,26.24329,0 75.40415,26.35962,0 75.50585,26.47587,0 75.60776,26.59206,0 75.70988,26.70816,0 75.8122,26.8242,0</coordinates>
+        </LineString>
+      </Placemark>
+      <Placemark>
+        <name>AMD → LKO (Lucknow)</name>
+        <description><![CDATA[<b>AMD → LKO (Lucknow)</b><br/>Distance: 927 km • ~1h 50m non-stop<br/>Airlines: IndiGo]]></description>
+        <styleUrl>#domArcStyle</styleUrl>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>72.6347,23.0772,0 72.88531,23.19895,0 73.13637,23.32031,0 73.38789,23.44126,0 73.63988,23.56181,0 73.89232,23.68195,0 74.14523,23.80168,0 74.3986,23.921,0 74.65245,24.03991,0 74.90676,24.15839,0 75.16154,24.27646,0 75.4168,24.39409,0 75.67253,24.5113,0 75.92874,24.62808,0 76.18542,24.74442,0 76.44259,24.86032,0 76.70024,24.97579,0 76.95837,25.09081,0 77.21698,25.20538,0 77.47609,25.3195,0 77.73568,25.43316,0 77.99575,25.54637,0 78.25632,25.65912,0 78.51739,25.77141,0 78.77894,25.88323,0 79.04099,25.99458,0 79.30354,26.10546,0 79.56658,26.21586,0 79.83012,26.32578,0 80.09417,26.43521,0 80.35871,26.54417,0 80.62375,26.65263,0 80.8893,26.7606,0</coordinates>
+        </LineString>
+      </Placemark>
+      <Placemark>
+        <name>AMD → VNS (Varanasi)</name>
+        <description><![CDATA[<b>AMD → VNS (Varanasi)</b><br/>Distance: 1,069 km • ~2h 05m non-stop<br/>Airlines: IndiGo]]></description>
+        <styleUrl>#domArcStyle</styleUrl>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>72.6347,23.0772,0 72.94831,23.16155,0 73.26231,23.24529,0 73.5767,23.3284,0 73.89149,23.41088,0 74.20666,23.49272,0 74.52223,23.57394,0 74.83819,23.65452,0 75.15453,23.73445,0 75.47126,23.81374,0 75.78838,23.89238,0 76.10588,23.97038,0 76.42376,24.04772,0 76.74203,24.1244,0 77.06067,24.20042,0 77.3797,24.27578,0 77.6991,24.35047,0 78.01888,24.42449,0 78.33903,24.49784,0 78.65955,24.57051,0 78.98044,24.64251,0 79.3017,24.71382,0 79.62333,24.78445,0 79.94532,24.85439,0 80.26767,24.92363,0 80.59039,24.99219,0 80.91346,25.06005,0 81.23689,25.12721,0 81.56067,25.19366,0 81.88481,25.25941,0 82.20929,25.32445,0 82.53412,25.38878,0 82.8593,25.4524,0</coordinates>
+        </LineString>
+      </Placemark>
+      <Placemark>
+        <name>AMD → AYJ (Ayodhya)</name>
+        <description><![CDATA[<b>AMD → AYJ (Ayodhya)</b><br/>Distance: 1,042 km • ~1h 50m non-stop<br/>Airlines: IndiGo, SpiceJet]]></description>
+        <styleUrl>#domArcStyle</styleUrl>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>72.6347,23.0772,0 72.92358,23.20076,0 73.21299,23.32378,0 73.50293,23.44628,0 73.79341,23.56824,0 74.08443,23.68966,0 74.37599,23.81053,0 74.6681,23.93085,0 74.96074,24.05062,0 75.25394,24.16984,0 75.54767,24.28849,0 75.84196,24.40658,0 76.1368,24.52409,0 76.43219,24.64104,0 76.72813,24.7574,0 77.02462,24.87318,0 77.32167,24.98838,0 77.61927,25.10298,0 77.91743,25.21699,0 78.21615,25.3304,0 78.51543,25.44321,0 78.81526,25.55541,0 79.11566,25.667,0 79.41662,25.77797,0 79.71814,25.88832,0 80.02022,25.99805,0 80.32287,26.10715,0 80.62608,26.21561,0 80.92985,26.32344,0 81.23419,26.43063,0 81.5391,26.53717,0 81.84457,26.64306,0 82.1506,26.7483,0</coordinates>
+        </LineString>
+      </Placemark>
+      <Placemark>
+        <name>AMD → COK (Kochi)</name>
+        <description><![CDATA[<b>AMD → COK (Kochi)</b><br/>Distance: 1,492 km • ~2h 30m non-stop<br/>Airlines: IndiGo]]></description>
+        <styleUrl>#domArcStyle</styleUrl>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>72.6347,23.0772,0 72.76135,22.67448,0 72.88726,22.27165,0 73.01245,21.86874,0 73.13693,21.46572,0 73.26072,21.06262,0 73.38385,20.65943,0 73.50632,20.25614,0 73.62816,19.85278,0 73.74939,19.44933,0 73.87001,19.04581,0 73.99004,18.6422,0 74.10951,18.23852,0 74.22842,17.83476,0 74.34679,17.43094,0 74.46464,17.02704,0 74.58199,16.62308,0 74.69884,16.21905,0 74.81521,15.81495,0 74.93112,15.4108,0 75.04658,15.00659,0 75.1616,14.60231,0 75.2762,14.19798,0 75.39039,13.7936,0 75.50419,13.38917,0 75.6176,12.98468,0 75.73065,12.58014,0 75.84334,12.17556,0 75.95569,11.77093,0 76.0677,11.36626,0 76.1794,10.96155,0 76.2908,10.55679,0 76.4019,10.152,0</coordinates>
+        </LineString>
+      </Placemark>
+      <Placemark>
+        <name>AMD → IXC (Chandigarh)</name>
+        <description><![CDATA[<b>AMD → IXC (Chandigarh)</b><br/>Distance: 940 km • ~1h 55m non-stop<br/>Airlines: IndiGo]]></description>
+        <styleUrl>#domArcStyle</styleUrl>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>72.6347,23.0772,0 72.75661,23.31629,0 72.87895,23.55529,0 73.00175,23.7942,0 73.12499,24.033,0 73.2487,24.27171,0 73.37287,24.51032,0 73.49751,24.74882,0 73.62263,24.98722,0 73.74824,25.22552,0 73.87434,25.46371,0 74.00094,25.70179,0 74.12804,25.93976,0 74.25567,26.17762,0 74.38381,26.41537,0 74.51248,26.653,0 74.64169,26.89052,0 74.77145,27.12792,0 74.90175,27.36519,0 75.03262,27.60235,0 75.16405,27.83938,0 75.29606,28.07629,0 75.42865,28.31308,0 75.56184,28.54973,0 75.69562,28.78625,0 75.83001,29.02264,0 75.96502,29.2589,0 76.10065,29.49502,0 76.23692,29.731,0 76.37383,29.96684,0 76.51139,30.20254,0 76.64961,30.43809,0 76.7885,30.6735,0</coordinates>
+        </LineString>
+      </Placemark>
+      <Placemark>
+        <name>AMD → ATQ (Amritsar)</name>
+        <description><![CDATA[<b>AMD → ATQ (Amritsar)</b><br/>Distance: 983 km • ~1h 55m non-stop<br/>Airlines: IndiGo]]></description>
+        <styleUrl>#domArcStyle</styleUrl>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>72.6347,23.0772,0 72.69755,23.34743,0 72.76067,23.61763,0 72.82404,23.88781,0 72.88767,24.15796,0 72.95158,24.42808,0 73.01576,24.69818,0 73.08022,24.96825,0 73.14497,25.23829,0 73.21,25.5083,0 73.27532,25.77829,0 73.34094,26.04824,0 73.40687,26.31817,0 73.4731,26.58806,0 73.53965,26.85793,0 73.60652,27.12776,0 73.6737,27.39756,0 73.74122,27.66733,0 73.80907,27.93707,0 73.87726,28.20677,0 73.9458,28.47644,0 74.01469,28.74607,0 74.08393,29.01567,0 74.15354,29.28524,0 74.22351,29.55476,0 74.29386,29.82425,0 74.36459,30.09371,0 74.4357,30.36312,0 74.50721,30.6325,0 74.57912,30.90183,0 74.65143,31.17113,0 74.72416,31.44039,0 74.7973,31.7096,0</coordinates>
+        </LineString>
+      </Placemark>
+      <Placemark>
+        <name>AMD → DED (Dehradun)</name>
+        <description><![CDATA[<b>AMD → DED (Dehradun)</b><br/>Distance: 964 km • ~2h 00m non-stop<br/>Airlines: IndiGo]]></description>
+        <styleUrl>#domArcStyle</styleUrl>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>72.6347,23.0772,0 72.79817,23.30251,0 72.96219,23.52765,0 73.12677,23.75261,0 73.29192,23.9774,0 73.45765,24.20202,0 73.62397,24.42645,0 73.79087,24.6507,0 73.95838,24.87477,0 74.12649,25.09865,0 74.29523,25.32234,0 74.46458,25.54584,0 74.63457,25.76914,0 74.8052,25.99224,0 74.97648,26.21514,0 75.14841,26.43784,0 75.32101,26.66033,0 75.49429,26.88261,0 75.66824,27.10468,0 75.84289,27.32654,0 76.01824,27.54817,0 76.1943,27.76959,0 76.37107,27.99078,0 76.54857,28.21175,0 76.72681,28.43248,0 76.90579,28.65298,0 77.08553,28.87325,0 77.26603,29.09327,0 77.4473,29.31306,0 77.62935,29.5326,0 77.8122,29.75188,0 77.99584,29.97092,0 78.1803,30.1897,0</coordinates>
+        </LineString>
+      </Placemark>
+      <Placemark>
+        <name>AMD → SXR (Srinagar)</name>
+        <description><![CDATA[<b>AMD → SXR (Srinagar)</b><br/>Distance: 1,231 km • ~2h 20m non-stop<br/>Airlines: IndiGo]]></description>
+        <styleUrl>#domArcStyle</styleUrl>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>72.6347,23.0772,0 72.69548,23.41859,0 72.75657,23.75996,0 72.81798,24.1013,0 72.87972,24.44262,0 72.9418,24.78392,0 73.00422,25.12519,0 73.06698,25.46643,0 73.13011,25.80764,0 73.1936,26.14883,0 73.25746,26.48999,0 73.3217,26.83112,0 73.38634,27.17223,0 73.45136,27.5133,0 73.51679,27.85434,0 73.58264,28.19535,0 73.6489,28.53633,0 73.7156,28.87728,0 73.78273,29.21819,0 73.85032,29.55907,0 73.91836,29.89992,0 73.98687,30.24073,0 74.05585,30.5815,0 74.12532,30.92224,0 74.19529,31.26294,0 74.26577,31.6036,0 74.33676,31.94423,0 74.40828,32.28481,0 74.48034,32.62535,0 74.55295,32.96585,0 74.62612,33.30631,0 74.69987,33.64673,0 74.7742,33.9871,0</coordinates>
+        </LineString>
+      </Placemark>
+      <Placemark>
+        <name>AMD → IXJ (Jammu)</name>
+        <description><![CDATA[<b>AMD → IXJ (Jammu)</b><br/>Distance: 1,090 km • ~2h 10m non-stop<br/>Airlines: IndiGo]]></description>
+        <styleUrl>#domArcStyle</styleUrl>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>72.6347,23.0772,0 72.69811,23.37806,0 72.7618,23.67889,0 72.82579,23.97969,0 72.89008,24.28047,0 72.95467,24.58122,0 73.01958,24.88194,0 73.0848,25.18263,0 73.15034,25.4833,0 73.21621,25.78393,0 73.28242,26.08454,0 73.34897,26.38511,0 73.41587,26.68566,0 73.48312,26.98617,0 73.55072,27.28665,0 73.6187,27.5871,0 73.68705,27.88752,0 73.75578,28.1879,0 73.8249,28.48825,0 73.89441,28.78856,0 73.96432,29.08883,0 74.03465,29.38907,0 74.10538,29.68927,0 74.17655,29.98944,0 74.24814,30.28957,0 74.32017,30.58965,0 74.39265,30.8897,0 74.46559,31.18971,0 74.53899,31.48967,0 74.61286,31.78959,0 74.68722,32.08947,0 74.76206,32.38931,0 74.8374,32.6891,0</coordinates>
+        </LineString>
+      </Placemark>
+      <Placemark>
+        <name>AMD → IDR (Indore)</name>
+        <description><![CDATA[<b>AMD → IDR (Indore)</b><br/>Distance: 327 km • ~1h 05m non-stop<br/>Airlines: IndiGo]]></description>
+        <styleUrl>#domArcStyle</styleUrl>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>72.6347,23.0772,0 72.7339,23.06705,0 72.83308,23.05683,0 72.93224,23.04655,0 73.03139,23.03622,0 73.13052,23.02582,0 73.22964,23.01535,0 73.32875,23.00483,0 73.42784,22.99424,0 73.52691,22.9836,0 73.62597,22.97289,0 73.72501,22.96212,0 73.82403,22.95128,0 73.92304,22.94039,0 74.02204,22.92944,0 74.12101,22.91842,0 74.21997,22.90734,0 74.31892,22.8962,0 74.41785,22.885,0 74.51676,22.87374,0 74.61566,22.86242,0 74.71454,22.85104,0 74.8134,22.83959,0 74.91225,22.82809,0 75.01108,22.81652,0 75.10989,22.80489,0 75.20868,22.79321,0 75.30746,22.78146,0 75.40622,22.76965,0 75.50497,22.75778,0 75.6037,22.74584,0 75.70241,22.73385,0 75.8011,22.7218,0</coordinates>
+        </LineString>
+      </Placemark>
+      <Placemark>
+        <name>AMD → BHO (Bhopal)</name>
+        <description><![CDATA[<b>AMD → BHO (Bhopal)</b><br/>Distance: 481 km • ~1h 20m non-stop<br/>Airlines: IndiGo]]></description>
+        <styleUrl>#domArcStyle</styleUrl>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>72.6347,23.0772,0 72.78141,23.08588,0 72.92814,23.09443,0 73.07489,23.10284,0 73.22166,23.11112,0 73.36845,23.11926,0 73.51525,23.12726,0 73.66207,23.13513,0 73.80891,23.14286,0 73.95577,23.15046,0 74.10264,23.15792,0 74.24953,23.16524,0 74.39643,23.17243,0 74.54335,23.17948,0 74.69029,23.1864,0 74.83724,23.19318,0 74.9842,23.19982,0 75.13118,23.20633,0 75.27817,23.2127,0 75.42518,23.21893,0 75.5722,23.22502,0 75.71924,23.23098,0 75.86628,23.23681,0 76.01334,23.24249,0 76.16041,23.24804,0 76.3075,23.25345,0 76.45459,23.25873,0 76.6017,23.26387,0 76.74882,23.26887,0 76.89595,23.27373,0 77.04309,23.27846,0 77.19024,23.28305,0 77.3374,23.2875,0</coordinates>
+        </LineString>
+      </Placemark>
+      <Placemark>
+        <name>AMD → NAG (Nagpur)</name>
+        <description><![CDATA[<b>AMD → NAG (Nagpur)</b><br/>Distance: 697 km • ~1h 40m non-stop<br/>Airlines: IndiGo]]></description>
+        <styleUrl>#domArcStyle</styleUrl>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>72.6347,23.0772,0 72.83782,23.01903,0 73.04077,22.96061,0 73.24353,22.90192,0 73.44613,22.84298,0 73.64855,22.78378,0 73.85079,22.72433,0 74.05285,22.66462,0 74.25474,22.60466,0 74.45646,22.54445,0 74.65799,22.48399,0 74.85935,22.42327,0 75.06054,22.36231,0 75.26155,22.3011,0 75.46238,22.23964,0 75.66303,22.17794,0 75.86351,22.11599,0 76.06381,22.05379,0 76.26394,21.99135,0 76.46389,21.92867,0 76.66366,21.86575,0 76.86326,21.80259,0 77.06268,21.73918,0 77.26192,21.67554,0 77.46099,21.61167,0 77.65988,21.54755,0 77.8586,21.4832,0 78.05714,21.41861,0 78.2555,21.35379,0 78.45369,21.28874,0 78.6517,21.22346,0 78.84954,21.15794,0 79.0472,21.0922,0</coordinates>
+        </LineString>
+      </Placemark>
+      <Placemark>
+        <name>AMD → ISK (Nashik)</name>
+        <description><![CDATA[<b>AMD → ISK (Nashik)</b><br/>Distance: 354 km • ~1h 10m non-stop<br/>Airlines: IndiGo]]></description>
+        <styleUrl>#domArcStyle</styleUrl>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>72.6347,23.0772,0 72.67548,22.98492,0 72.71621,22.89263,0 72.75688,22.80033,0 72.79749,22.70802,0 72.83805,22.6157,0 72.87856,22.52337,0 72.91901,22.43103,0 72.9594,22.33868,0 72.99975,22.24632,0 73.04004,22.15395,0 73.08028,22.06157,0 73.12046,21.96918,0 73.1606,21.87678,0 73.20068,21.78437,0 73.24071,21.69195,0 73.28069,21.59952,0 73.32061,21.50708,0 73.36049,21.41463,0 73.40032,21.32218,0 73.44009,21.22971,0 73.47982,21.13723,0 73.51949,21.04475,0 73.55912,20.95225,0 73.5987,20.85975,0 73.63823,20.76724,0 73.67771,20.67472,0 73.71715,20.58219,0 73.75653,20.48965,0 73.79587,20.3971,0 73.83516,20.30454,0 73.8744,20.21197,0 73.9136,20.1194,0</coordinates>
+        </LineString>
+      </Placemark>
+      <Placemark>
+        <name>AMD → SAG (Shirdi)</name>
+        <description><![CDATA[<b>AMD → SAG (Shirdi)</b><br/>Distance: 418 km • ~1h 15m non-stop<br/>Airlines: IndiGo, Akasa Air]]></description>
+        <styleUrl>#domArcStyle</styleUrl>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>72.6347,23.0772,0 72.69047,22.97159,0 72.74616,22.86596,0 72.80175,22.76031,0 72.85726,22.65464,0 72.91269,22.54895,0 72.96803,22.44324,0 73.02329,22.33752,0 73.07846,22.23177,0 73.13355,22.12601,0 73.18856,22.02023,0 73.24349,21.91443,0 73.29833,21.80861,0 73.35309,21.70277,0 73.40778,21.59692,0 73.46238,21.49104,0 73.5169,21.38515,0 73.57135,21.27925,0 73.62571,21.17332,0 73.68,21.06738,0 73.73421,20.96142,0 73.78834,20.85544,0 73.8424,20.74945,0 73.89638,20.64344,0 73.95029,20.53741,0 74.00412,20.43137,0 74.05788,20.3253,0 74.11157,20.21923,0 74.16518,20.11313,0 74.21872,20.00702,0 74.27218,19.9009,0 74.32558,19.79476,0 74.3789,19.6886,0</coordinates>
+        </LineString>
+      </Placemark>
+      <Placemark>
+        <name>AMD → PAT (Patna)</name>
+        <description><![CDATA[<b>AMD → PAT (Patna)</b><br/>Distance: 1,292 km • ~2h 15m non-stop<br/>Airlines: IndiGo]]></description>
+        <styleUrl>#domArcStyle</styleUrl>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>72.6347,23.0772,0 73.01609,23.17082,0 73.39802,23.26352,0 73.78047,23.35529,0 74.16345,23.44613,0 74.54696,23.53604,0 74.93098,23.62501,0 75.31553,23.71303,0 75.70059,23.80009,0 76.08616,23.88621,0 76.47225,23.97136,0 76.85884,24.05554,0 77.24594,24.13875,0 77.63354,24.22098,0 78.02164,24.30223,0 78.41023,24.3825,0 78.79932,24.46177,0 79.18888,24.54004,0 79.57894,24.61731,0 79.96947,24.69358,0 80.36048,24.76883,0 80.75196,24.84307,0 81.1439,24.91629,0 81.53631,24.98848,0 81.92917,25.05964,0 82.32249,25.12976,0 82.71626,25.19885,0 83.11047,25.26689,0 83.50512,25.33389,0 83.9002,25.39983,0 84.29571,25.46472,0 84.69165,25.52854,0 85.088,25.5913,0</coordinates>
+        </LineString>
+      </Placemark>
+      <Placemark>
+        <name>AMD → IXR (Ranchi)</name>
+        <description><![CDATA[<b>AMD → IXR (Ranchi)</b><br/>Distance: 1,297 km • ~2h 20m non-stop<br/>Airlines: IndiGo]]></description>
+        <styleUrl>#domArcStyle</styleUrl>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>72.6347,23.0772,0 73.03003,23.10001,0 73.42549,23.12184,0 73.82108,23.14269,0 74.21679,23.16254,0 74.61261,23.18141,0 75.00854,23.19929,0 75.40457,23.21618,0 75.80071,23.23207,0 76.19693,23.24697,0 76.59324,23.26088,0 76.98962,23.27379,0 77.38608,23.28571,0 77.78261,23.29663,0 78.17921,23.30656,0 78.57585,23.31548,0 78.97255,23.32341,0 79.3693,23.33034,0 79.76608,23.33627,0 80.16289,23.3412,0 80.55973,23.34514,0 80.95659,23.34807,0 81.35347,23.35,0 81.75035,23.35093,0 82.14724,23.35086,0 82.54412,23.34979,0 82.94099,23.34772,0 83.33785,23.34465,0 83.73469,23.34058,0 84.1315,23.33551,0 84.52827,23.32944,0 84.92501,23.32237,0 85.3217,23.3143,0</coordinates>
+        </LineString>
+      </Placemark>
+      <Placemark>
+        <name>AMD → BBI (Bhubaneswar)</name>
+        <description><![CDATA[<b>AMD → BBI (Bhubaneswar)</b><br/>Distance: 1,398 km • ~2h 25m non-stop<br/>Airlines: IndiGo]]></description>
+        <styleUrl>#domArcStyle</styleUrl>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>72.6347,23.0772,0 73.05428,23.00494,0 73.47341,22.93157,0 73.89208,22.8571,0 74.31029,22.78154,0 74.72803,22.70489,0 75.1453,22.62716,0 75.5621,22.54835,0 75.97842,22.46847,0 76.39425,22.38752,0 76.8096,22.30551,0 77.22446,22.22244,0 77.63882,22.13832,0 78.05269,22.05316,0 78.46605,21.96696,0 78.87891,21.87972,0 79.29127,21.79146,0 79.70311,21.70217,0 80.11444,21.61187,0 80.52525,21.52056,0 80.93554,21.42825,0 81.34531,21.33494,0 81.75456,21.24064,0 82.16329,21.14535,0 82.57148,21.04908,0 82.97914,20.95183,0 83.38628,20.85362,0 83.79287,20.75445,0 84.19894,20.65433,0 84.60446,20.55325,0 85.00945,20.45124,0 85.41389,20.34828,0 85.8178,20.2444,0</coordinates>
+        </LineString>
+      </Placemark>
+      <Placemark>
+        <name>AMD → RPR (Raipur)</name>
+        <description><![CDATA[<b>AMD → RPR (Raipur)</b><br/>Distance: 961 km • ~1h 55m non-stop<br/>Airlines: IndiGo]]></description>
+        <styleUrl>#domArcStyle</styleUrl>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>72.6347,23.0772,0 72.92283,23.02572,0 73.21074,22.97373,0 73.49842,22.92121,0 73.78588,22.86818,0 74.07312,22.81463,0 74.36013,22.76056,0 74.64691,22.70599,0 74.93346,22.6509,0 75.21978,22.5953,0 75.50587,22.5392,0 75.79173,22.48259,0 76.07735,22.42548,0 76.36273,22.36787,0 76.64788,22.30975,0 76.93279,22.25114,0 77.21746,22.19203,0 77.50189,22.13243,0 77.78607,22.07234,0 78.07002,22.01175,0 78.35372,21.95068,0 78.63718,21.88912,0 78.92039,21.82707,0 79.20335,21.76455,0 79.48607,21.70154,0 79.76854,21.63805,0 80.05076,21.57409,0 80.33273,21.50965,0 80.61445,21.44474,0 80.89591,21.37935,0 81.17713,21.3135,0 81.45809,21.24718,0 81.7388,21.1804,0</coordinates>
+        </LineString>
+      </Placemark>
+      <Placemark>
+        <name>AMD → GAU (Guwahati)</name>
+        <description><![CDATA[<b>AMD → GAU (Guwahati)</b><br/>Distance: 1,944 km • ~3h 00m non-stop<br/>Airlines: IndiGo]]></description>
+        <styleUrl>#domArcStyle</styleUrl>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>72.6347,23.0772,0 73.21174,23.20694,0 73.7899,23.33457,0 74.36915,23.46008,0 74.9495,23.58344,0 75.53094,23.70465,0 76.11344,23.82367,0 76.69701,23.94051,0 77.28162,24.05514,0 77.86726,24.16754,0 78.45393,24.2777,0 79.04161,24.38561,0 79.63028,24.49125,0 80.21993,24.5946,0 80.81054,24.69565,0 81.4021,24.79439,0 81.99459,24.8908,0 82.588,24.98486,0 83.1823,25.07657,0 83.77748,25.16591,0 84.37353,25.25286,0 84.97041,25.33742,0 85.56812,25.41958,0 86.16664,25.49931,0 86.76593,25.57661,0 87.36599,25.65146,0 87.96679,25.72386,0 88.5683,25.79379,0 89.17052,25.86125,0 89.77341,25.92622,0 90.37695,25.98869,0 90.98112,26.04865,0 91.5859,26.1061,0</coordinates>
+        </LineString>
+      </Placemark>
+      <Placemark>
+        <name>AMD → IXB (Bagdogra)</name>
+        <description><![CDATA[<b>AMD → IXB (Bagdogra)</b><br/>Distance: 1,632 km • ~2h 35m non-stop<br/>Airlines: IndiGo, SpiceJet]]></description>
+        <styleUrl>#domArcStyle</styleUrl>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>72.6347,23.0772,0 73.11076,23.21391,0 73.5878,23.34919,0 74.0658,23.48302,0 74.54477,23.61538,0 75.0247,23.74628,0 75.50559,23.87569,0 75.98744,24.0036,0 76.47024,24.13001,0 76.95399,24.25489,0 77.43869,24.37824,0 77.92433,24.50005,0 78.4109,24.6203,0 78.8984,24.73898,0 79.38683,24.85609,0 79.87618,24.9716,0 80.36644,25.08551,0 80.85761,25.1978,0 81.34968,25.30847,0 81.84264,25.41751,0 82.33649,25.5249,0 82.83122,25.63062,0 83.32681,25.73469,0 83.82327,25.83707,0 84.32058,25.93776,0 84.81873,26.03675,0 85.31772,26.13402,0 85.81753,26.22958,0 86.31816,26.32341,0 86.81959,26.41549,0 87.32181,26.50583,0 87.82482,26.5944,0 88.3286,26.6812,0</coordinates>
+        </LineString>
+      </Placemark>
+      <Placemark>
+        <name>AMD → JDH (Jodhpur)</name>
+        <description><![CDATA[<b>AMD → JDH (Jodhpur)</b><br/>Distance: 355 km • ~1h 10m non-stop<br/>Airlines: IndiGo]]></description>
+        <styleUrl>#domArcStyle</styleUrl>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>72.6347,23.0772,0 72.64733,23.1764,0 72.65999,23.2756,0 72.67266,23.3748,0 72.68535,23.474,0 72.69806,23.5732,0 72.71079,23.67239,0 72.72354,23.77159,0 72.73631,23.87078,0 72.74909,23.96997,0 72.7619,24.06916,0 72.77473,24.16835,0 72.78758,24.26754,0 72.80044,24.36673,0 72.81333,24.46592,0 72.82624,24.56511,0 72.83917,24.66429,0 72.85211,24.76348,0 72.86508,24.86266,0 72.87807,24.96184,0 72.89108,25.06102,0 72.90412,25.1602,0 72.91717,25.25938,0 72.93025,25.35856,0 72.94334,25.45773,0 72.95646,25.55691,0 72.9696,25.65608,0 72.98276,25.75525,0 72.99594,25.85443,0 73.00915,25.9536,0 73.02238,26.05277,0 73.03563,26.15193,0 73.0489,26.2511,0</coordinates>
+        </LineString>
+      </Placemark>
+      <Placemark>
+        <name>AMD → UDR (Udaipur)</name>
+        <description><![CDATA[<b>AMD → UDR (Udaipur)</b><br/>Distance: 214 km • ~0h 55m non-stop<br/>Airlines: IndiGo]]></description>
+        <styleUrl>#domArcStyle</styleUrl>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>72.6347,23.0772,0 72.67367,23.12549,0 72.71267,23.17378,0 72.7517,23.22205,0 72.79075,23.27032,0 72.82984,23.31857,0 72.86895,23.36682,0 72.90809,23.41505,0 72.94726,23.46328,0 72.98646,23.5115,0 73.02568,23.5597,0 73.06494,23.6079,0 73.10422,23.65609,0 73.14354,23.70426,0 73.18288,23.75243,0 73.22225,23.80059,0 73.26165,23.84873,0 73.30108,23.89687,0 73.34054,23.945,0 73.38003,23.99311,0 73.41955,24.04122,0 73.4591,24.08932,0 73.49867,24.1374,0 73.53828,24.18548,0 73.57792,24.23355,0 73.61758,24.2816,0 73.65728,24.32965,0 73.69701,24.37768,0 73.73677,24.42571,0 73.77655,24.47372,0 73.81637,24.52172,0 73.85622,24.56972,0 73.8961,24.6177,0</coordinates>
+        </LineString>
+      </Placemark>
+      <Placemark>
+        <name>AMD → DIU (Diu)</name>
+        <description><![CDATA[<b>AMD → DIU (Diu)</b><br/>Distance: 317 km • ~1h 00m non-stop<br/>Airlines: Star Air, IndiGo]]></description>
+        <styleUrl>#domArcStyle</styleUrl>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>72.6347,23.0772,0 72.58027,23.0036,0 72.5259,22.92997,0 72.47159,22.85633,0 72.41733,22.78268,0 72.36314,22.709,0 72.309,22.6353,0 72.25493,22.56159,0 72.20091,22.48786,0 72.14694,22.41411,0 72.09304,22.34034,0 72.03919,22.26656,0 71.9854,22.19275,0 71.93166,22.11893,0 71.87798,22.0451,0 71.82436,21.97124,0 71.77079,21.89737,0 71.71728,21.82348,0 71.66383,21.74957,0 71.61043,21.67564,0 71.55708,21.6017,0 71.50379,21.52774,0 71.45055,21.45377,0 71.39736,21.37978,0 71.34423,21.30577,0 71.29116,21.23174,0 71.23813,21.1577,0 71.18516,21.08364,0 71.13225,21.00956,0 71.07938,20.93547,0 71.02657,20.86136,0 70.97381,20.78724,0 70.9211,20.7131,0</coordinates>
+        </LineString>
+      </Placemark>
+      <Placemark>
+        <name>AMD → JGA (Jamnagar)</name>
+        <description><![CDATA[<b>AMD → JGA (Jamnagar)</b><br/>Distance: 277 km • ~0h 55m non-stop<br/>Airlines: Star Air]]></description>
+        <styleUrl>#domArcStyle</styleUrl>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>72.6347,23.0772,0 72.55241,23.05874,0 72.47013,23.04023,0 72.38788,23.02168,0 72.30566,23.00309,0 72.22345,22.98446,0 72.14127,22.96578,0 72.05911,22.94706,0 71.97698,22.9283,0 71.89486,22.9095,0 71.81277,22.89066,0 71.73071,22.87177,0 71.64866,22.85284,0 71.56664,22.83387,0 71.48464,22.81486,0 71.40266,22.7958,0 71.32071,22.7767,0 71.23878,22.75757,0 71.15687,22.73838,0 71.07499,22.71916,0 70.99313,22.6999,0 70.91129,22.68059,0 70.82948,22.66125,0 70.74768,22.64186,0 70.66592,22.62243,0 70.58417,22.60296,0 70.50245,22.58344,0 70.42075,22.56389,0 70.33907,22.54429,0 70.25742,22.52466,0 70.17579,22.50498,0 70.09418,22.48526,0 70.0126,22.4655,0</coordinates>
+        </LineString>
+      </Placemark>
+      <Placemark>
+        <name>AMD → BHJ (Bhuj)</name>
+        <description><![CDATA[<b>AMD → BHJ (Bhuj)</b><br/>Distance: 304 km • ~1h 00m non-stop<br/>Airlines: Star Air]]></description>
+        <styleUrl>#domArcStyle</styleUrl>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>72.6347,23.0772,0 72.54221,23.08462,0 72.4497,23.09199,0 72.35719,23.0993,0 72.26466,23.10656,0 72.17213,23.11376,0 72.07959,23.12091,0 71.98703,23.12801,0 71.89447,23.13505,0 71.8019,23.14204,0 71.70931,23.14897,0 71.61672,23.15585,0 71.52412,23.16268,0 71.43151,23.16945,0 71.33889,23.17617,0 71.24626,23.18283,0 71.15362,23.18944,0 71.06097,23.19599,0 70.96831,23.2025,0 70.87565,23.20894,0 70.78297,23.21533,0 70.69029,23.22167,0 70.59759,23.22796,0 70.50489,23.23419,0 70.41218,23.24036,0 70.31946,23.24648,0 70.22674,23.25255,0 70.134,23.25856,0 70.04126,23.26452,0 69.9485,23.27042,0 69.85574,23.27627,0 69.76298,23.28206,0 69.6702,23.2878,0</coordinates>
+        </LineString>
+      </Placemark>
+    </Folder>
+  </Document>
+</kml>
